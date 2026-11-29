@@ -82,15 +82,15 @@ cd dist && python3 -m http.server 8797 --bind 127.0.0.1 &
 
 Headless Chrome refuses to lay out narrower than 500 CSS pixels from the command line, so the screenshot flag cannot reach phone widths; `npm run check:browser` overrides the viewport through the DevTools protocol instead.
 
-## Maintainer status
+## Current trunk
 
-Checked against `origin/main` on 2026-11-26.
+Checked against `origin/main` on 2026-11-29 (Asia/Singapore, UTC+8).
 
 - **Site:** an independent community guide for MonkeyAI (百智办公 in Chinese), plus a reviewed tool directory and sourced model-family profiles. English, simplified Chinese, and Spanish stay in parallel. It is not the product site and not a copy of a sister directory.
-- **`origin/main`:** `dd3792b5d1fed0b834192acaef5970821431bc9d` (merge of pull request #9, 2026-11-26). That merge is the client-choice and SEO/GEO pass.
-- **Production:** that merge is already on https://monkeyai.online/. The operator recorded the production publish as 2026-11-27. A fetch on 2026-11-26 17:56 UTC opened https://monkeyai.online/docs/choose-a-monkeyai-client/ and the page showed the guide reviewed 2026-11-26. Do not describe that content as waiting to be published.
-- **This branch:** `cursor/seo-geo-readme-20261127-0a1c`, pull request [#10](https://github.com/ct-jaryn/monkeyai-community/pull/10). It adds the knowledge-base guide and corrects server sizing and installer ports from official pages fetched on 2026-11-26. It is not production. Opening the pull request does not deploy it.
-- **Left untouched:** pull request #2 (`pranshuchittora:add-agent-qa-20261110`) and the zone Redirect Rules. Redirects for http to https and www to the apex stay in Cloudflare (Rules > Redirect Rules). This repository does not contain that rule; `worker.js` only keeps a fallback.
+- **`origin/main`:** `f2051f7ca060a576c1e2eca5ac5c08761e674352`, confirmed with `git rev-parse` on 2026-11-29. That commit is the merge of pull request [#10](https://github.com/ct-jaryn/monkeyai-community/pull/10) at 2026-11-27 15:26 +0800, the 2026-11-27 SEO/GEO content merge. It adds the knowledge-base guide and corrects server sizing and installer ports from official pages fetched on 2026-11-26. Pull request #9 (`dd3792b5d1fed0b834192acaef5970821431bc9d`, 2026-11-26) is the client-choice pass already in that history.
+- **Production:** the last independent production check was 2026-11-27 20:09 SGT. This note records no later reading of https://monkeyai.online/. A fetch on 2026-11-26 17:56 UTC opened https://monkeyai.online/docs/choose-a-monkeyai-client/ and the page showed the guide reviewed 2026-11-26. The operator recorded that publish as 2026-11-27. Updating this README does not deploy.
+- **Open submission:** pull request [#2](https://github.com/ct-jaryn/monkeyai-community/pull/2) (`pranshuchittora:add-agent-qa-20261110`) is still open and dirty. It needs a rebase onto current main and an editorial review. agent-qa is not on current main.
+- **Left untouched:** the zone Redirect Rules. Redirects for http to https and www to the apex stay in Cloudflare (Rules > Redirect Rules). This repository does not contain that rule; `worker.js` only keeps a fallback.
 
 ## Deployment
 
