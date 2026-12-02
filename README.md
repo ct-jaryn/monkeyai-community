@@ -110,7 +110,7 @@ Rollback, when a deploy has already happened, is `npx wrangler rollback <previou
 
 ## Privacy, licensing and safety
 
-The site has no account system. Saved tools use browser localStorage and search runs locally. The hosting provider may process request logs or provide analytics; see the live site's About page. Never submit credentials, private URLs, personal data or confidential logs to this public repository.
+The site has no account system. Saved tools use browser localStorage and search runs locally. Google Analytics 4 loads only after a visitor accepts analytics cookies; until then the measurement script is not requested. The choice is stored in localStorage and can be changed on the About page. The hosting provider may process request logs, and Cloudflare may inject Web Analytics. See the live site's About page. Never submit credentials, private URLs, personal data or confidential logs to this public repository.
 
 ## Contributing
 

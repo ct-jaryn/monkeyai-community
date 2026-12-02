@@ -10,8 +10,47 @@ export const modelUi = {
   }
 };
 
-Object.assign(modelUi.en,{"privacyText": "This site has no account system or newsletter database. We do not add advertising trackers to the site code. Saved tools use localStorage in your browser, and search runs locally. External websites have their own privacy policies. Our hosting and CDN providers process request logs; Cloudflare may also inject Web Analytics to measure page views and page performance.", "hostingAnalyticsInfo": "About Cloudflare Web Analytics"});
+Object.assign(modelUi.en,{
+  privacyText:'This site has no account system or newsletter database. Saved tools stay in localStorage on your device, and search runs in the browser. Google Analytics counts page visits only after you accept analytics cookies. Until you accept, this site does not load the measurement script and does not set analytics cookies. You can decline, and you can change that choice in this section. External websites have their own privacy policies. Hosting and CDN providers process request logs; Cloudflare may also inject Web Analytics to measure page views and page performance.',
+  hostingAnalyticsInfo:'About Cloudflare Web Analytics',
+  analyticsInfo:'Google privacy policy',
+  consentTitle:'Analytics cookies',
+  consentBody:'Google Analytics counts visits to this site. The measurement script stays unloaded until you accept.',
+  consentAccept:'Accept',
+  consentDecline:'Decline',
+  consentPrivacy:'Privacy',
+  consentStatusGranted:'Analytics cookies are on for this browser.',
+  consentStatusDenied:'Analytics cookies are off for this browser.',
+  consentStatusUnset:'Analytics cookies stay off until you choose.',
+  consentMeasurementLabel:'Measurement ID'
+});
 
-Object.assign(modelUi.zh,{"privacyText": "本站没有账号系统或邮件订阅数据库，也未在站点源码中加入广告追踪器。收藏工具通过浏览器 localStorage 保存在本地，搜索也在本地执行。访问外部网站适用对方的隐私政策。托管与 CDN 服务商会处理请求日志；Cloudflare 还可能注入 Web Analytics，用于统计页面访问和页面性能。", "hostingAnalyticsInfo": "了解 Cloudflare Web Analytics"});
+Object.assign(modelUi.zh,{
+  privacyText:'本站没有账号系统或邮件订阅数据库。收藏的工具保存在你设备的 localStorage 中，搜索在浏览器内完成。只有在你同意分析 Cookie 之后，本站才会加载 Google Analytics 来统计页面访问。在你同意之前，测量脚本不会加载，也不会写入分析 Cookie。你可以拒绝，也可以在本节更改选择。访问外部网站适用对方的隐私政策。托管与 CDN 服务商会处理请求日志；Cloudflare 还可能注入 Web Analytics，用于统计页面访问和页面性能。',
+  hostingAnalyticsInfo:'了解 Cloudflare Web Analytics',
+  analyticsInfo:'Google 隐私政策',
+  consentTitle:'分析 Cookie',
+  consentBody:'同意后才加载 Google Analytics。',
+  consentAccept:'同意',
+  consentDecline:'拒绝',
+  consentPrivacy:'隐私',
+  consentStatusGranted:'分析 Cookie 已开启。',
+  consentStatusDenied:'分析 Cookie 已关闭。',
+  consentStatusUnset:'尚未选择，分析 Cookie 关闭。',
+  consentMeasurementLabel:'测量 ID'
+});
 
-Object.assign(modelUi.es,{"privacyText": "Este sitio no tiene cuentas ni una base de datos de suscriptores. No añadimos rastreadores publicitarios al código. Las herramientas guardadas usan localStorage y las búsquedas se realizan en el navegador. Los sitios externos tienen sus propias políticas. El alojamiento y la CDN procesan registros de solicitudes; Cloudflare también puede insertar Web Analytics para medir visitas y rendimiento de las páginas.", "hostingAnalyticsInfo": "Acerca de Cloudflare Web Analytics"});
+Object.assign(modelUi.es,{
+  privacyText:'Este sitio no tiene cuentas ni una base de datos de suscriptores. Las herramientas guardadas permanecen en localStorage de tu dispositivo y las búsquedas se realizan en el navegador. Google Analytics cuenta las visitas solo después de que aceptas las cookies de analítica. Hasta que aceptas, el sitio no carga el script de medición ni escribe cookies de analítica. Puedes rechazarlas y cambiar la elección en esta sección. Los sitios externos tienen sus propias políticas. El alojamiento y la CDN procesan registros de solicitudes; Cloudflare también puede insertar Web Analytics para medir visitas y rendimiento de las páginas.',
+  hostingAnalyticsInfo:'Acerca de Cloudflare Web Analytics',
+  analyticsInfo:'Política de privacidad de Google',
+  consentTitle:'Cookies de analítica',
+  consentBody:'Google Analytics cuenta las visitas a este sitio. El script de medición no se carga hasta que aceptas.',
+  consentAccept:'Aceptar',
+  consentDecline:'Rechazar',
+  consentPrivacy:'Privacidad',
+  consentStatusGranted:'Las cookies de analítica están activas en este navegador.',
+  consentStatusDenied:'Las cookies de analítica están desactivadas en este navegador.',
+  consentStatusUnset:'Las cookies de analítica permanecen desactivadas hasta que elijas.',
+  consentMeasurementLabel:'ID de medición'
+});
