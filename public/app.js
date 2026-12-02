@@ -217,3 +217,122 @@ const languageSwitch=$('.language-switch');languageSwitch?.addEventListener('tog
   if(window.ResizeObserver)new ResizeObserver(mark).observe(box);
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(mark).catch(()=>{});
 })();
+// Google Analytics stays unloaded until this browser has an explicit accept.
+// A stored decline, or no choice yet, never inserts the measurement script.
+(()=>{
+  'use strict';
+  const dataNode=document.querySelector('#page-data');
+  if(!dataNode)return;
+  let data;
+  try{data=JSON.parse(dataNode.textContent);}catch{return;}
+  const u=data.ui||{};
+  const measurementId=data.analytics&&data.analytics.measurementId;
+  if(!/^G-[A-Z0-9]+$/.test(measurementId||''))return;
+  const CONSENT_KEY='monkeyai-analytics-consent-v1';
+  const disableKey='ga-disable-'+measurementId;
+  function readConsent(){
+    try{
+      const value=localStorage.getItem(CONSENT_KEY);
+      return value==='granted'||value==='denied'?value:'';
+    }catch{return '';}
+  }
+  function writeConsent(value){
+    try{localStorage.setItem(CONSENT_KEY,value);}catch{}
+  }
+  let loaded=false;
+  function loadGoogleAnalytics(){
+    if(loaded)return;
+    if(readConsent()!=='granted')return;
+    if(window[disableKey]===true)return;
+    loaded=true;
+    window[disableKey]=false;
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){window.dataLayer.push(arguments);};
+    window.gtag('js',new Date());
+    window.gtag('config',measurementId);
+    const script=document.createElement('script');
+    script.async=true;
+    script.src='https://www.googletagmanager.com/gtag/js?id='+measurementId;
+    (document.head||document.documentElement).appendChild(script);
+  }
+  function hideBanner(){
+    const bar=document.querySelector('.cookie-consent');
+    if(bar&&typeof bar.remove==='function')bar.remove();
+    if(document.body&&document.body.classList)document.body.classList.remove('has-cookie-consent');
+  }
+  function applyChoice(value){
+    if(value==='denied'){
+      window[disableKey]=true;
+      writeConsent('denied');
+    }else if(value==='granted'){
+      window[disableKey]=false;
+      writeConsent('granted');
+      loadGoogleAnalytics();
+    }
+    hideBanner();
+    renderChoice();
+  }
+  function choiceButton(label,value,pressed){
+    const button=document.createElement('button');
+    button.type='button';
+    button.className='button small'+(value==='granted'?' cookie-accept':' secondary cookie-decline');
+    button.textContent=label;
+    button.setAttribute('aria-pressed',String(pressed));
+    button.addEventListener('click',()=>applyChoice(value));
+    return button;
+  }
+  function renderChoice(){
+    const privacy=document.querySelector('#privacy');
+    if(!privacy)return;
+    let box=privacy.querySelector('.analytics-choice');
+    if(!box){
+      box=document.createElement('div');
+      box.className='analytics-choice';
+      privacy.appendChild(box);
+    }
+    if(typeof box.replaceChildren!=='function')return;
+    box.replaceChildren();
+    const choice=readConsent();
+    const status=document.createElement('p');
+    status.className='analytics-status';
+    status.textContent=choice==='granted'?privacy.getAttribute('data-status-granted'):choice==='denied'?privacy.getAttribute('data-status-denied'):privacy.getAttribute('data-status-unset');
+    const idLine=document.createElement('p');
+    idLine.className='analytics-id';
+    idLine.textContent=(privacy.getAttribute('data-measurement-label')||'')+' '+measurementId;
+    const actions=document.createElement('div');
+    actions.className='cookie-actions';
+    actions.append(choiceButton(u.consentDecline,'denied',choice==='denied'),choiceButton(u.consentAccept,'granted',choice==='granted'));
+    box.append(status,idLine,actions);
+  }
+  function showBanner(){
+    if(document.querySelector('.cookie-consent'))return;
+    const bar=document.createElement('div');
+    bar.className='cookie-consent';
+    bar.setAttribute('role','region');
+    bar.setAttribute('aria-labelledby','cookie-consent-title');
+    const copy=document.createElement('div');
+    const title=document.createElement('h2');
+    title.id='cookie-consent-title';
+    title.textContent=u.consentTitle||'';
+    const text=document.createElement('p');
+    text.id='cookie-consent-text';
+    text.textContent=u.consentBody||'';
+    copy.append(title,text);
+    const link=document.createElement('a');
+    const prefix=data.lang==='zh'?'/zh':data.lang==='es'?'/es':'';
+    link.className='cookie-privacy';
+    link.setAttribute('href',prefix+'/about/#privacy');
+    link.textContent=u.consentPrivacy||'';
+    const actions=document.createElement('div');
+    actions.className='cookie-actions';
+    actions.append(link,choiceButton(u.consentDecline,'denied',false),choiceButton(u.consentAccept,'granted',false));
+    bar.append(copy,actions);
+    document.body.appendChild(bar);
+    document.body.classList.add('has-cookie-consent');
+  }
+  const choice=readConsent();
+  if(choice==='denied')window[disableKey]=true;
+  if(choice==='granted')loadGoogleAnalytics();
+  else if(choice!=='denied')showBanner();
+  renderChoice();
+})();

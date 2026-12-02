@@ -337,17 +337,20 @@ try{
     }
   }
 
-  // The privacy page promises no account system, no newsletter database and no
-  // advertising trackers. That is a statement about what the browser actually
-  // requests, so it is measured here rather than trusted to review.
-  const privacyProbe='JSON.stringify({third:performance.getEntriesByType("resource").map(r=>r.name).filter(u=>!u.startsWith(location.origin)),cookies:document.cookie})';
+  // Until the visitor accepts analytics cookies, the page requests nothing from
+  // another origin and sets no cookies. The measurement script is inserted only
+  // after an explicit accept, which this fresh profile has not given.
+  const privacyProbe='JSON.stringify({third:performance.getEntriesByType("resource").map(r=>r.name).filter(u=>!u.startsWith(location.origin)),cookies:document.cookie,banner:!!document.querySelector(".cookie-consent"),ga:!!document.querySelector(\'script[src*="googletagmanager"]\'),id:(JSON.parse(document.querySelector("#page-data").textContent).analytics||{}).measurementId,accept:(document.querySelector(".cookie-consent .cookie-accept")||{}).textContent||"",expected:JSON.parse(document.querySelector("#page-data").textContent).ui.consentAccept})';
   for(const route of ['/','/tools/','/tools/claude/','/models/compare/','/docs/getting-started/','/es/','/zh/']){
     await viewport(1280,900);
     await visit(route);
     await until('document.readyState==="complete"');
-    const {third,cookies}=JSON.parse(await evaluate(privacyProbe));
-    check(third.length===0,route+': the page loads '+third.slice(0,3).join(', ')+' from another origin, which no privacy page promises');
-    check(cookies==='',route+': the page sets a cookie ('+cookies+') although the site promises no tracking');
+    const {third,cookies,banner,ga,id,accept,expected}=JSON.parse(await evaluate(privacyProbe));
+    check(third.length===0,route+': the page loads '+third.slice(0,3).join(', ')+' from another origin before analytics consent');
+    check(cookies==='',route+': the page sets a cookie ('+cookies+') before analytics consent');
+    check(banner&&!ga,route+': analytics consent is missing or the tag loads before a choice');
+    check(id==='G-8LM0LPBX9Z',route+': measurement ID is '+id);
+    check(accept===expected&&expected.length>0,route+': the consent button is not in the page language ('+accept+')');
   }
 
   // A 24px square is the smallest comfortable thumb target. Links inside a
@@ -1571,6 +1574,39 @@ try{
   await sleep(300);
   switched=JSON.parse(await evaluate(switchHrefs));
   check(switched.every(h=>h.indexOf('#')<0),'language: the switch carries a fragment the target page does not have ('+switched.join(', ')+')');
+
+  // Consent is a stored choice, not a page-load side effect. Decline keeps the
+  // tag out on the next page; accept is what inserts this property's tag; the
+  // About section can turn it off again.
+  const gaState='JSON.stringify({banner:!!document.querySelector(".cookie-consent"),src:(document.querySelector(\'script[src*="googletagmanager"]\')||{}).src||"",choice:localStorage.getItem("monkeyai-analytics-consent-v1")||"",status:(document.querySelector(".analytics-status")||{}).textContent||"",idLine:(document.querySelector(".analytics-id")||{}).textContent||""})';
+  await viewport(1280,900);
+  await visit('/');
+  await until('document.querySelector(".cookie-consent .cookie-decline")');
+  await evaluate('document.querySelector(".cookie-consent .cookie-decline").click()');
+  let ga=JSON.parse(await evaluate(gaState));
+  check(!ga.banner&&ga.src===''&&ga.choice==='denied','analytics: decline still leaves the banner or loads the tag');
+  await visit('/tools/');
+  ga=JSON.parse(await evaluate(gaState));
+  check(!ga.banner&&ga.src===''&&ga.choice==='denied','analytics: a stored decline loads Google Analytics on the next page');
+  await evaluate('localStorage.removeItem("monkeyai-analytics-consent-v1")');
+  await visit('/zh/');
+  await until('document.querySelector(".cookie-consent .cookie-accept")');
+  const zhAccept=await evaluate('document.querySelector(".cookie-consent .cookie-accept").textContent');
+  check(zhAccept==='同意','analytics: the Chinese banner does not ask in Chinese ('+zhAccept+')');
+  await evaluate('document.querySelector(".cookie-consent .cookie-accept").click()');
+  const requested=await until('!!document.querySelector(\'script[src="https://www.googletagmanager.com/gtag/js?id=G-8LM0LPBX9Z"]\')');
+  ga=JSON.parse(await evaluate(gaState));
+  check(requested&&!ga.banner&&ga.choice==='granted'&&ga.src.includes('id=G-8LM0LPBX9Z'),'analytics: accept does not insert G-8LM0LPBX9Z ('+ga.src+')');
+  await visit('/about/');
+  await until('document.querySelector("#privacy .analytics-id")');
+  ga=JSON.parse(await evaluate(gaState));
+  check(ga.src.includes('id=G-8LM0LPBX9Z')&&ga.idLine.includes('G-8LM0LPBX9Z')&&!ga.banner,'analytics: a stored accept does not keep the tag on the next page');
+  await evaluate('document.querySelector("#privacy .cookie-decline").click()');
+  ga=JSON.parse(await evaluate(gaState));
+  check(ga.choice==='denied'&&ga.status.length>0,'analytics: the privacy section cannot turn measurement off');
+  await visit('/es/');
+  ga=JSON.parse(await evaluate(gaState));
+  check(!ga.banner&&ga.src===''&&ga.choice==='denied','analytics: turning measurement off on the privacy page still loads the tag');
 }catch(error){
   failures.push('harness error: '+error.message);
 }finally{

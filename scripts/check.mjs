@@ -513,6 +513,33 @@ const clientSource=clientAsset?read('dist/assets/'+clientAsset):'';
 expect(/function shortcutLabel\(platform\)\{[^}]*'Ctrl K'/.test(clientSource),'app.js','client script cannot relabel the shortcut for non-Mac keyboards');
 expect(/fetch\(data\.searchIndex/.test(clientSource),'app.js','client script never requests the search asset');
 expect(!/data\.searchItems/.test(clientSource),'app.js','client script still reads an inline search index');
+// GA4 is configured for monkeyai.online, but the tag must not be in the HTML.
+// public/app.js inserts it only after localStorage says the visitor accepted.
+const gaId='G-8LM0LPBX9Z';
+expect(config.googleAnalyticsId===gaId,'config','GA4 measurement ID must be '+gaId);
+expect(/function loadGoogleAnalytics\(\)\s*\{\s*if\(loaded\)return;\s*if\(readConsent\(\)!=='granted'\)return;/.test(clientSource),'app.js','measurement script can load without an accept');
+expect(clientSource.includes("https://www.googletagmanager.com/gtag/js?id='+measurementId"),'app.js','client script does not build the GA4 tag URL from the measurement ID');
+expect(clientSource.includes('monkeyai-analytics-consent-v1'),'app.js','analytics consent is not stored for this browser');
+expect(/if\(choice==='granted'\)loadGoogleAnalytics\(\);\s*else if\(choice!=='denied'\)showBanner\(\);/.test(clientSource),'app.js','a missing or declined choice still loads analytics');
+for(const file of Object.keys(documents)){
+  const html=read('dist/'+file);
+  expect(!/googletagmanager\.com|google-analytics\.com|gtag\(/.test(html),file,'GA tag is in the HTML before cookie consent');
+  const raw=html.match(/<script type="application\/json" id="page-data">([\s\S]*?)<\/script>/);
+  expect(Boolean(raw),file,'page data block missing');
+  if(!raw)continue;
+  let page;
+  try{page=JSON.parse(raw[1]);}catch{error(file,'page data is not valid JSON');continue;}
+  expect(page.analytics&&page.analytics.measurementId===gaId,file,'page data measurement ID is '+(page.analytics&&page.analytics.measurementId));
+}
+for(const locale of locales){
+  const aboutFile=(locale==='en'?'about/index.html':locale+'/about/index.html');
+  const html=read('dist/'+aboutFile);
+  const privacy=html.match(/<section id="privacy"[\s\S]*?<\/section>/);
+  expect(Boolean(privacy),aboutFile,'privacy section missing');
+  expect(html.includes('Google Analytics'),aboutFile,'privacy copy does not name Google Analytics');
+  expect(html.includes('https://policies.google.com/privacy'),aboutFile,'Google privacy policy link missing');
+  expect(privacy&&!privacy[0].includes(gaId),aboutFile,'measurement ID is hardcoded in the privacy article instead of page data');
+}
 for(const file of Object.keys(documents)){
   // The 404 page is a deliberate minimal page with no header search.
   if(file==='404.html')continue;
