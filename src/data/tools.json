@@ -224,40 +224,54 @@
     "category": "coding",
     "mark": "Ol",
     "color": "#79746d",
-    "sourceUrl": "https://ollama.com/",
-    "reviewed": "2026-11-10",
+    "sourceUrl": "https://docs.ollama.com/faq",
+    "additionalSources": [
+      {
+        "url": "https://ollama.com/pricing",
+        "en": "Local use and cloud pricing",
+        "zh": "本地使用与云端计费",
+        "es": "Uso local y tarifas de la nube"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "A practical entry into running open models",
       "seoDescription": "Explore Ollama for running supported open models locally. Choose a model for your hardware and check the data flow of connected tools.",
-      "description": "Ollama provides tools for working with open models, including running supported models locally. It is useful when exploring a model-backed prototype or learning how inference fits into an application. Choose a model that matches your hardware and task, then evaluate it on your own examples. Local operation still requires careful configuration of any connected services or external tools.",
+      "description": "Ollama runs supported models on your computer. You can try a prompt in the terminal, then send the same prompt from an application to the local API on port 11434. While the model is loaded, run ollama ps and read the PROCESSOR column to see whether it uses the CPU, the GPU, or both.",
+      "sourceLabel": "Ollama local FAQ",
       "useCases": [
-        "Try an open model locally",
-        "Explore an AI application prototype",
-        "Compare outputs on your own examples"
+        "Try a downloaded model with a short prompt",
+        "Send the same prompt to /api/chat from your app",
+        "Check where the model is loaded with ollama ps"
       ],
-      "caveat": "Hardware requirements and model licenses vary. Cloud models and external connections have separate data boundaries."
+      "caveat": "Longer contexts and simultaneous requests need more memory. For a local-only setup, set OLLAMA_NO_CLOUD=1 and restart Ollama. This disables Ollama’s cloud models and web search.",
+      "cost": "Running a model on your own hardware requires no Ollama subscription or per-token payment. Ollama bills cloud inference by model and token usage."
     },
     "zh": {
       "tagline": "从运行开放模型开始探索",
       "seoDescription": "了解 Ollama 如何在本地运行受支持的开放模型；选择适合硬件的模型，并检查外部工具的数据流。",
-      "description": "Ollama 提供使用开放模型的工具，包括在本地运行受支持模型。适合学习模型推理如何接入应用，或探索基于模型的原型。先根据硬件和任务选择模型，再使用自己的样例评估结果。即使采用本地运行，也应逐项检查所连接的外部服务与工具的数据边界。",
+      "description": "Ollama 可以在自己的电脑上运行受支持的模型。先在终端试一句提示词，再让应用通过本机 11434 端口的 API 发送同一句话。模型加载后运行 ollama ps，查看 PROCESSOR 一栏，就能知道它用的是 CPU、GPU，还是两者都用。",
+      "sourceLabel": "Ollama 本地运行常见问题",
       "useCases": [
-        "在本地尝试开放模型",
-        "探索 AI 应用原型",
-        "用自己的样例比较输出"
+        "用一句短提示词试跑已下载的模型",
+        "从应用向 /api/chat 发送同一句提示词",
+        "运行 ollama ps 查看模型加载在哪个设备上"
       ],
-      "caveat": "硬件要求与模型许可各不相同，云模型及外部连接具有独立的数据边界。"
+      "caveat": "更长的上下文和并发请求会占用更多内存。如需仅在本地运行，可设置 OLLAMA_NO_CLOUD=1 并重启 Ollama，这会关闭 Ollama 的云模型和网页搜索。",
+      "cost": "在自有硬件上运行模型，无需订阅 Ollama，也无需按词元付费。使用 Ollama 云端推理时，费用取决于所选模型和词元用量。"
     },
     "es": {
       "tagline": "Un acceso práctico a los modelos abiertos",
       "seoDescription": "Descubre Ollama para ejecutar modelos abiertos compatibles en local. Elige según tu equipo y revisa los servicios conectados.",
-      "description": "Ollama ofrece herramientas para trabajar con modelos abiertos, incluida la ejecución local de modelos compatibles. Resulta útil para explorar prototipos o aprender cómo integrar la inferencia en una aplicación. Elige un modelo adecuado para tu equipo y tarea, y evalúalo con ejemplos propios. La ejecución local también exige revisar los servicios conectados y las herramientas externas.",
+      "description": "Ollama ejecuta modelos compatibles en tu equipo. Prueba una pregunta en la terminal y envíala después desde una aplicación a la API local en el puerto 11434. Con el modelo cargado, ejecuta ollama ps y consulta la columna PROCESSOR para ver si usa la CPU, la GPU o ambas.",
+      "sourceLabel": "Preguntas frecuentes sobre el uso local de Ollama",
       "useCases": [
-        "Probar un modelo abierto en local",
-        "Explorar un prototipo de aplicación",
-        "Comparar resultados con ejemplos propios"
+        "Probar un modelo descargado con una pregunta breve",
+        "Enviar la misma pregunta a /api/chat desde tu aplicación",
+        "Ver dónde está cargado el modelo con ollama ps"
       ],
-      "caveat": "Los requisitos de hardware y las licencias varían. Los modelos en la nube y conexiones externas tienen límites de datos distintos."
+      "caveat": "Los contextos más largos y las peticiones simultáneas requieren más memoria. Para trabajar solo en local, configura OLLAMA_NO_CLOUD=1 y reinicia Ollama. Así se desactivan los modelos en la nube y la búsqueda web de Ollama.",
+      "cost": "Ejecutar modelos en tu equipo no requiere suscripción a Ollama ni pago por token. Ollama factura la inferencia en la nube según el modelo y los tokens consumidos."
     },
     "license": {
       "name": "MIT",
@@ -271,43 +285,49 @@
     "category": "coding",
     "mark": "LA",
     "color": "#2f6f73",
-    "sourceUrl": "https://localai.io/",
-    "reviewed": "2026-11-10",
+    "sourceUrl": "https://localai.io/docs/start/quickstart/",
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "Run different AI workloads through one local runtime",
       "seoTitle": "Run AI workloads on your own machine",
       "seoDescription": "Explore LocalAI, an MIT-licensed runtime for local text, vision, voice, and image workloads. Check hardware, models, and data flow.",
-      "description": "LocalAI is an open-source runtime for running language, vision, voice, image, and other model workloads on hardware you control. Its official site describes an OpenAI-compatible API, with additional compatible interfaces, so an existing client can point at a local endpoint. Start with one supported model and a small repeatable request. Local execution changes where inference runs, but downloaded models, connected tools, and any enabled remote features still need their own review.",
+      "description": "LocalAI serves models for tasks such as chat, images and speech on your own machine. To connect an existing chat application, install a chat model from the web interface on port 8080. Try it there first, then send the same question to /v1/chat/completions with the installed model’s name.",
+      "sourceLabel": "LocalAI quickstart",
       "useCases": [
-        "Run a supported model on your own hardware",
-        "Point an existing API client at a local endpoint",
-        "Compare local inference with a hosted service"
+        "Install a chat model from the gallery",
+        "Check its first answer in the web interface",
+        "Reuse the model name in an OpenAI-compatible client"
       ],
-      "caveat": "Hardware, model licenses, and backend support vary. A compatible API does not make every hosted feature available locally."
+      "caveat": "The engine can run on a CPU. For GPU acceleration in a container, choose the image that matches your hardware. Enable authentication before sharing the server on a network.",
+      "cost": "LocalAI’s MIT license lets you run the software without a license fee. For a self-hosted setup, budget separately for the machine, storage and electricity. Check the selected model’s own license before distributing it."
     },
     "zh": {
       "tagline": "用一个本地运行时承载多种 AI 工作",
       "seoTitle": "在自己的机器上运行 AI 工作",
       "seoDescription": "了解采用 MIT 许可的 LocalAI：在本地运行文本、视觉、语音和图像等工作负载，并核对硬件、模型与数据流。",
-      "description": "LocalAI 是开源运行时，可在你控制的硬件上运行语言、视觉、语音、图像等模型工作负载。官网介绍它提供兼容 OpenAI 的 API，并支持其他兼容接口，因此现有客户端可以改指向本地端点。建议先选择一个受支持的模型和一项可重复的小请求。本地执行改变的是推理位置；下载的模型、连接的工具以及启用的远程功能，仍需分别检查许可和数据边界。",
+      "description": "LocalAI 可以在自己的机器上运行对话、图像、语音等模型。要接入已有的聊天应用，先在 8080 端口的网页界面从模型库安装一个对话模型。先在网页里问一句，再把相同的问题发给 /v1/chat/completions，请求里填刚安装的模型名称。",
+      "sourceLabel": "LocalAI 快速入门",
       "useCases": [
-        "在自有硬件上运行受支持的模型",
-        "把现有 API 客户端指向本地端点",
-        "比较本地推理与托管服务"
+        "从模型库安装对话模型",
+        "在网页界面查看第一条回答",
+        "在兼容 OpenAI 的客户端使用同一模型名称"
       ],
-      "caveat": "硬件、模型许可和后端支持各不相同。API 兼容并不代表所有托管功能都能在本地使用。"
+      "caveat": "引擎支持在 CPU 上运行。要在容器里使用 GPU 加速，需选择与硬件匹配的镜像。在网络上共享服务前，请先开启身份验证。",
+      "cost": "LocalAI 软件采用 MIT 许可，运行软件无需支付许可费。自建时应单独估算机器、存储和电费。分发模型前还要查看该模型自己的许可。"
     },
     "es": {
       "tagline": "Ejecuta distintas cargas de IA en un entorno local",
       "seoTitle": "Ejecuta cargas de IA en tu equipo",
       "seoDescription": "Descubre LocalAI, un entorno con licencia MIT para texto, visión, voz e imágenes en local. Revisa hardware, modelos y datos.",
-      "description": "LocalAI es un entorno de ejecución de código abierto para modelos de lenguaje, visión, voz, imagen y otras cargas en hardware que controlas. Su sitio oficial describe una API compatible con OpenAI y otras interfaces compatibles, de modo que un cliente existente puede apuntar a un endpoint local. Empieza con un modelo compatible y una petición pequeña y repetible. La ejecución local cambia dónde ocurre la inferencia, pero los modelos descargados, las herramientas conectadas y las funciones remotas activadas requieren su propia revisión.",
+      "description": "LocalAI ejecuta modelos de chat, imagen y voz en tu propio equipo. Para conectar una aplicación de chat, instala un modelo desde la interfaz web en el puerto 8080. Pruébalo allí y envía después la misma pregunta a /v1/chat/completions con el nombre del modelo instalado.",
+      "sourceLabel": "Guía de inicio de LocalAI",
       "useCases": [
-        "Ejecutar un modelo compatible en tu hardware",
-        "Apuntar un cliente API a un endpoint local",
-        "Comparar inferencia local y un servicio alojado"
+        "Instalar un modelo de chat desde el catálogo",
+        "Comprobar su primera respuesta en la interfaz web",
+        "Usar el mismo nombre de modelo en un cliente compatible con OpenAI"
       ],
-      "caveat": "El hardware, las licencias y los backends varían. Una API compatible no pone todas las funciones alojadas a disposición local."
+      "caveat": "El motor puede funcionar con CPU. Para usar la GPU en un contenedor, elige la imagen correspondiente a tu hardware. Activa la autenticación antes de compartir el servidor en la red.",
+      "cost": "La licencia MIT de LocalAI permite ejecutar el programa sin pagar por la licencia. Si lo alojas por tu cuenta, calcula aparte el coste del equipo, el almacenamiento y la electricidad. Consulta la licencia del modelo antes de distribuirlo."
     },
     "license": {
       "name": "MIT",

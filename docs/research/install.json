@@ -46,5 +46,47 @@
     "No universal upgrade path or independent signature verification is asserted.",
     "Database export applies only when MONKEYAI_DATABASE_URL is not overridden to another database; external PostgreSQL or S3 endpoints require their own coordinated backups. Keep db running for pg_dump and stop all application/object writers through the consistent backup window.",
     "The downloaded bootstrap begins with #!/bin/sh, explicitly instructs sudo sh on non-root invocation, and invokes the packaged install.sh with sh. The official tutorial invokes the same bootstrap with bash; its POSIX shell entrypoint also supports the documented sudo sh sequence."
-  ]
+  ],
+  "installerRecheck": {
+    "scope": "install-with-official-installer",
+    "readOn": "2026-12-04",
+    "method": "Read the official documentation article bodies in their server-rendered HTML, inspected the bootstrap as text, and read the upstream repository README. No installation, password reset, login or model request was performed.",
+    "sources": [
+      {
+        "url": "https://work.docs.baizhi.cloud/node/01a14442-25b2-7c57-80f6-9436f2f5387d",
+        "updatedAt": "2026-12-03",
+        "evidence": "Linux amd64 or arm64, root, minimum 1 CPU core, 1 GB RAM and 15 GB free disk. Docker Engine must run and Compose must be at least 2.20. The online path needs the release service and image registry. The offline bundle includes Docker, Compose and images. The guide links architecture-specific downloads, requests an empty directory and a user-reachable HTTPS URL, and allows private ingress."
+      },
+      {
+        "url": "https://release.monkeycode-ai.com/public/monkeyai-install.sh",
+        "evidence": "The shell bootstrap checks Linux, architecture, root and a SHA-256 tool. An explicit MONKEYAI_VERSION selects the published version. Otherwise it reads latest.json and verifies the manifest against the release checksum. It checks the online archive before extracting it and names the packaged read-only preflight invocation. The release service supplies the expected digest."
+      },
+      {
+        "url": "https://work.docs.baizhi.cloud/node/01a1443e-a1e4-7f37-84a0-0c78fb01686c",
+        "updatedAt": "2026-12-03",
+        "evidence": "Documents registry reachability and HTTP 401, 80/443 defaults, older Compose fallback ports, HTTP redirects, certificate issuer and address matching, installer-managed retry via .monkeyai.json, six healthy services and one successful migration, and Compose recreation after configuration changes."
+      },
+      {
+        "url": "https://work.docs.baizhi.cloud/node/01a23adc-53fb-73a0-9335-74a85880d052",
+        "updatedAt": "2026-12-03",
+        "evidence": "MONKEYAI_PUBLIC_URL gives the member-facing address. Clients retain the complete HTTPS URL and custom port, and may require the office network or a VPN. Fresh installations keep the initial admin password out of .env. The documented interactive administrator reset returns new credentials and invalidates that administrator’s sessions. Members contact the team administrator."
+      },
+      {
+        "url": "https://work.docs.baizhi.cloud/node/01a161a6-a508-7b4d-9178-693e8effcc22",
+        "updatedAt": "2026-11-26",
+        "evidence": "Production sizing depends on task concurrency, file volume and where inference runs. External models or tools can receive task content. Members of existing teams use their team's server, and exceeding the ten free seats requires importing a product license."
+      },
+      {
+        "url": "https://github.com/chaitin/MonkeyAI",
+        "evidence": "The upstream README describes 1 core and 1 GB RAM as a lightweight start, links the deployment guide and identifies the repository license as AGPL-3.0."
+      }
+    ],
+    "corrections": [
+      "The 2026-11-10 and 2026-11-26 reads documented different form fields, credential output and password-recovery advice. For a fresh install the 2026-12-03 installation and login guides take precedence. They document a default administrator and clarify the initial password is not written to .env.",
+      "The earlier installation wording about a default self-signed certificate omitted issuer and address details. The revised troubleshooting guide describes a shared certificate pre-issued by the Baizhi Office CA and requires a trusted certificate matching the address for real sign-in."
+    ],
+    "limits": [
+      "These are publisher instructions for a new packaged install. The installed release, capacity under real workloads, behavior of older packages and certificate trust on a particular device remain unverified. Pinned source deployment and migration notes above retain their original review dates."
+    ]
+  }
 }
