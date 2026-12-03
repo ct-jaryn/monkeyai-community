@@ -506,6 +506,8 @@
     "category": "Self-hosting",
     "readMinutes": 8,
     "sourceUrls": [
+      "https://github.com/chaitin/MonkeyAI/blob/main/LICENSE",
+      "https://work.baizhi.cloud/#pricing",
       "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/README.md",
       "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/README.md",
       "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/docker-compose.yml",
@@ -523,7 +525,7 @@
           "heading": "Decide what your server will own",
           "paragraphs": [
             "Self-hosting lets your team manage the server, stored team data, access, backups, and upgrades. The upstream README describes a lightweight starting configuration of one CPU core and 1 GB of memory. Treat that line as the README's lightweight start, not as a measured capacity. The installation tutorial checked on 2026-11-26 still lists at least 1 core, 1 GB of memory and 15 GB of free disk, and a separate page the same day gives a headcount table. Neither line sizes a machine that runs a local model. The section below keeps those sources apart. The v20261026 changelog says MonkeyAI was publicly released as open source and supports private deployment and enterprise team administration. Open source and private deployment do not mean external models, tools, or hosted services are free; check current prices, quotas, and licenses with the provider and in the product.",
-            "Before installation, choose an administrator, a server address, and a plan for backups and maintenance. Review the current official deployment documentation. This community guide explains the decisions and checks around deployment; it does not replace the upstream operating instructions or claim that an installation has been tested on your infrastructure."
+            "Choose who will maintain the server and its backups. If your team plans to change MonkeyAI itself, keep the source for the version you run. The repository’s AGPL-3.0 license, checked on 2026-12-04, permits running the unmodified program under section 2. Under section 13, if you modify it and people interact with that version over a network, you must prominently offer those users a way to download its corresponding source at no charge."
           ],
           "bullets": [
             "Use a test environment for your first deployment.",
@@ -568,7 +570,7 @@
           "heading": "Separate the server floor from a local-model machine",
           "paragraphs": [
             "The machine-sizing page checked on 2026-11-26 says it estimates whether capacity fits, not how fast a task runs. It says the server minimum still follows the installation tutorial: Linux on amd64 or arm64, at least 1 core, 1 GB of memory, and 15 GB of free disk. When models are reached through an external API, that page says you usually should not size the server by its video-memory rules. It also says the count is how many tasks run at once on that machine, not how many people are on the team. This site did not run those workloads.",
-            "The server-requirements page, published on 2026-11-26, is a different table. It describes one centralized Linux server for the company. It says the minimum column fits a stable headcount that has not turned on a knowledge base, and the recommended column leaves room for growth, a knowledge base, or long-term audit logs. Its storage note is an office estimate, not a measurement by this community: about 50 MB of session and log data per person per month, about 600 GB a year at 1,000 people, plus about 1 GB of raw knowledge-base files per person. It says 2 TB at that headcount covers more than two years, and it suggests mounting the data disk at /data. The first row is labeled as the free edition on that page. This site did not check what that edition includes."
+            "The server-requirements page, published on 2026-11-26, is a different table. It describes one centralized Linux server for the company. It says the minimum column fits a stable headcount that has not turned on a knowledge base, and the recommended column leaves room for growth, a knowledge base, or long-term audit logs. Its storage note is an office estimate, not a measurement by this community: about 50 MB of session and log data per person per month, about 600 GB a year at 1,000 people, plus about 1 GB of raw knowledge-base files per person. It says 2 TB at that headcount covers more than two years, and it suggests mounting the data disk at /data. The first row is labeled as the free edition on that page. The vendor’s edition comparison, checked on 2026-12-04, sets the free limit at ten team seats. Adding disk or CPU leaves that limit in place."
           ],
           "bullets": [
             "Use the headcount table for the MonkeyAI server when models stay on an external API.",
@@ -625,7 +627,7 @@
           "heading": "确定自己负责的运行范围",
           "paragraphs": [
             "自托管让团队自行管理服务器、团队数据、访问权限、备份和升级。上游 README 给出的轻量起步配置是 1 核 CPU、1 GB 内存。这是 README 里的轻量起步，不是实测容量。2026-11-26 核对的安装教程仍写明不少于 1 核、1 GB 内存和 15 GB 可用磁盘，同一天的另一页给出按人数的服务器表。这两处都不是本机运行语言模型的整机规格。下一节把这些来源分开。v20261026 更新日志说明，百智办公正式对外开源发布，并支持私有化部署与企业级团队管控。开源和私有化部署不等于外部模型、工具或托管服务没有费用，当前价格、额度和授权仍需在服务商与产品中核对。正式使用前应按实际情况评估。",
-            "安装前先确定管理员、服务器访问地址，以及备份和维护安排。请阅读当前官方部署文档。本社区指南解释部署前后的决策与检查，不替代上游运维说明，也不表示已经在你的基础设施上完成安装验证。第一次部署适合先放在测试环境，熟悉流程后再接入团队资料。"
+            "安装前先确定由谁维护服务器和备份。如果团队打算修改百智办公的代码，请保存实际运行版本的对应源码。2026-12-04 核对的仓库许可证为 AGPL-3.0。第 2 条允许直接运行未修改的程序。按第 13 条，如果你修改了程序，且用户通过网络与修改版交互，就必须在显眼位置向这些用户提供免费下载该版本对应源码的途径。"
           ],
           "bullets": [
             "首次部署先使用测试环境。",
@@ -670,7 +672,7 @@
           "heading": "分开服务器下限和本机模型",
           "paragraphs": [
             "2026-11-26 核对的整机选型页写明，它评估的是容量够不够放下，不是实测能跑多快。服务端最低配置仍以安装教程为准：Linux（amd64 或 arm64），不少于 1 核、1 GB 内存和 15 GB 可用磁盘。模型走外部 API 时，该页说明通常不必按显存规则来选服务器。它还写明，规模指的是同一台机器上同时运行的任务数，不是团队总人数。本站没有运行这些负载。",
-            "2026-11-26 发布的服务器资源需求页是另一张表。它描述一台集中式 Linux 服务器供全公司使用，并说明最低配置适用于人员规模稳定、尚未启用知识库的场景；推荐配置留出增长余量，适用于人员持续增加、启用知识库或需长期保存审计记录。存储说明是办公场景的估算，不是本社区的测量：人均每月约 50 MB 会话与日志，1000 人规模一年约 600 GB，知识库另按人均约 1 GB 原始文件预留。该页认为这一规模配置 2 TB 可覆盖两年以上，并建议把数据盘独立挂载到 /data。第一行在该页标为免费版。本站没有核对该版本包含什么。"
+            "2026-11-26 发布的服务器资源需求页是另一张表。它描述一台集中式 Linux 服务器供全公司使用，并说明最低配置适用于人员规模稳定、尚未启用知识库的场景；推荐配置留出增长余量，适用于人员持续增加、启用知识库或需长期保存审计记录。存储说明是办公场景的估算，不是本社区的测量：人均每月约 50 MB 会话与日志，1000 人规模一年约 600 GB，知识库另按人均约 1 GB 原始文件预留。该页认为这一规模配置 2 TB 可覆盖两年以上，并建议把数据盘独立挂载到 /data。第一行在该页标为免费版。2026-12-04 核对的官方版本对照表把免费版上限定为 10 个团队席位。增加磁盘容量或 CPU 核数不会增加席位。"
           ],
           "bullets": [
             "外部 API 时按人数看服务器。",
@@ -727,7 +729,7 @@
           "heading": "Define qué administrará tu equipo",
           "paragraphs": [
             "El alojamiento propio permite gestionar el servidor, los datos del equipo, el acceso, las copias y las actualizaciones. El README describe una configuración inicial ligera de un núcleo de CPU y 1 GB de memoria. Es el inicio ligero del README, no una capacidad medida. El tutorial de instalación revisado el 2026-11-26 sigue pidiendo al menos 1 núcleo, 1 GB de memoria y 15 GB de disco libre, y otra página del mismo día da una tabla por número de personas. Ninguna de las dos cifra el tamaño de una máquina que ejecuta un modelo local. La sección siguiente separa esas fuentes. El registro v20261026 indica que MonkeyAI se publicó como código abierto y admite despliegue privado y administración de equipo empresarial. El código abierto y el despliegue privado no significan que los modelos externos, las herramientas o los servicios alojados sean gratuitos; confirma precios, cuotas y licencias actuales con el proveedor y en el producto.",
-            "Antes de instalar, asigna un administrador, elige una dirección y prepara un plan de mantenimiento y copias. Lee la documentación de despliegue vigente. Esta guía explica decisiones y comprobaciones; no sustituye las instrucciones operativas ni afirma que la instalación se haya validado en tu infraestructura."
+            "Decide quién mantendrá el servidor y sus copias de seguridad. Si el equipo va a modificar MonkeyAI, conserva el código fuente de la versión que ejecute. La sección 2 de la licencia AGPL-3.0 del repositorio, consultada el 2026-12-04, permite ejecutar el programa sin modificar. Según la sección 13, si modificas el programa y hay usuarios que interactúan con esa versión por red, debes ofrecerles de forma visible la posibilidad de descargar gratis el código fuente correspondiente."
           ],
           "bullets": [
             "Empieza en un entorno de prueba.",
@@ -772,7 +774,7 @@
           "heading": "Separa el mínimo del servidor de una máquina con modelo local",
           "paragraphs": [
             "La página de dimensionado de la máquina revisada el 2026-11-26 dice que estima si la capacidad cabe, no lo rápido que corre una tarea. Dice que el mínimo del servidor sigue el tutorial de instalación: Linux amd64 o arm64, al menos 1 núcleo, 1 GB de memoria y 15 GB de disco libre. Cuando los modelos se alcanzan por una API externa, esa página dice que normalmente no hay que dimensionar el servidor por las reglas de memoria de vídeo. También dice que la cifra es cuántas tareas corren a la vez en esa máquina, no cuántas personas hay en el equipo. Este sitio no ejecutó esas cargas.",
-            "La página de requisitos del servidor, publicada el 2026-11-26, es otra tabla. Describe un servidor Linux centralizado para toda la empresa. Dice que la columna mínima encaja con una plantilla estable que no ha activado una base de conocimiento, y que la columna recomendada deja margen para el crecimiento, una base de conocimiento o registros de auditoría a largo plazo. Su nota de almacenamiento es una estimación de oficina, no una medición de esta comunidad: unos 50 MB de sesiones y registros por persona y mes, unos 600 GB al año con 1.000 personas, más cerca de 1 GB de archivos originales de la base de conocimiento por persona. Dice que 2 TB con esa plantilla cubre más de dos años, y sugiere montar el disco de datos en /data. La primera fila está etiquetada como edición gratuita en esa página. Este sitio no comprobó qué incluye esa edición."
+            "La página de requisitos del servidor, publicada el 2026-11-26, es otra tabla. Describe un servidor Linux centralizado para toda la empresa. Dice que la columna mínima encaja con una plantilla estable que no ha activado una base de conocimiento, y que la columna recomendada deja margen para el crecimiento, una base de conocimiento o registros de auditoría a largo plazo. Su nota de almacenamiento es una estimación de oficina, no una medición de esta comunidad: unos 50 MB de sesiones y registros por persona y mes, unos 600 GB al año con 1.000 personas, más cerca de 1 GB de archivos originales de la base de conocimiento por persona. Dice que 2 TB con esa plantilla cubre más de dos años, y sugiere montar el disco de datos en /data. La primera fila está etiquetada como edición gratuita en esa página. La comparativa oficial de ediciones, consultada el 2026-12-04, fija el límite gratuito en diez plazas. Ampliar el disco o la CPU mantiene ese límite."
           ],
           "bullets": [
             "Usa la tabla por personas para el servidor MonkeyAI cuando los modelos siguen en una API externa.",
@@ -821,7 +823,7 @@
         }
       ]
     },
-    "reviewed": "2026-11-26",
+    "reviewed": "2026-12-04",
     "relatedSlugs": [
       "what-is-monkeyai",
       "install-with-official-installer",

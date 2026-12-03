@@ -94,6 +94,26 @@ Read from the server-rendered pages, without signing in or installing:
 
 The community page `docs/what-is-monkeyai` records those statements. It does not copy the competitor grid or a price.
 
+## Recheck, 2026-12-04
+
+### Editions, clients and self-hosting
+
+- The [edition table](https://work.baizhi.cloud/#pricing) lists the free edition at CNY 0 for up to ten team seats. A team needing a cloud computer, custom branding, agent hosting, automatic publication or vendor support is directed to the paid edition. The table also distinguishes the sets of built-in AI resources. The paid fee, contracted seats, cloud computer allowance and supported publication destinations are unknown from these pages. The [consultation form](https://baizhi.cloud/consult) has a MonkeyAI product option.
+- The [product homepage](https://work.baizhi.cloud/#clients) distinguishes browsing the demo console from connecting a client to the demo or team server. The [desktop project guide](https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658) describes the local working folder and generated files. The [upstream README](https://raw.githubusercontent.com/chaitin/MonkeyCode/main/README.md) and [product FAQ](https://work.docs.baizhi.cloud/node/01a161a6-a508-7b4d-9178-693e8effcc22) describe control of team data on a self-hosted server and the content that can go to a configured model or tool. The fee for processing one report is unknown. The [China App Store listing](https://apps.apple.com/cn/app/id6829699295) describes taking over a desktop session from an iPhone. The platform download table retains its 2026-11-26 observation date.
+- The [repository](https://github.com/chaitin/MonkeyAI) links the [AGPL-3.0 license](https://github.com/chaitin/MonkeyAI/blob/main/LICENSE). Section 2 permits running the unmodified program. Section 13 requires anyone running a modified version that users interact with remotely to prominently offer them free access to that version’s corresponding source over the network. The product FAQ separately describes importing a product license for seats above the free allowance.
+
+### Installation
+
+- The [installation guide](https://work.docs.baizhi.cloud/node/01a14442-25b2-7c57-80f6-9436f2f5387d), [troubleshooting guide](https://work.docs.baizhi.cloud/node/01a1443e-a1e4-7f37-84a0-0c78fb01686c) and [login guide](https://work.docs.baizhi.cloud/node/01a23adc-53fb-73a0-9335-74a85880d052) carry 2026-12-03 updates. Their article bodies describe the Docker Compose 2.20 minimum, online registry access, what the offline bundle contains, private network access, and how the configured HTTPS address and certificate affect sign-in.
+- Fresh installations display the initial administrator credentials at completion and omit that password from the environment file. The login guide documents an interactive host-side reset that invalidates the administrator’s existing sessions. The [bootstrap script](https://release.monkeycode-ai.com/public/monkeyai-install.sh) was inspected as text for its release selection, checksum and preflight instructions. The [installation evidence record](research/install.json) preserves the prior observations alongside this recheck.
+
+### Directory tools
+
+- The [Ollama local FAQ](https://docs.ollama.com/faq) explains the local API, memory use, processor inspection and how to disable cloud features. The [pricing page](https://ollama.com/pricing) distinguishes running on your own hardware from metered cloud inference. The [repository license](https://github.com/ollama/ollama/blob/main/LICENSE) covers the Ollama software.
+- The [LocalAI quickstart](https://localai.io/docs/start/quickstart/) describes installing a model, trying it in the web interface and calling the API with its installed name. It covers CPU use, hardware-specific GPU images and authentication before exposing the service. The [MIT license](https://github.com/mudler/LocalAI/blob/master/LICENSE) permits using the software without a license fee. Actual hardware, storage and energy costs depend on the installation.
+
+These were document and source reads. No product was installed, no quote was requested, and no service throughput or model bill was measured.
+
 ## Editorial choices
 
 - English is the international default, with Chinese and Spanish help content.
