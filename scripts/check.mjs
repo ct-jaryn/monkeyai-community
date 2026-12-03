@@ -19,7 +19,7 @@ try{
   config=JSON.parse(read('site.config.json'));
   manifest=JSON.parse(read('route-manifest.json'));
   tools=JSON.parse(read('src/data/tools.json'));
-  guides=['guides.json','model-selection-guide.json','docs-install.json','docs-model-integration.json','docs-mcp-faq.json','docs-client-usage.json','docs-scenarios.json'].flatMap(file=>JSON.parse(read('src/data/'+file)));
+  guides=['docs-product-faq.json','guides.json','model-selection-guide.json','docs-install.json','docs-model-integration.json','docs-mcp-faq.json','docs-client-usage.json','docs-scenarios.json'].flatMap(file=>JSON.parse(read('src/data/'+file)));
   models=[...JSON.parse(read('src/data/models-core.json')),...JSON.parse(read('src/data/models-extended.json'))];
   logos=JSON.parse(read('src/data/logos.json'));
   logoSources=JSON.parse(read('docs/logo-sources.json'));
@@ -484,9 +484,11 @@ expect(guidePages===guides.length*3,'docs','expected '+guides.length*3+' guide p
 // Each guide card carries a searchable digest, and the filter page used to copy
 // whole paragraphs into it. That made /docs/ four times heavier than any other
 // page, so the digest now keeps the title, description, headings and bullets.
+// The compressed cap is the whole index, so it moves when a guide is added.
+// 23 KB still leaves the paragraph-sized digest failure to the character budget.
 for(const file of ['dist/docs/index.html','dist/zh/docs/index.html','dist/es/docs/index.html']){
   const html=read(file),compressed=zlib.gzipSync(Buffer.from(html)).length;
-  expect(compressed<=22528,file,'guide index is '+Math.round(compressed/1024)+' KB compressed, over the 22 KB budget');
+  expect(compressed<=23552,file,'guide index is '+Math.round(compressed/1024)+' KB compressed, over the 23 KB budget');
   const digests=[...html.matchAll(/data-search="([^"]*)"/g)].map(match=>match[1]);
   expect(digests.length>20,file,'the guide index no longer carries a digest per guide');
   expect(digests.reduce((sum,digest)=>sum+digest.length,0)<=42000,file,'guide digests total over 42 000 characters, which means prose is back in them');
@@ -867,6 +869,15 @@ for(const guide of guides){
     try{const nodes=JSON.parse(doc.jsonld[0])['@graph'],page=nodes.find(n=>n.url===new URL(route,origin).href&&n['@type']==='Article');
       expect(page?.dateModified===(guide.reviewed||config.updated),route,'article dateModified must match the guide review date');
       for(const source of guide.sourceUrls||[])expect(page?.citation?.includes(source),route,`article JSON-LD is missing cited source ${source}`);
+      if(guide.faq){
+        const faqNode=nodes.find(n=>n['@type']==='FAQPage');
+        expect(Boolean(faqNode)&&Array.isArray(faqNode.mainEntity)&&faqNode.mainEntity.length===tr.sections.length,route,'FAQ schema must list every section as a question');
+        if(faqNode)tr.sections.forEach((section,i)=>{
+          const question=faqNode.mainEntity[i];
+          expect(question?.['@type']==='Question'&&question.name===section.heading,route,`FAQ question ${i+1} does not match the visible heading`);
+          expect(question?.acceptedAnswer?.text===(section.paragraphs||[]).join(' '),route,`FAQ answer ${i+1} does not match the visible paragraphs`);
+        });
+      }else expect(!nodes.some(n=>n['@type']==='FAQPage'),route,'FAQ schema is present on a guide that is not a FAQ');
     }catch(e){error(route,`cannot inspect guide article JSON-LD: ${e.message}`);}
   }
 }
@@ -882,6 +893,8 @@ for(const l of Object.keys(languages)){
     expect(compareDoc?.hrefs.includes(localizedPath(l,`models/${model.slug}`)),localizedPath(l,'models/compare'),`comparison does not link to ${model.slug}`);
   }
   expect(modelsDoc?.hrefs.includes(localizedPath(l,'models/compare')),localizedPath(l,'models'),'model directory has no comparison entry');
+  const homeDoc=documents[htmlPath(localizedPath(l,''))];
+  expect(homeDoc?.hrefs.includes(localizedPath(l,'docs/what-is-monkeyai')),localizedPath(l,''),'home page does not link the product FAQ');
   for(const guide of guides)expect(docsDoc?.hrefs.includes(localizedPath(l,`docs/${guide.slug}`)),localizedPath(l,'docs'),`guide ${guide.slug} missing from guide directory`);
 }
 const requiredBrands=new Set([...tools,...models].map(x=>x.slug));

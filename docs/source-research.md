@@ -84,6 +84,16 @@ Fetched the same day, from the server-rendered pages, and not by running an inst
 
 No package was installed, and no knowledge base was created.
 
+## Recheck, 2026-12-03
+
+Read from the server-rendered pages, without signing in or installing:
+
+- [其他常见问题](https://work.docs.baizhi.cloud/node/01a161a6-a508-7b4d-9178-693e8effcc22), node `updated_at` 2026-11-26. Product scope, non-programmer use, shared resources, private-deployment data boundary, open source, free and paid edition differences, how to start, and the install baseline of Linux amd64 or arm64, root, at least 1 core, 1 GB of memory, and 15 GB of free disk. The page says the free edition allows at most 10 team seats and that exceeding that allowance requires importing a license. It does not print a currency price. It points price questions to https://baizhi.cloud/consult.
+- [百智办公介绍](https://work.docs.baizhi.cloud/node/01a14440-f426-72fc-82fd-417386794cec), node `updated_at` 2026-11-25. The plan section states the same 10-seat free allowance, and says the free edition does not include a cloud computer or technical support while the paid edition does, with a larger set of built-in content. Seat counts for the paid edition are left to consultation. The page also shows a comparison grid against other products. That grid was not copied.
+- `https://github.com/chaitin/MonkeyCode` returned HTTP 301 to `https://github.com/chaitin/MonkeyAI`. The LICENSE file at `https://raw.githubusercontent.com/chaitin/MonkeyAI/main/LICENSE` opened with the GNU Affero General Public License, version 3. The raw file at the old MonkeyCode path also returned that license text with HTTP 200.
+
+The community page `docs/what-is-monkeyai` records those statements. It does not copy the competitor grid or a price.
+
 ## Editorial choices
 
 - English is the international default, with Chinese and Spanish help content.

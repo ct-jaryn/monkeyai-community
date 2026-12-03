@@ -1,0 +1,262 @@
+[
+  {
+    "slug": "what-is-monkeyai",
+    "category": "Start here",
+    "docGroup": "start",
+    "faq": true,
+    "reviewed": "2026-12-03",
+    "readMinutes": 8,
+    "sourceUrls": [
+      "https://work.docs.baizhi.cloud/node/01a161a6-a508-7b4d-9178-693e8effcc22",
+      "https://work.docs.baizhi.cloud/node/01a14440-f426-72fc-82fd-417386794cec",
+      "https://github.com/chaitin/MonkeyCode",
+      "https://github.com/chaitin/MonkeyAI/blob/main/LICENSE",
+      "https://baizhi.cloud/consult"
+    ],
+    "relatedSlugs": [
+      "getting-started",
+      "choose-a-monkeyai-client",
+      "self-hosting",
+      "configure-team-model",
+      "use-a-knowledge-base",
+      "skills-and-experts"
+    ],
+    "en": {
+      "title": "What MonkeyAI is, and how to start",
+      "description": "What MonkeyAI does, who can use it, what a team shares, where data goes, and how the free and paid editions differ. Checked 2026-12-03.",
+      "sections": [
+        {
+          "heading": "How is MonkeyAI different from a chat tool?",
+          "paragraphs": [
+            "MonkeyAI, called 百智办公 in Chinese, is the team workspace maintained in the public repository the official FAQ links. The FAQ checked on 2026-12-03 describes it as doing more than answering a question: you can ask it to produce a presentation, work through a spreadsheet, write code, or take on a design task. An administration console is where the team manages shared resources, who may use them, and usage.",
+            "This page is an independent summary of that FAQ and of the product introduction read the same day. It is not the official website. The introduction also shows a grid comparing MonkeyAI with other products. That grid is a vendor chart, not a test this site ran, so it is not copied here."
+          ]
+        },
+        {
+          "heading": "Can I use MonkeyAI without writing code?",
+          "paragraphs": [
+            "Yes for ordinary office and creative work. The same FAQ says those tasks can be described in everyday language, for example turning source material into a report deck or asking for an analysis of a spreadsheet. Bring the files, say what the result is for, and say what a finished deliverable must contain.",
+            "The FAQ also says to review the result when the task needs professional judgment or the figures matter. A clear request does not turn the output into a certified record."
+          ]
+        },
+        {
+          "heading": "What can a team share?",
+          "paragraphs": [
+            "The FAQ names six kinds of shared AI resources: large models, knowledge bases, skills, experts, connectors (MCP), and rules. An administrator can decide who may use each one, look at usage audits and usage statistics, and manage billing for resource use.",
+            "A shared resource is not a shared password. People see what an administrator has granted or what another member has shared with them. The model, knowledge-base, and skills guides linked from this page go further into those resources."
+          ]
+        },
+        {
+          "heading": "Can a team connect its own models and tools?",
+          "paragraphs": [
+            "Yes. The FAQ says a team can configure its own model service and can attach tools through MCP connectors, then combine those with knowledge bases, skills, and rules so the workspace follows the team's own process.",
+            "Field-by-field setup stays on the official model and connector pages. This summary does not invent endpoint names, and it does not claim that any particular provider is built in."
+          ]
+        },
+        {
+          "heading": "Does a private server keep every request inside the company?",
+          "paragraphs": [
+            "The product can run on a server the organization controls. The FAQ says that is not the same as keeping every request on that server: when a task uses an external model or an external tool, the relevant content may be sent to that service.",
+            "The product introduction, whose page timestamp is 2026-11-25 and which was read on 2026-12-03, draws the same line. Team data can remain on the team's server, and the team chooses access, backup, and retention. External models and tools are a separate hop. Pick them against the team's own security requirements."
+          ]
+        },
+        {
+          "heading": "Is MonkeyAI open source?",
+          "paragraphs": [
+            "The FAQ says the code can be read, changed, and built on, and that use, modification, and distribution follow the license in the GitHub repository. The FAQ still links https://github.com/chaitin/MonkeyCode. On 2026-12-03 that address redirected to https://github.com/chaitin/MonkeyAI, and the LICENSE file there was the GNU Affero General Public License, version 3.",
+            "That license name is what the file said on that date. It is not legal advice. Other files in the project can carry different terms, so read the license that applies to the code you want to change or ship."
+          ]
+        },
+        {
+          "heading": "How do the free and paid editions differ?",
+          "paragraphs": [
+            "The introduction's plan section, timestamped 2026-11-25, and the FAQ, timestamped 2026-11-26, were both read on 2026-12-03. Neither page printed a currency price. The FAQ says to try the product first and then choose from team size and the services you need. It also says published entitlements, quotas, and prices are the authority, and that a demo quota is not an estimate of production use. For a current quote it points to https://baizhi.cloud/consult.",
+            "On those pages the free edition allows at most 10 team seats, does not include a cloud computer (云电脑) or technical support, and includes a basic set of built-in content. The paid edition leaves the seat count to a consultation, includes a cloud computer and technical support, and includes a larger set of built-in content. The FAQ adds that a team which needs more seats than the free allowance has to import a license. The introduction says a team can start by deploying the free edition itself. This community site does not sell seats and does not set those terms. The rows below repeat only what those two pages stated."
+          ],
+          "table": {
+            "caption": "Edition differences stated on the official introduction, read on 2026-12-03",
+            "headers": ["Topic", "Free edition", "Paid edition"],
+            "rows": [
+              ["Team seats", "At most 10", "Ask for a seat plan"],
+              ["Cloud computer", "Not included", "Included"],
+              ["Technical support", "Not included", "Included"],
+              ["Built-in content", "A basic set", "A larger built-in set"]
+            ]
+          }
+        },
+        {
+          "heading": "Do I have to install MonkeyAI before I try a task?",
+          "paragraphs": [
+            "Looking around does not require an install. The FAQ says you can open the demonstration administration console in a browser and learn the product there. Running a task is a different step: download a client and connect it to the demonstration server or to your team's server.",
+            "Someone joining a team that already runs a server does not deploy another copy. Hosting your own server is optional and is covered by the installation tutorial the FAQ links. Which client packages the download page offered is recorded, with the date of that check, in the client guide on this site."
+          ]
+        },
+        {
+          "heading": "What size server does an install need?",
+          "paragraphs": [
+            "The FAQ says to separate a machine that can boot the service from a machine that can carry the real workload. It restates the installation tutorial's baseline: Linux on amd64 or arm64, run as root, at least 1 CPU core, at least 1 GB of memory, and at least 15 GB of free disk. It calls that the line for getting the service running, not a production capacity.",
+            "For a server that will serve the team, the same FAQ says to weigh how many tasks run at once, how large the files are, and whether the model runs on that machine or at an external service, then confirm the choice with the people doing the deployment. Later headcount and knowledge-base figures stay in the self-hosting guide on this site and are not repeated here."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "百智办公是什么，怎样开始",
+      "description": "说明百智办公能做什么、谁能用、团队能共享什么、数据会到哪里、源码许可证，以及免费版和付费版的差别。核对日期为 2026-12-03。",
+      "sections": [
+        {
+          "heading": "它和只回答问题的聊天工具差在哪里？",
+          "paragraphs": [
+            "百智办公是官方常见问题页所链接的公开仓库中维护的团队工作台，英文产品名为 MonkeyAI。2026-12-03 核对的该页把它写成不止回答一句问题：可以让它做演示文稿、处理表格、编写代码或承担设计任务。管理后台用来管理团队共享的资源、谁可以使用，以及使用情况。",
+            "本页是对该常见问题页和同日阅读的产品介绍的独立整理，不是官网。产品介绍里还有一张与其他产品对照的表。那是厂商自己的对照，不是本站做过的测试，因此不抄到这里。"
+          ]
+        },
+        {
+          "heading": "不写代码的人能用它完成办公任务吗？",
+          "paragraphs": [
+            "日常办公和创作可以。同一页说明，这类任务用平常的话描述即可，例如把材料整理成汇报演示，或请它分析一份表格。把文件带上，说清成果给谁用，以及一份完成的交付必须包含什么。",
+            "该页同时说明，任务涉及专业判断或数字很重要时，应自己核对结果。把要求写清楚，并不会让输出自动变成已经核定的记录。"
+          ]
+        },
+        {
+          "heading": "一个团队能共用哪些 AI 资源？",
+          "paragraphs": [
+            "该页列出六类可共享的 AI 资源：大模型、知识库、技能、专家、连接器（MCP）和规则。管理员可以决定每一种谁能用，查看使用审计和使用统计，并管理资源使用的计费。",
+            "共享资源不是共享密码。成员看到的是管理员已授权的，或另一位成员共享给自己的内容。模型、知识库和技能的进一步说明，见本页链出的对应指南。"
+          ]
+        },
+        {
+          "heading": "团队能接上自己的模型和服务吗？",
+          "paragraphs": [
+            "可以。该页说明，团队可以配置自己的模型服务，也可以通过 MCP 连接器接上工具，再与知识库、技能和规则合在一起，让工作台顺着团队自己的流程走。",
+            "逐项填写仍以官方的模型和连接器文档为准。这篇摘要不编造接口地址，也不声称某个厂商的服务已经内置。"
+          ]
+        },
+        {
+          "heading": "装在自己的服务器上，是不是所有请求都不出网？",
+          "paragraphs": [
+            "产品可以跑在组织自己管理的服务器上。该页说明，这不等于每个请求都留在那台机器上：任务如果调用外部模型或外部工具，相关内容可能发到对应服务。",
+            "产品介绍页的时间戳是 2026-11-25，本站在 2026-12-03 阅读了该页，划的是同一条线。团队数据可以留在自己的服务器上，访问、备份和保留由团队决定。外部模型与工具是另一次传送。应按团队自己的安全要求来选。"
+          ]
+        },
+        {
+          "heading": "源码可以看、可以改吗？",
+          "paragraphs": [
+            "该页说明源码可以阅读、修改和在其基础上继续开发，使用、修改和分发以 GitHub 仓库中的许可证为准。该页仍链接 https://github.com/chaitin/MonkeyCode。2026-12-03 访问这个地址时，它会跳转到 https://github.com/chaitin/MonkeyAI，那里的 LICENSE 文件是 GNU Affero 通用公共许可证第 3 版。",
+            "这个许可证名称是当天文件里写明的，不是法律意见。仓库里的其他文件可能另有条款，改动或分发某段代码前应阅读适用于它的许可证。"
+          ]
+        },
+        {
+          "heading": "免费版和付费版各自包含什么？",
+          "paragraphs": [
+            "产品介绍中的方案一节时间戳为 2026-11-25，常见问题页时间戳为 2026-11-26，两页都在 2026-12-03 阅读过。两页都没有写出货币价格。常见问题页说可以先体验，再按团队规模和所需服务来选；正式公布的权益、额度和价格才作准，不要用演示环境的额度估算正式用量。需要当前报价时，它指向 https://baizhi.cloud/consult。",
+            "这两页写明：免费版最多 10 个团队席位，不包含云电脑和技术支持，内置内容是基础一套；付费版的席位数量要通过咨询确定，包含云电脑和技术支持，内置内容更丰富。常见问题页还写明，超过免费席位需要导入许可证。产品介绍说可以先自行部署免费版。本社区站点不出售席位，也不制定这些条款。下表只重复这两页写过的行。"
+          ],
+          "table": {
+            "caption": "2026-12-03 阅读的官方介绍页所写的版本差异",
+            "headers": ["项目", "免费版", "付费版"],
+            "rows": [
+              ["团队席位", "最多 10 个", "席位方案需咨询"],
+              ["云电脑", "不提供", "提供"],
+              ["技术支持", "不提供", "提供"],
+              ["内置内容", "基础内容", "更丰富的内置内容"]
+            ]
+          }
+        },
+        {
+          "heading": "第一次试用要不要先装服务端？",
+          "paragraphs": [
+            "先看一看不必安装。该页说明，可以在浏览器里打开演示管理后台来了解产品。真正发起任务是另一步：下载客户端，再连接到演示服务器或团队自己的服务器。",
+            "加入一个已经有服务器的团队时，不必再部署一份。自己托管服务器是可选项，步骤在该页所链的安装教程里。下载页当时提供哪些客户端安装包，以及核对日期，记在本站的客户端指南中。"
+          ]
+        },
+        {
+          "heading": "安装说明里的机器配置能当生产容量吗？",
+          "paragraphs": [
+            "该页要求把“能把服务跑起来”和“能承载实际业务”分开。它复述安装教程的基线：Linux，amd64 或 arm64，以 root 运行，至少 1 个 CPU 核心、至少 1 GB 内存、至少 15 GB 可用磁盘。它把这条称为把服务跑起来的基线，不是生产容量。",
+            "若这台机器要给团队使用，同一页说应综合考虑同时进行的任务数、文件规模，以及模型跑在这台机器上还是外部服务，再与负责部署的人确认。后面的人数和知识库容量数字留在本站的自托管指南里，这里不再重复。"
+          ]
+        }
+      ]
+    },
+    "es": {
+      "title": "Qué es MonkeyAI y cómo empezar",
+      "description": "Qué hace MonkeyAI, quién puede usarlo, qué comparte un equipo, a dónde van los datos y en qué difieren las ediciones gratuita y de pago.",
+      "sections": [
+        {
+          "heading": "¿En qué se diferencia MonkeyAI de un chat que solo responde?",
+          "paragraphs": [
+            "MonkeyAI, llamado 百智办公 en chino, es el espacio de trabajo para equipos que mantiene el repositorio público enlazado desde la FAQ oficial. La FAQ revisada el 2026-12-03 lo describe como algo más que responder una pregunta: puedes pedirle una presentación, el trabajo sobre una hoja de cálculo, código o una tarea de diseño. La consola de administración es donde el equipo gestiona los recursos compartidos, quién puede usarlos y el uso.",
+            "Esta página es un resumen independiente de esa FAQ y de la introducción del producto leída el mismo día. No es el sitio oficial. La introducción también muestra una cuadrícula que compara MonkeyAI con otros productos. Esa cuadrícula es un cuadro del fabricante, no una prueba hecha por este sitio, así que no se copia aquí."
+          ]
+        },
+        {
+          "heading": "¿Puedo usar MonkeyAI sin escribir código?",
+          "paragraphs": [
+            "Sí para el trabajo de oficina y de creación habitual. La misma FAQ dice que esas tareas se pueden describir con lenguaje cotidiano, por ejemplo convertir un material en una presentación de informe o pedir el análisis de una hoja de cálculo. Aporta los archivos, di para quién es el resultado y qué debe contener una entrega terminada.",
+            "La FAQ también dice que revises el resultado cuando la tarea exige un juicio profesional o las cifras importan. Una petición clara no convierte la salida en un registro certificado."
+          ]
+        },
+        {
+          "heading": "¿Qué puede compartir un equipo?",
+          "paragraphs": [
+            "La FAQ nombra seis tipos de recursos de IA compartidos: modelos grandes, bases de conocimiento, habilidades, expertos, conectores (MCP) y reglas. Un administrador puede decidir quién usa cada uno, consultar auditorías y estadísticas de uso, y gestionar la facturación del uso de recursos.",
+            "Un recurso compartido no es una contraseña compartida. Cada persona ve lo que un administrador le ha concedido o lo que otro miembro ha compartido con ella. Las guías de modelos, bases de conocimiento y habilidades enlazadas desde esta página entran en más detalle."
+          ]
+        },
+        {
+          "heading": "¿Puede un equipo conectar sus propios modelos y herramientas?",
+          "paragraphs": [
+            "Sí. La FAQ dice que un equipo puede configurar su propio servicio de modelos y conectar herramientas mediante conectores MCP, y luego combinarlos con bases de conocimiento, habilidades y reglas para que el espacio siga el proceso del equipo.",
+            "La configuración campo por campo sigue en las páginas oficiales de modelos y conectores. Este resumen no inventa direcciones de endpoint ni afirma que un proveedor concreto venga integrado."
+          ]
+        },
+        {
+          "heading": "¿Un servidor propio retiene dentro de la empresa cada solicitud?",
+          "paragraphs": [
+            "El producto puede ejecutarse en un servidor que controla la organización. La FAQ dice que eso no equivale a dejar cada solicitud en ese servidor: cuando una tarea usa un modelo externo o una herramienta externa, el contenido relevante puede enviarse a ese servicio.",
+            "La introducción del producto, con marca de tiempo 2026-11-25 y leída el 2026-12-03, traza la misma línea. Los datos del equipo pueden permanecer en su servidor, y el equipo elige el acceso, las copias y la retención. Los modelos y las herramientas externos son otro salto. Elígelos según los requisitos de seguridad del propio equipo."
+          ]
+        },
+        {
+          "heading": "¿El código de MonkeyAI es abierto?",
+          "paragraphs": [
+            "La FAQ dice que el código se puede leer, modificar y usar como base, y que el uso, la modificación y la distribución siguen la licencia del repositorio de GitHub. La FAQ sigue enlazando https://github.com/chaitin/MonkeyCode. El 2026-12-03 esa dirección redirigía a https://github.com/chaitin/MonkeyAI, y el archivo LICENSE de ese repositorio era la Licencia Pública General Affero de GNU, versión 3.",
+            "Ese nombre de licencia es lo que decía el archivo ese día. No es asesoramiento legal. Otros archivos del proyecto pueden tener condiciones distintas, así que lee la licencia que corresponda al código que quieras cambiar o distribuir."
+          ]
+        },
+        {
+          "heading": "¿En qué se diferencian las ediciones gratuita y de pago?",
+          "paragraphs": [
+            "La sección de planes de la introducción, con marca de tiempo 2026-11-25, y la FAQ, con marca de tiempo 2026-11-26, se leyeron ambas el 2026-12-03. Ninguna página imprimía un precio en una moneda. La FAQ dice que pruebes el producto primero y luego elijas según el tamaño del equipo y los servicios que necesitas. También dice que los derechos, las cuotas y los precios publicados son la referencia, y que la cuota de la demo no estima el uso en producción. Para un presupuesto actual señala https://baizhi.cloud/consult.",
+            "En esas páginas la edición gratuita permite como máximo 10 puestos de equipo, no incluye un ordenador en la nube (云电脑) ni soporte técnico, e incluye un conjunto básico de contenido integrado. La edición de pago deja el número de puestos a una consulta, incluye un ordenador en la nube y soporte técnico, e incluye un conjunto más amplio de contenido integrado. La FAQ añade que un equipo que necesite más puestos que el cupo gratuito tiene que importar una licencia. La introducción dice que un equipo puede empezar desplegando él mismo la edición gratuita. Este sitio de la comunidad no vende puestos ni fija esas condiciones. Las filas de abajo repiten solo lo que esas dos páginas declararon."
+          ],
+          "table": {
+            "caption": "Diferencias de edición indicadas en la introducción oficial, leídas el 2026-12-03",
+            "headers": ["Tema", "Edición gratuita", "Edición de pago"],
+            "rows": [
+              ["Puestos del equipo", "Como máximo 10", "Consulta un plan de puestos"],
+              ["Ordenador en la nube", "No incluido", "Incluido"],
+              ["Soporte técnico", "No incluido", "Incluido"],
+              ["Contenido integrado", "Un conjunto básico", "Un conjunto más amplio"]
+            ]
+          }
+        },
+        {
+          "heading": "¿Tengo que instalar MonkeyAI antes de probar una tarea?",
+          "paragraphs": [
+            "Mirar el producto no exige una instalación. La FAQ dice que puedes abrir la consola de administración de demostración en un navegador y conocer allí el producto. Ejecutar una tarea es otro paso: descarga un cliente y conéctalo al servidor de demostración o al servidor de tu equipo.",
+            "Quien se une a un equipo que ya tiene un servidor no despliega otra copia. Alojar un servidor propio es opcional y lo cubre el tutorial de instalación que enlaza la FAQ. Qué paquetes ofrecía la página de descargas, y la fecha de esa comprobación, están en la guía de clientes de este sitio."
+          ]
+        },
+        {
+          "heading": "¿Qué tamaño de servidor pide una instalación?",
+          "paragraphs": [
+            "La FAQ pide separar una máquina que puede arrancar el servicio de una máquina que puede sostener la carga real. Repite la línea base del tutorial de instalación: Linux en amd64 o arm64, ejecutado como root, al menos 1 núcleo de CPU, al menos 1 GB de memoria y al menos 15 GB de disco libre. Llama a eso la línea para poner el servicio en marcha, no una capacidad de producción.",
+            "Para un servidor que atenderá al equipo, la misma FAQ dice que hay que valorar cuántas tareas corren a la vez, el tamaño de los archivos y si el modelo se ejecuta en esa máquina o en un servicio externo, y confirmar la elección con quienes hacen el despliegue. Las cifras posteriores de plantilla y de base de conocimiento quedan en la guía de alojamiento propio de este sitio y no se repiten aquí."
+          ]
+        }
+      ]
+    }
+  }
+]

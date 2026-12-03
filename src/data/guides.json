@@ -165,7 +165,11 @@
         }
       ]
     },
-    "reviewed": "2026-11-26"
+    "reviewed": "2026-11-26",
+    "relatedSlugs": [
+      "what-is-monkeyai",
+      "choose-a-monkeyai-client"
+    ]
   },
   {
     "slug": "ai-workflows",
@@ -819,6 +823,7 @@
     },
     "reviewed": "2026-11-26",
     "relatedSlugs": [
+      "what-is-monkeyai",
       "install-with-official-installer",
       "use-a-knowledge-base",
       "choose-a-monkeyai-client"
