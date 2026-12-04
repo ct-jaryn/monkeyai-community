@@ -432,11 +432,12 @@
     "slug": "projects-tasks-sessions",
     "category": "Start here",
     "docGroup": "start",
-    "reviewed": "2026-11-13",
+    "reviewed": "2026-12-04",
     "readMinutes": 6,
     "sourceUrls": [
       "https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658",
-      "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d"
+      "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d",
+      "https://work.docs.baizhi.cloud/node/01a1535f-91b0-7585-beb0-c56f268c7997"
     ],
     "en": {
       "title": "Organise work into projects, tasks and sessions",
@@ -446,7 +447,9 @@
           "heading": "Create a project and start a task",
           "paragraphs": [
             "A project groups related sessions and working files. When you create one, you give it a name and choose a local folder as the working directory, and files the AI writes go into that folder. The official guide suggests one project per kind of work, such as event planning, weekly reports or data analysis, with a folder that already holds the material you want to reference.",
-            "Inside the project you start a session, pick an available model and describe the task in the input box. Document, spreadsheet, code and analysis work belongs to an ordinary task; visual work belongs to a design task. Continue editing inside the same session while it is the same piece of work, and start a new session when the next job shares little context, so the two do not interfere. The v20261026 changelog says the Select project menu in the input box can create a project directly. The v20261024 changelog also adds Markdown formatting in the input box, and the design conversation panel can dock on any side. The v20261024 changelog also fixes the input box expanding incorrectly on Windows 7 and with the new theme. If expanded content is covered, collapse it and expand it once more."
+            "Start a session in the project, pick an available model and describe the task. Use an ordinary task for documents, spreadsheets, code or analysis, and a design task for visual work.",
+            "For a monthly expense review, put a copy of the expense sheet and the approved category list in one project folder. Ask an ordinary task to save a list of unmatched rows. Continue in the same session to correct a category. Open a new session for a different analysis that needs the same files. Since v20261114 a new conversation keeps the current project, so check the selected folder when you move on to another month or client.",
+            "Client shortcuts vary by release. In v20261026 you can create a project from Select project in the input box. The v20261024 release added Markdown formatting and let the design conversation panel dock on any side. It also fixed an input box expansion issue on Windows 7 and in the new theme. If expanded content is covered, collapse the box and open it again."
           ],
           "bullets": [
             "Add attachments through More actions in the input box, or drag and paste files into it.",
@@ -456,8 +459,9 @@
         {
           "heading": "Run the task and stay in control",
           "paragraphs": [
-            "Pressing Start begins step-by-step execution, and you can add further requirements in the box at the bottom while it runs. The v20261108 changelog says longer user messages are folded into a preview by default and can be expanded to read the full text. The same release adds Goal mode: the AI keeps working toward a set goal, and the goal can be paused, resumed, or edited. Its card shows elapsed time, token usage, and the stop reason; settings can change the default token budget for a new goal. Under the default partial-trust mode, actions such as writing files or running commands may ask for confirmation, so read what the action would do before approving it. The v20261030 changelog says multiline code and results keep their line breaks, indentation, and special characters, so do not treat that formatting as an unintended rewrite when checking code. The v20261028 changelog fixes an occasional “another message is being submitted, try again later” prompt when adding a follow-up immediately after sending. The same release also fixes some commands that did not fully stop after closing a terminal on Windows. If a command is still running after the terminal closes, confirm the process has ended. The v20261028 changelog also says Run program folds its internal steps by default and shows the execution summary beside the step. The v20261108 changelog also simplifies execution status to the current state and elapsed time, reducing repeated waiting prompts. The v20261024 changelog fixes conversations that did not scroll to the bottom after sending. If the view stays in place, scroll to the end manually. The v20261030 changelog also says multi-step work repeats fewer lookups, and other independent work can continue sooner while a long command is still running.",
-            "Frequently used sessions can be pinned. Sessions you are not working on can be archived out of the default list and unarchived when you come back to them."
+            "Press Start. You can add requirements in the input box while the task runs. Under the default partial-trust mode, read the proposed file write or command before approving it. In Goal mode you can pause, resume or edit a goal. Its card shows elapsed time, tokens used and the stop reason. Since v20261108, settings let you change the default token budget for new goals. The same release shows the current execution state and elapsed time, and folds long user messages into expandable previews.",
+            "Frequently used sessions can be pinned. Sessions you are not working on can be archived out of the default list and unarchived when you come back to them.",
+            "On older clients, the release notes can help explain what you see. Version v20261024 fixed chats staying above the newest message after sending. Scroll to the end if needed. Version v20261028 fixed an occasional submission conflict on rapid follow-ups and commands staying active after closing a Windows terminal. Check that the process ended if it still appears active. That release also folded Run program steps under an execution summary. Version v20261030 preserved line breaks, indentation and special characters in multiline code and results. It reduced repeated lookups and allowed independent work to continue sooner during long commands."
           ],
           "bullets": [
             "Keep the task description concrete: the folder, the material to use and the result you expect.",
@@ -465,13 +469,13 @@
           ]
         },
         {
-          "heading": "Keep the workspace tidy",
+          "heading": "Find the output and check the cost",
           "paragraphs": [
-            "Projects accumulate material quickly. Move finished exports out of the working folder when they are no longer needed for reference, and keep the folder that the project points at limited to the files the task should be able to read.",
-            "Sessions are cheap to create and expensive to confuse. A session that mixed two unrelated jobs makes later results hard to explain, so archive it and start a clean one rather than continuing to add instructions that contradict each other."
+            "Keep the input and the result easy to tell apart. In the file panel, the v20261110 client lets you switch between all workspace files and changes in this conversation. Open the new file there and compare two or three rows with the original sheet. If you cannot find the result, switch back to all files and open the workspace directory from the tree.",
+            "For a long Goal mode task, the token budget governs work toward that goal. To estimate a charge, ask which model will run and how the team charges for input, cached input, output and tool calls. The administrator sets those credit rates. External providers can charge the account used for the call even when the team disables internal charges. Settings → Credits shows your balance and usage. A flat price for a session and the maximum number of sessions per member were unknown in the official guides checked on 2026-12-04 (Asia/Shanghai)."
           ],
           "bullets": [
-            "Nothing in the working folder is private from a task that can read it.",
+            "Keep only the materials this project needs in its folder.",
             "Archive sessions you have finished with so the active list stays meaningful."
           ]
         }
@@ -485,7 +489,9 @@
           "heading": "创建项目并发起任务",
           "paragraphs": [
             "项目用于组织相关会话和工作文件。创建时填写项目名称，并选择一个本地文件夹作为工作目录，AI 生成的文件会写入该目录。官方指南建议按工作内容分别创建项目，例如活动策划、周报整理、数据分析，并选择与当前工作相关的文件夹，便于引用材料和查找成果。",
-            "进入项目后新建会话，选择可用模型，在输入框中描述任务。日常文档、表格、代码和分析工作选择普通任务；视觉创作选择设计任务。同一项工作可以在当前会话中持续修改；开始关联较少的新工作时建议新建会话，减少不同任务之间的干扰。v20261026 更新日志说明，输入框的「选择项目」菜单支持直接创建项目。v20261024 更新日志还支持输入框「Markdown 排版」，设计对话栏可四边停靠。v20261024 更新日志还修复了 Windows 7 和新主题下输入框展开异常的问题；如果输入框展开后内容被挡住，先收起再展开一次。"
+            "在项目中新建会话，选择可用模型并描述任务。处理文档、表格、代码或分析时可以选普通任务，视觉创作可以选设计任务。",
+            "例如每月核对报销时，可以把报销表副本和已确认的分类清单放进同一个项目文件夹，发起普通任务，要求把无法匹配的行另存为文件。要纠正其中一个分类，在原会话里补充要求。用同一批文件做另一项分析时，可以另开会话。自 v20261114 起，新会话沿用当前项目，切换月份或客户时先看清选中的工作目录。",
+            "不同版本的快捷操作有所区别。v20261026 支持从输入框的「选择项目」菜单直接创建项目。v20261024 增加输入框 Markdown 排版，设计对话栏可以四边停靠，也修复了 Windows 7 和新主题下输入框展开异常的问题。内容仍被挡住时，可收起输入框再展开。"
           ],
           "bullets": [
             "点击输入框中的「更多操作」添加附件，也可以拖入或粘贴文件。",
@@ -495,8 +501,9 @@
         {
           "heading": "执行任务并保持控制",
           "paragraphs": [
-            "点击「开始」后 AI 会逐步执行任务，执行过程中可以在底部输入框补充要求。v20261108 更新日志说明，较长的用户消息默认折叠为预览，可随时展开查看完整内容。同一版本还新增「目标模式」：AI 围绕设定目标持续推进，可暂停、继续和编辑目标；目标卡片显示用时、Token 用量和停止原因，设置中可调整新目标的默认 Token 预算。默认的「部分信任」模式下，写入文件、执行命令等操作可能需要确认，请先看清操作内容再决定是否继续。v20261030 更新日志说明，AI 处理多行代码和结果时会保留换行、缩进和特殊字符，因此核对代码时不要把这些格式当成被改写。v20261028 更新日志修复了发送消息后立即补充内容时，偶尔提示「正在提交另一条消息，请稍后再试」的问题。同一版本还修复了 Windows 下关闭终端后部分命令未完全停止的问题；关闭终端后如果命令仍在运行，先确认进程已结束。v20261028 更新日志还说明，「运行程序」默认收起内部步骤，执行摘要会在步骤旁直接显示。v20261108 更新日志还精简了执行状态显示，只保留当前状态和用时，减少重复的等待提示。v20261024 更新日志修复了对话发送后不自动滚到底部的问题；如果仍停在原处，再手动滚到末尾。v20261030 更新日志还说明，AI 连续执行多步骤任务时会减少重复查询；耗时命令运行期间，可以更早继续其他独立工作。",
-            "经常使用的会话可以置顶，方便快速找到；暂时不再处理的会话可以归档，从默认列表中移出，需要继续时再取消归档。"
+            "点击「开始」后，可在底部输入框补充要求。在默认的「部分信任」模式下，请看清即将写入的文件或执行的命令，再决定是否批准。使用目标模式时，可以暂停、继续或编辑目标。目标卡片会显示用时、Token 用量和停止原因。自 v20261108 起，可以在设置中调整新目标的默认 Token 预算。该版本也精简了执行状态显示，保留当前状态和用时；较长的用户消息折叠显示，需要时可以展开。",
+            "经常使用的会话可以置顶，方便快速找到；暂时不再处理的会话可以归档，从默认列表中移出，需要继续时再取消归档。",
+            "旧版客户端的表现可以对照更新日志。v20261024 修复了发送消息后不滚到底部的问题；仍未滚动时可手动查看末尾。v20261028 修复了连续发送补充内容时偶发的提交冲突，以及 Windows 下关闭终端后命令未完全停止的问题；若命令看起来仍在运行，请确认进程已结束。该版本也将「运行程序」的内部步骤折叠，优先显示执行摘要。v20261030 支持保留多行代码和结果的换行、缩进及特殊字符，减少了多步骤任务的重复查询，并让独立工作能在长命令执行期间更早继续。"
           ],
           "bullets": [
             "任务描述写清目录、要用的材料和期望结果。",
@@ -504,13 +511,13 @@
           ]
         },
         {
-          "heading": "保持项目整洁",
+          "heading": "查找生成的文件并核对费用",
           "paragraphs": [
-            "项目里的材料会增加得很快。已完成的导出文件不再需要作为参考时，应从工作目录移走，并让项目指向的文件夹只保留任务需要读取的文件。",
-            "新建会话的成本很低，混淆任务的代价却很高。一个会话混进两件不相关的工作后，后续结果就很难解释；这时应归档该会话并重开一个干净的会话，而不是继续叠加互相矛盾的指令。"
+            "在 v20261110 及后续客户端的文件面板里，可以切换查看全部工作区文件和本次对话改动。打开新生成的文件，挑两三行与报销表原件核对。找不到结果时，先切回全部文件，再从目录树打开工作区目录查看实际文件。",
+            "长任务可以在目标模式中设置 Token 预算。估算费用时，还要确认使用哪个模型，以及团队如何对输入、缓存命中输入、输出和工具调用计费。积分单价由管理员配置。即使团队关闭内部计费，外部服务商仍可能向发起调用的账号收费。「设置 → 积分」可查看个人余额和消费记录。截至 2026-12-04（上海时间），所查官方指南未列出每个会话的固定费用或每位成员的会话数上限，两项均未知。"
           ],
           "bullets": [
-            "能被任务读取的工作目录文件，对任务而言都不是私密的。",
+            "项目文件夹中只放当前工作需要的材料。",
             "把已结束的会话归档，进行中的列表才有意义。"
           ]
         }
@@ -524,7 +531,9 @@
           "heading": "Crea un proyecto e inicia una tarea",
           "paragraphs": [
             "Un proyecto agrupa sesiones y archivos relacionados. Al crearlo indicas un nombre y eliges una carpeta local como directorio de trabajo, y los archivos que genera la IA se escriben ahí. La guía oficial sugiere un proyecto por tipo de trabajo, por ejemplo planificación de eventos, informes semanales o análisis de datos, con una carpeta que ya contenga el material que quieres referenciar.",
-            "Dentro del proyecto inicias una sesión, eliges un modelo disponible y describes la tarea en el cuadro de entrada. El trabajo con documentos, hojas de cálculo, código y análisis corresponde a una tarea normal; el trabajo visual corresponde a una tarea de diseño. Sigue editando en la misma sesión mientras sea el mismo trabajo y abre una sesión nueva cuando el siguiente encargo comparta poco contexto, para que no se interfieran. El registro v20261026 indica que el menú Seleccionar proyecto del cuadro de entrada puede crear un proyecto directamente. El registro v20261024 también añade formato Markdown en el cuadro de entrada, y el panel de conversación de diseño puede acoplarse en cualquier lado. El registro v20261024 también corrige que el cuadro de entrada se expandiera de forma incorrecta en Windows 7 y con el tema nuevo. Si el contenido expandido queda tapado, ciérralo y ábrelo otra vez."
+            "Abre una sesión en el proyecto, elige un modelo disponible y describe la tarea. Usa una tarea normal para documentos, hojas de cálculo, código o análisis y una tarea de diseño para el trabajo visual.",
+            "Para revisar los gastos del mes, coloca una copia de la hoja de gastos y la lista de categorías aprobadas en una carpeta de proyecto. Pide a una tarea normal que guarde en otro archivo las filas sin categoría. Si quieres corregir una categoría, continúa en la misma sesión. Para otro análisis con esos archivos, abre una sesión nueva. Desde v20261114 las conversaciones nuevas conservan el proyecto actual. Comprueba la carpeta seleccionada cuando cambies de mes o de cliente.",
+            "Los atajos dependen de la versión. Desde v20261026 puedes crear un proyecto desde Seleccionar proyecto en el cuadro de entrada. La versión v20261024 añadió formato Markdown, permitió acoplar el panel de conversación de diseño a cualquiera de los lados y corrigió un fallo al expandir el cuadro de entrada en Windows 7 o con el tema nuevo. Si el contenido queda tapado, cierra el cuadro y vuelve a expandirlo."
           ],
           "bullets": [
             "Añade adjuntos desde Más acciones en el cuadro de entrada, o arrastra y pega archivos en él.",
@@ -534,8 +543,9 @@
         {
           "heading": "Ejecuta la tarea y mantén el control",
           "paragraphs": [
-            "Al pulsar Iniciar comienza la ejecución paso a paso, y puedes añadir requisitos en el cuadro inferior mientras se ejecuta. El registro de cambios v20261108 indica que los mensajes largos del usuario se pliegan en una vista previa y pueden expandirse para leer el texto completo. La misma versión añade el modo de objetivo: la IA sigue avanzando hacia un objetivo definido, que se puede pausar, reanudar o editar. Su tarjeta muestra el tiempo, el uso de tokens y el motivo de parada; los ajustes permiten cambiar el presupuesto de tokens predeterminado de un objetivo nuevo. En el modo de confianza parcial predeterminado, acciones como escribir archivos o ejecutar comandos pueden pedir confirmación, así que lee qué haría la acción antes de aprobarla. El registro v20261030 indica que el código y los resultados multilínea conservan saltos, sangría y caracteres especiales, así que no tomes ese formato como una reescritura accidental al revisar el código. El registro v20261028 corrige el aviso ocasional de que se está enviando otro mensaje y hay que intentarlo más tarde al añadir un seguimiento justo después de enviar. La misma versión también corrige comandos que no se detenían del todo al cerrar la terminal en Windows. Si un comando sigue ejecutándose después de cerrarla, confirma que el proceso terminó. El registro v20261028 también indica que Ejecutar programa pliega los pasos internos por defecto y muestra el resumen junto al paso. El registro v20261108 también simplifica el estado de ejecución al estado actual y el tiempo transcurrido, y reduce los avisos repetidos de espera. El registro v20261024 corrige que la conversación no bajara al final después de enviar. Si la vista se queda en el mismo sitio, desplázate manualmente hasta el final. El registro v20261030 también indica que el trabajo en varios pasos repite menos consultas y que otro trabajo independiente puede continuar antes mientras un comando largo sigue ejecutándose.",
-            "Las sesiones frecuentes se pueden fijar. Las que no estás trabajando se pueden archivar fuera de la lista predeterminada y recuperar cuando vuelvas a ellas."
+            "Pulsa Iniciar. Mientras se ejecuta la tarea, puedes añadir requisitos en el cuadro inferior. En el modo de confianza parcial predeterminado, revisa el archivo que se va a escribir o el comando previsto antes de aprobarlo. En el modo de objetivo puedes pausar, reanudar o editar el objetivo. Su tarjeta muestra el tiempo transcurrido, los tokens utilizados y el motivo de la parada. Desde v20261108 puedes cambiar en los ajustes el presupuesto de tokens predeterminado de los objetivos nuevos. Esa versión también simplificó la vista de ejecución al estado actual y el tiempo transcurrido, y permite expandir la vista previa de los mensajes largos.",
+            "Las sesiones frecuentes se pueden fijar. Las que no estás trabajando se pueden archivar fuera de la lista predeterminada y recuperar cuando vuelvas a ellas.",
+            "Si usas un cliente antiguo, consulta la versión. La v20261024 corrigió los chats que no se desplazaban al último mensaje después de enviarlo. Puedes bajar al final manualmente. La v20261028 corrigió un conflicto ocasional al enviar mensajes seguidos y comandos que permanecían activos tras cerrar el terminal en Windows. Si parece que siguen activos, confirma que el proceso ha terminado. Esa versión también agrupó los pasos de Ejecutar programa bajo el resumen de ejecución. La v20261030 conservó saltos de línea, sangría y caracteres especiales en el código y los resultados de varias líneas. También redujo consultas repetidas y permitió continuar antes con el trabajo independiente durante los comandos largos."
           ],
           "bullets": [
             "Describe la tarea de forma concreta: la carpeta, el material que se debe usar y el resultado esperado.",
@@ -543,28 +553,33 @@
           ]
         },
         {
-          "heading": "Mantén el espacio de trabajo ordenado",
+          "heading": "Localiza el resultado y consulta el coste",
           "paragraphs": [
-            "Los proyectos acumulan material muy rápido. Mueve las exportaciones terminadas fuera de la carpeta de trabajo cuando ya no sirvan de referencia y deja en la carpeta del proyecto solo los archivos que la tarea debe poder leer.",
-            "Crear sesiones es barato y confundirlas sale caro. Una sesión que mezcló dos trabajos distintos hace difícil explicar los resultados posteriores, así que archívala y abre una limpia en lugar de seguir añadiendo instrucciones que se contradicen."
+            "En el panel de archivos, desde v20261110 puedes alternar entre todos los archivos del proyecto y los cambios de la conversación. Abre el archivo generado y contrasta dos o tres filas con la hoja original. Si no aparece, vuelve a mostrar todos los archivos y abre la carpeta de trabajo desde el árbol de directorios.",
+            "En una tarea larga, el presupuesto de tokens del modo de objetivo regula el trabajo dedicado a ese objetivo. Para estimar el coste, pregunta qué modelo se usará y cómo cobra el equipo los tokens de entrada, de entrada en caché y de salida, así como las llamadas a herramientas. El administrador fija las tarifas en créditos. Un proveedor externo puede facturar a la cuenta utilizada para la llamada aunque el equipo desactive los cargos internos. En Ajustes → Créditos puedes consultar tu saldo y tus consumos. Según las guías oficiales consultadas el 2026-12-04 (hora de Shanghái), se desconocen la tarifa fija por sesión y el máximo de sesiones por miembro."
           ],
           "bullets": [
-            "Ningún archivo de la carpeta de trabajo es privado para una tarea que puede leerla.",
+            "Guarda en la carpeta del proyecto solo los materiales que necesita.",
             "Archiva las sesiones terminadas para que la lista activa siga siendo útil."
           ]
         }
       ]
-    }
+    },
+    "relatedSlugs": [
+      "browser-connection",
+      "account-resource-credits-faq"
+    ]
   },
   {
     "slug": "browser-connection",
     "category": "Start here",
     "docGroup": "start",
-    "reviewed": "2026-11-13",
+    "reviewed": "2026-12-04",
     "readMinutes": 6,
     "sourceUrls": [
       "https://work.docs.baizhi.cloud/node/01a1535e-ce5b-778c-8fcc-069a0874159e",
-      "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d"
+      "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d",
+      "https://work.docs.baizhi.cloud/node/01a1535f-91b0-7585-beb0-c56f268c7997"
     ],
     "en": {
       "title": "Let a task drive your own browser",
@@ -573,6 +588,7 @@
         {
           "heading": "Connect the browser extension",
           "paragraphs": [
+            "To preview a local project, start its local server and enter the address it displays in the task page’s built-in browser. You can open the same address in the system browser from the preview. To work with a site you already use, connect the extension to the Chrome or Edge browser where you signed in, then grant access in the task’s conversation.",
             "Open Settings, then Browser, click Start connection and follow the wizard to install the extension. In Chrome or Edge open the extension management page, switch on developer mode, and load the unpacked MonkeyAI extension folder that the client provides. Chrome labels this Load unpacked and Edge labels it Load unpacked extension. When you return to the client, the status should read that Chrome is connected; the same check applies to Edge.",
             "If the extension is installed but the client still reports no connection, open the browser that holds the extension, confirm it is enabled on the extension page, and click Reconnect in the client. Restarting MonkeyAI is the next step if the status does not change. The v20261028 changelog fixes the browser control panel failing to load after reconnecting. If it is still blank, reconnect and read the page again. The v20261023 changelog also says the browser can read long pages and operate background pages and pop-up windows. After resetting site permissions, reload the MonkeyAI browser extension and reconnect."
           ],
@@ -585,7 +601,7 @@
           "heading": "Grant access per conversation and describe the job",
           "paragraphs": [
             "Browser use is granted per conversation: switch on Allow this conversation to use the browser. Until that switch is on, the AI cannot view or operate pages. When the target site needs a login, sign in inside the connected browser first and then hand the work over.",
-            "Describe the site, the scope of the work and the result you want. Saying whether a form should actually be submitted matters: a request can stop before submission so you can review it. The AI acts in the browser and reports back in the conversation, and anything involving accounts, amounts or recipients deserves a check against the real page."
+            "For example, ask for the reference number and promised date of each overdue order visible in the supplier portal. Specify the date range, ask for a table in the conversation and leave the order records untouched. If you also need to fill a supplier form, name the fields and ask the assistant to stop with the draft on screen so you can review it before submitting."
           ],
           "bullets": [
             "One page can be used by one conversation at a time; stop the other conversation first if a page is reported as occupied.",
@@ -596,8 +612,10 @@
         {
           "heading": "Check the result in the page itself",
           "paragraphs": [
-            "The AI reports what it did in the conversation, but the page is the record that matters. Open the site and confirm the state it should be in: a submitted form shows a confirmation, a filled form still waiting for review keeps its values, and a read-only pass changed nothing.",
-            "When something has to change, keep the follow-up in the same conversation rather than starting a new one, because a new conversation has no knowledge of the page state it did not observe. If the page was closed or the conversation ended, read the page again instead of assuming the earlier state still holds. The official guide also says one page can be used by only one conversation at a time; if it reports that another conversation holds the page, stop that work before switching. A model without image input reads the page structure rather than pictures or complex visual layout, so switch to an image-capable model when the task depends on what the page looks like. The v20261029 changelog fixes a page script error leaving the browser unable to continue, and admin pages that could not be filled or clicked. If it still stalls, stop the current browser task and read the page again."
+            "The AI reports what it did in the conversation, but the page is the record that matters. Open the site and confirm the state it should be in: a submitted form shows a confirmation, a filled form still waiting for review keeps its values, and a read-only pass changed nothing. Continue a correction in the original conversation. If you reopened the page, read its current state before proceeding.",
+            "If the tab is occupied, stop the browser task in the conversation using it, then retry from your intended conversation. If the assistant can read the order numbers but cannot distinguish the coloured status icons, use a model with image input and compare a sample with the labels on the page.",
+            "Browser access and billing are separate decisions. The team configures credit charges for models and tools, and the model provider can charge separately. To budget for a recurring portal check, look up the selected model’s rates and compare the credit entry for one run in Settings → Credits. A fixed fee per browser task was unknown in the official guides checked on 2026-12-04 (Asia/Shanghai).",
+            "The v20261029 release fixed a page script error that interrupted browser work and a bug that prevented clicks or typing on some administration pages. If the task still stalls, stop it and have the assistant read the page again."
           ],
           "bullets": [
             "Verify money, recipients and account details on the page before accepting the result.",
@@ -613,6 +631,7 @@
         {
           "heading": "连接浏览器扩展",
           "paragraphs": [
+            "预览本地项目时，先启动项目的本地服务，再把它显示的地址填进任务页的内嵌浏览器。也可以从预览中选择「在系统浏览器中打开」。如果要操作已经登录的网站，就把扩展连接到完成登录的 Chrome 或 Edge，再给当前任务的对话授权。",
             "进入「设置 → 浏览器」，点击「开始连接」，按向导安装浏览器扩展。在 Chrome 或 Edge 中打开扩展管理页面，开启「开发者模式」，再选择客户端提供的 MonkeyAI 扩展文件夹：Chrome 中点击「加载已解压的扩展程序」，Edge 中点击「加载解压缩的扩展」。返回客户端后，连接状态应显示「Chrome 已连接」，Edge 同理。",
             "如果扩展已安装但客户端仍显示未连接，先打开装有扩展的浏览器，在扩展管理页面确认扩展处于开启状态，再回到客户端点击「重新连接」；状态仍不变时可重启 MonkeyAI 后重试。v20261028 更新日志修复了重新连接后浏览器控制面板无法加载的问题；如果面板仍空白，先重新连接再读取页面。v20261023 更新日志还说明，浏览器可以读取长网页，并操作后台页和弹出窗口；重置网站权限后，请重载「百智办公浏览器」扩展，再重新连接。"
           ],
@@ -625,7 +644,7 @@
           "heading": "按对话授权并描述任务",
           "paragraphs": [
             "浏览器权限按对话授予：需要在操作网页的对话中开启「允许此对话使用浏览器」，未开启时 AI 无法查看和操作网页。目标网站需要登录时，先在连接的浏览器中完成登录，再交给 AI 处理。",
-            "描述时说明目标网站、处理范围和期望结果。是否真的提交表单要说清楚：可以要求填写完成后停在提交前由你检查。AI 会在浏览器中执行操作并在对话中反馈结果；涉及账号、金额和收件人的内容，请对照实际页面核对。"
+            "例如，要从供应商门户整理逾期订单，可以指定日期范围，请助手在对话中列出每笔订单的编号和承诺交付日期，并保持网站上的订单原样。如果还要填写供应商表单，说明需要填写哪些字段，要求填好后停在页面上，交由你核对和提交。"
           ],
           "bullets": [
             "一个网页同时只能被一个对话使用；提示网页被占用时，先停止原对话的相关任务。",
@@ -636,8 +655,10 @@
         {
           "heading": "在页面上核对结果",
           "paragraphs": [
-            "AI 会在对话里说明做了什么，但真正作准的是页面。请打开网站确认当前状态是否符合预期：已提交的表单应有成功提示，等待检查的填写页应保留已填内容，只读任务不应改动任何数据。",
-            "需要调整时请留在同一个会话中继续，而不是新开会话，因为新会话并不知道它没有观察到的页面状态。如果页面已关闭或会话已结束，应重新读取页面，而不要假定之前的状态仍然有效。官方指南还说明，同一网页同时只能被一个对话使用；如果提示被其他对话占用，先停止原对话的相关任务再切换。当前模型不支持图片输入时，AI 主要通过页面结构读取内容；任务依赖图片或复杂视觉布局时，应切换到支持图片输入的模型。v20261029 更新日志修复了网页脚本报错后浏览器无法继续操作，以及后台页面无法填写或点击的问题；如果仍卡住，先停止当前浏览器任务并重新读取页面。"
+            "AI 会在对话里说明做了什么，但真正作准的是页面。请打开网站确认当前状态是否符合预期：已提交的表单应有成功提示，等待检查的填写页应保留已填内容，只读任务不应改动任何数据。需要调整时可在原会话中继续。如果重新打开了页面，先读取当前状态，再决定下一步。",
+            "网页提示被占用时，先在占用它的会话中停止浏览器任务，再回到目标会话重试。若助手能读到订单号，却分不清表示状态的彩色图标，可切换到支持图片输入的模型，并抽查几笔订单，对照网页上的状态说明。",
+            "给对话开放浏览器后，费用仍取决于团队对模型和工具设置的积分规则，模型服务商也可能单独收费。估算定期核查门户的开支时，可先查所选模型的费率，再到「设置 → 积分」核对一次执行的消费记录。截至 2026-12-04（上海时间），所查官方指南未列出每次浏览器任务的固定费用，金额未知。",
+            "v20261029 修复了页面脚本报错导致浏览器任务中断，以及部分后台页面无法点击或填写的问题。若任务仍卡住，先停止任务，再让助手重新读取网页。"
           ],
           "bullets": [
             "接受结果前，在页面上核对金额、收件人和账号信息。",
@@ -653,6 +674,7 @@
         {
           "heading": "Conecta la extensión del navegador",
           "paragraphs": [
+            "Para previsualizar un proyecto local, inicia su servidor e introduce la dirección que indique en el navegador integrado de la tarea. Desde la vista previa también puedes abrir esa dirección en el navegador del sistema. Para trabajar en un sitio donde ya has iniciado sesión, conecta la extensión al Chrome o Edge donde accediste y concede permiso a la conversación de la tarea.",
             "Abre Ajustes, entra en Navegador, pulsa Iniciar conexión y sigue el asistente para instalar la extensión. En Chrome o Edge abre la página de gestión de extensiones, activa el modo de desarrollador y carga la carpeta de la extensión MonkeyAI que entrega el cliente: en Chrome la opción es Cargar descomprimida y en Edge Cargar extensión descomprimida. Al volver al cliente, el estado debe indicar que Chrome está conectado; la misma comprobación sirve para Edge.",
             "Si la extensión está instalada pero el cliente sigue indicando que no hay conexión, abre el navegador que la contiene, confirma que está activada y pulsa Reconectar en el cliente. Reiniciar MonkeyAI es el paso siguiente si el estado no cambia. El registro v20261028 corrige que el panel de control del navegador no cargara tras reconectar. Si sigue en blanco, vuelve a conectar y lee la página otra vez. El registro v20261023 también indica que el navegador puede leer páginas largas y manejar páginas en segundo plano y ventanas emergentes. Después de restablecer los permisos del sitio, vuelve a cargar la extensión del navegador de MonkeyAI y reconecta."
           ],
@@ -665,7 +687,7 @@
           "heading": "Concede acceso por conversación y describe el trabajo",
           "paragraphs": [
             "El uso del navegador se concede por conversación: activa Permitir que esta conversación use el navegador. Mientras no esté activado, la IA no puede ver ni operar páginas. Si el sitio necesita inicio de sesión, entra primero en el navegador conectado y luego delega el trabajo.",
-            "Describe el sitio, el alcance y el resultado que quieres. Importa decir si un formulario debe enviarse de verdad: se puede pedir que rellene y se detenga antes de enviar para que lo revises. La IA actúa en el navegador e informa en la conversación, y todo lo que implique cuentas, importes o destinatarios conviene comprobarlo en la página real."
+            "Por ejemplo, si necesitas revisar los pedidos atrasados en el portal de un proveedor, indica el intervalo de fechas y pide una tabla en la conversación con el número de pedido y la fecha de entrega prometida. Indica que los pedidos deben quedar intactos. Si también necesitas rellenar un formulario, identifica los campos y pide que deje el borrador en pantalla para que puedas revisarlo y enviarlo."
           ],
           "bullets": [
             "Una página solo puede usarla una conversación a la vez; si aparece ocupada, detén antes la tarea de la otra conversación.",
@@ -676,8 +698,10 @@
         {
           "heading": "Comprueba el resultado en la propia página",
           "paragraphs": [
-            "La IA informa en la conversación de lo que hizo, pero el registro que cuenta es la página. Abre el sitio y confirma el estado esperado: un formulario enviado muestra una confirmación, uno rellenado y pendiente de revisión conserva sus valores y una pasada de solo lectura no cambió nada.",
-            "Si hay que cambiar algo, continúa en la misma conversación en lugar de abrir otra, porque una conversación nueva no conoce el estado de la página que no observó. Si la página se cerró o la conversación terminó, vuelve a leer la página en lugar de suponer que el estado anterior sigue vigente. La guía oficial también indica que una página solo puede usarla una conversación a la vez; si avisa de que otra conversación la tiene ocupada, detén ese trabajo antes de cambiar. Un modelo sin entrada de imágenes lee la estructura de la página, no las imágenes ni los diseños visuales complejos, así que cambia a un modelo compatible con imágenes cuando la tarea dependa del aspecto de la página. El registro de cambios v20261029 corrige que un error de script dejara el navegador sin poder continuar y que las páginas de administración no se pudieran rellenar o pulsar. Si sigue bloqueado, detén la tarea del navegador y vuelve a leer la página."
+            "La IA informa en la conversación de lo que hizo, pero el registro que cuenta es la página. Abre el sitio y confirma el estado esperado: un formulario enviado muestra una confirmación, uno rellenado y pendiente de revisión conserva sus valores y una pasada de solo lectura no cambió nada. Pide las correcciones en la conversación original. Si has vuelto a abrir la página, comprueba su estado actual antes de continuar.",
+            "Si la pestaña está ocupada, detén la tarea de navegador en la conversación que la usa y vuelve a intentarlo en la conversación deseada. Si el asistente lee los números de pedido pero no distingue los iconos de estado por su color, elige un modelo que admita imágenes y contrasta una muestra con las etiquetas de la página.",
+            "Al dar acceso al navegador, siguen vigentes las tarifas en créditos que el equipo haya configurado para modelos y herramientas. El proveedor del modelo también puede cobrar por su servicio. Para estimar el coste de una revisión periódica del portal, consulta las tarifas del modelo elegido y comprueba el consumo de una ejecución en Ajustes → Créditos. El precio fijo por tarea de navegador era desconocido en las guías oficiales consultadas el 2026-12-04 (hora de Shanghái).",
+            "La versión v20261029 corrigió un error de script que interrumpía el trabajo y un fallo que impedía pulsar o rellenar campos en algunas páginas de administración. Si la tarea sigue bloqueada, detenla y pide al asistente que vuelva a leer la página."
           ],
           "bullets": [
             "Verifica importes, destinatarios y datos de cuenta en la página antes de aceptar el resultado.",
@@ -685,7 +709,11 @@
           ]
         }
       ]
-    }
+    },
+    "relatedSlugs": [
+      "projects-tasks-sessions",
+      "account-resource-credits-faq"
+    ]
   },
   {
     "slug": "design-tasks",
@@ -1218,127 +1246,134 @@
     "slug": "try-the-hosted-demo",
     "category": "Start here",
     "docGroup": "start",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "readMinutes": 4,
     "sourceUrls": [
+      "https://work.baizhi.cloud/",
+      "https://github.com/chaitin/MonkeyAI/blob/d73ea25c04e0bed220ff890f440bf8362398ca56/README.md#try-the-demo",
+      "https://work.docs.baizhi.cloud/node/01a14440-f426-72fc-82fd-417386794cec",
+      "https://work.docs.baizhi.cloud/node/01a161a6-a508-7b4d-9178-693e8effcc22",
+      "https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658",
+      "https://work.docs.baizhi.cloud/node/01a15361-2b73-7c79-8e64-a533a648648e",
       "https://work.docs.baizhi.cloud/node/01a1682b-5ba3-71a3-a5f0-33b394c5ba2c"
     ],
     "en": {
-      "title": "Try the hosted demo before installing anything",
-      "description": "A public demo server and console for evaluating the product, and the rules for using it safely.",
+      "title": "Try MonkeyAI with the hosted demo",
+      "description": "Explore team permissions in the browser, then use the desktop client to turn sample figures into a file you can check.",
       "sections": [
         {
-          "heading": "What the demo gives you",
+          "heading": "Explore the admin console in a browser",
           "paragraphs": [
-            "The official documentation offers a demo environment with a deployed server and basic resources already configured, so no self-hosting and no model keys are needed. You can sign in to the administration console to see how team resources and permissions are organised, then connect a client to the same demo server to try AI office tasks. This is the fastest way to judge whether the product fits before committing to an installation.",
-            "The console account and the demo server address are published in the official document. Use them as a public evaluation path only: the credentials are shared by everyone, so treat the environment as public and expect configuration to change or be reset."
+            "Open the online demo on the official website and choose the admin console. The upstream README publishes the demo account for admin.demo.work.baizhi.cloud. The console lets you inspect team resources, permissions, usage and billing before you install a client."
           ],
           "bullets": [
-            "Review members and groups, resource authorisation, and credit and usage statistics in the console.",
-            "Connect the client to the demo server, then verify the account by email code as the page instructs."
+            "For a resource you recognize, check who has access to it.",
+            "Use the member client below when you want to create a file."
           ]
         },
         {
-          "heading": "Keep the demo environment safe",
+          "heading": "Run a small task as a member",
           "paragraphs": [
-            "The demo is a shared environment. Upload only sample or redacted material, never sensitive files, personal keys or real business data. Do not delete shared resources, because you are not the only person using them and the result is not yours to keep.",
-            "Available resources and permissions follow whatever the demo currently shows, not what a paid or self-hosted deployment would give you. Treat anything you configure there as disposable, and do not build a real workflow that depends on the demo staying configured."
+            "Install the desktop client from the official download page. Enter https://demo.work.baizhi.cloud/ in the server field, supply your own email address and sign in with the code you receive. The hosted environment supplies the server and model configuration for this trial.",
+            "Create a project in an empty local folder. Start an ordinary task, choose an available model and ask it to make a CSV with 8 registrations on Monday, 12 on Tuesday and a total row."
           ],
           "bullets": [
-            "Assume any content you upload to the demo can be seen by others.",
-            "Test with redacted documents, not exports from a production account."
+            "Open the CSV in the project folder. Look for the two daily values and a total of 20.",
+            "Use invented figures so you can check the result without uploading a real registration list."
           ]
         },
         {
-          "heading": "Decide what to do next",
+          "heading": "Check the allowance before using team materials",
           "paragraphs": [
-            "If the demo shows the product handles your work, the next step is an installation you control, where you choose the models, resources and permissions. The demo cannot tell you how a specific model will behave with your data, how much a workload costs, or whether your network allows the required access, because none of those are configured the way your deployment would be.",
-            "For a team rollout, plan the installation, the resource authorisation and the model access together; the demo shows the relationships between them but does not carry any of your configuration over."
+            "Open Settings → Credits in the member client to see your balance and allowance. As of 2026-12-04 the fixed demo credit grant, refresh interval, retention period for submitted material and cash price of this task were unknown. The product FAQ advises against using the demo allowance to estimate production usage.",
+            "If your team already runs MonkeyAI, ask its administrator for your account and full HTTPS server address. Keep any custom port in that address. Before repeating the task, check which model is available and how the team accounts for its use."
           ],
           "bullets": [
-            "Do not treat demo behaviour as a performance or cost benchmark for your own deployment.",
-            "Check your own network and model access before promising a rollout date."
+            "For a charge you want to check, expand the credit record and note its transaction ID and time.",
+            "A team credit balance and a model provider’s balance are tracked separately."
           ]
         }
       ]
     },
     "zh": {
-      "title": "先试用免部署 Demo，再决定是否安装",
-      "description": "用公开的演示服务器和管理后台快速评估产品，以及安全使用它的注意事项。",
+      "title": "用在线演示体验 MonkeyAI",
+      "description": "先在浏览器里查看团队权限，再用桌面客户端把两天的示例数据整理成一份可以核对的文件。",
       "sections": [
         {
-          "heading": "Demo 能给你什么",
+          "heading": "在浏览器里查看演示管理后台",
           "paragraphs": [
-            "官方文档提供了演示环境：服务端已经部署好，基础资源也已配置，因此无需自建、也无需准备模型密钥。可以先登录管理后台，了解团队资源与权限是怎么组织的，再用客户端连接同一台演示服务器体验 AI 办公任务。这是在不安装之前判断产品是否合适最快的方式。",
-            "演示后台的账号和演示服务器地址都写在官方文档里。请把它当作公开的体验入口：账号是所有人共用的，因此要按公开环境对待，并预期配置随时可能被修改或重置。"
+            "在官网选择「在线体验」，打开演示管理后台。上游 README 列出了 admin.demo.work.baizhi.cloud 的演示账号。无需安装客户端，就可以查看团队资源、权限、使用统计与计费管理。"
           ],
           "bullets": [
-            "在后台重点看成员与分组、资源授权，以及积分与使用统计这几部分。",
-            "用客户端连接演示服务器，再按页面提示用邮箱验证码完成验证。"
+            "找一个熟悉的资源，查看哪些成员有权使用。",
+            "要试做一份文件，接下来使用成员客户端。"
           ]
         },
         {
-          "heading": "在 Demo 里守住安全边界",
+          "heading": "以成员身份试做一份表格",
           "paragraphs": [
-            "演示环境是公共的。只上传示例或脱敏材料，不要上传敏感文件、个人密钥或真实业务数据。也不要去删除公共资源，因为使用它的不只你一个人，改动后的结果也不属于你。",
-            "可用资源和权限取决于演示环境当前展示的内容，而不是付费版或自托管部署能提供的内容。请把你在那里做的任何配置都视为一次性的，不要搭建依赖演示环境保持不变的正式流程。"
+            "从官网下载并安装桌面客户端，在服务器栏填写 https://demo.work.baizhi.cloud/，输入自己的邮箱，用收到的验证码登录。演示环境已经提供服务器和模型配置。",
+            "新建项目，选一个空的本地文件夹作为工作目录。新建普通任务，选择可用模型，试着输入：“请生成一份 CSV，列出周一 8 人报名、周二 12 人报名，最后加一行合计。”"
           ],
           "bullets": [
-            "默认你在 Demo 上传的内容可能被其他人看到。",
-            "用脱敏文档测试，不要用生产账号导出的文件。"
+            "在项目目录打开 CSV，核对两天的人数与合计 20 人。",
+            "用虚构数字就能核对结果，无需上传真实报名名单。"
           ]
         },
         {
-          "heading": "体验完之后做什么",
+          "heading": "换用团队资料前先看额度",
           "paragraphs": [
-            "如果 Demo 说明产品能处理你的工作，下一步是搭建一个由自己掌控的安装环境，自行选择模型、资源和权限。Demo 无法告诉你某个模型在你的数据上表现如何、某项工作要花多少积分，或者你的网络能否满足访问要求，因为这些都没有按你自己的部署方式配置。",
-            "面向团队上线时，把安装、资源授权和模型接入放在一起规划；Demo 展示的是它们之间的关系，但不会把你的任何配置带过去。"
+            "在成员客户端的「设置 → 积分」查看余额和额度。截至 2026-12-04，演示账号固定赠送多少积分、多久刷新、提交的材料保留多久，以及这项任务实际收费多少，均未知。产品常见问题提醒，估算正式用量时不能直接套用演示额度。",
+            "如果团队已有自己的服务，向管理员领取账号和完整的 HTTPS 服务器地址，地址里的自定义端口也要保留。再次运行相同任务前，先确认团队授权的模型和计费方式。"
           ],
           "bullets": [
-            "不要把 Demo 的表现当成自己部署的性能或成本基准。",
-            "在承诺上线时间之前，先确认自己的网络和模型接入是否可行。"
+            "需要核对某笔扣费时，展开积分记录，记下交易编号和发生时间。",
+            "团队积分和模型服务商余额分别记录。"
           ]
         }
       ]
     },
     "es": {
-      "title": "Prueba la demo alojada antes de instalar nada",
-      "description": "Un servidor y una consola de demostración públicos para evaluar el producto y las reglas para usarlo con seguridad.",
+      "title": "Prueba MonkeyAI con la demo en línea",
+      "description": "Consulta los permisos del equipo en el navegador y usa el cliente de escritorio para crear un archivo con cifras que puedas comprobar.",
       "sections": [
         {
-          "heading": "Qué te ofrece la demo",
+          "heading": "Explora la consola de administración en el navegador",
           "paragraphs": [
-            "La documentación oficial ofrece un entorno de demostración con el servidor ya desplegado y recursos básicos configurados, así que no hace falta autohospedaje ni claves de modelo. Puedes entrar en la consola de administración para ver cómo se organizan los recursos y permisos del equipo y luego conectar un cliente al mismo servidor de demo para probar tareas de oficina con IA. Es la forma más rápida de juzgar si el producto encaja antes de comprometerte con una instalación.",
-            "La cuenta de la consola y la dirección del servidor de demo están publicadas en el documento oficial. Úsalas solo como vía pública de evaluación: las credenciales son compartidas por todos, así que trata el entorno como público y espera que la configuración cambie o se restablezca."
+            "Abre la demo en el sitio oficial y elige la consola de administración. El README del proyecto publica la cuenta de demostración para admin.demo.work.baizhi.cloud. Desde la consola puedes consultar recursos del equipo, permisos, uso y facturación sin instalar el cliente."
           ],
           "bullets": [
-            "Revisa en la consola los miembros y grupos, la autorización de recursos y las estadísticas de créditos y uso.",
-            "Conecta el cliente al servidor de demo y verifica la cuenta con el código por correo como indica la página."
+            "Elige un recurso conocido y comprueba quién tiene acceso.",
+            "Para crear un archivo, sigue los pasos del cliente para miembros."
           ]
         },
         {
-          "heading": "Mantén segura la demo",
+          "heading": "Haz una prueba como miembro del equipo",
           "paragraphs": [
-            "La demo es un entorno compartido. Sube solo material de ejemplo o anonimizado, nunca archivos sensibles, claves personales ni datos reales del negocio. No borres recursos compartidos, porque no eres la única persona que los usa y el resultado no es tuyo para conservarlo.",
-            "Los recursos y permisos disponibles son los que la demo muestra en cada momento, no los de un despliegue de pago o autohospedado. Considera desechable todo lo que configures allí y no construyas un flujo real que dependa de que la demo siga configurada."
+            "Instala el cliente de escritorio desde el sitio oficial. Escribe https://demo.work.baizhi.cloud/ en el campo del servidor, introduce tu propio correo electrónico e inicia sesión con el código que recibas. El servidor y el modelo ya están configurados para la demo.",
+            "Crea un proyecto en una carpeta local vacía. Inicia una tarea normal, elige un modelo disponible y prueba esta petición. «Crea un CSV con 8 inscripciones el lunes y 12 el martes. Añade una fila con el total»."
           ],
           "bullets": [
-            "Asume que cualquier contenido que subas a la demo puede verlo otra persona.",
-            "Prueba con documentos anonimizados, no con exportaciones de una cuenta de producción."
+            "Abre el CSV en la carpeta del proyecto. Comprueba las dos cifras y que el total sea 20.",
+            "Utiliza cifras inventadas para comprobar el resultado sin subir una lista real de inscripciones."
           ]
         },
         {
-          "heading": "Decide el siguiente paso",
+          "heading": "Consulta la cuota antes de usar datos del equipo",
           "paragraphs": [
-            "Si la demo muestra que el producto sirve para tu trabajo, el siguiente paso es una instalación que controles, donde eliges modelos, recursos y permisos. La demo no puede decirte cómo se comportará un modelo concreto con tus datos, cuánto costará una carga de trabajo ni si tu red permite el acceso necesario, porque nada de eso está configurado como en tu despliegue.",
-            "Para un despliegue en equipo, planifica juntos la instalación, la autorización de recursos y el acceso a modelos; la demo muestra la relación entre ellos pero no traslada ninguna de tus configuraciones."
+            "Abre Ajustes → Créditos en el cliente para consultar tu saldo y tu cuota. A fecha de 2026-12-04 se desconocían la asignación fija de créditos de la demo, su frecuencia de renovación, el plazo de conservación de los datos enviados y el coste en dinero de esta tarea. Las preguntas frecuentes desaconsejan estimar el consumo real a partir de la cuota de la demo.",
+            "Si tu equipo ya usa MonkeyAI, pide al administrador una cuenta y la dirección HTTPS completa del servidor. Conserva el puerto si la dirección incluye uno personalizado. Antes de repetir la tarea, comprueba qué modelo tienes disponible y cómo se contabiliza su uso."
           ],
           "bullets": [
-            "No tomes el comportamiento de la demo como referencia de rendimiento o coste para tu despliegue.",
-            "Comprueba tu red y tu acceso a modelos antes de prometer una fecha de lanzamiento."
+            "Para consultar un cargo, abre el movimiento de créditos y anota el identificador y la hora de la transacción.",
+            "El saldo de créditos del equipo y el saldo del proveedor del modelo se contabilizan por separado."
           ]
         }
       ]
-    }
+    },
+    "relatedSlugs": [
+      "projects-tasks-sessions",
+      "account-resource-credits-faq"
+    ]
   }
 ]
