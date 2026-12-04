@@ -266,6 +266,19 @@ Still open after those pages, rechecked the same day:
 - The introduction capability cell still names 短剧制作. The typical-task cell still says 视频内容. The [design-task page](https://work.docs.baizhi.cloud/node/01a1535e-f696-7c44-9d01-b91765ccaa81), `updated_at` 2026-11-24, still names 视频 and does not name 短剧.
 - The [credits page](https://work.docs.baizhi.cloud/node/01a1535f-91b0-7585-beb0-c56f268c7997), `updated_at` 2026-11-24, still tells an administrator to set a credit price and prints no yuan amount. A cash price for one credit was not printed.
 
+## Round 14 recheck, 2026-12-04 (Asia/Shanghai)
+
+The guides block on the community homepage still opened with the label “SMALL STEPS. REAL POSSIBILITIES.” and the slogan “Less guessing. More getting started.” A reader who already had a server could not tell whether to upgrade that server in place or to update the desktop client. The installer choice on the homepage was not rewritten. The scene choice, the ordinary-task and design-task choice, the long-prompt choice, the room choice, the tool choice, the model-family choice, the guide choice, and the free-edition table were not rewritten. No account was used, no installer was run, and no password was copied.
+
+- The [version-upgrade page](https://work.docs.baizhi.cloud/node/01a1e3e4-37da-788b-a4a0-bc9d03c5663b), `updated_at` 2026-11-24, says that upgrading an installed server keeps the data and the existing configuration, and that an interrupted upgrade can be retried. Online and offline both enter the same installer and then choose 升级. The online section prints a bash one-liner that runs the release script immediately. The install guide on this site saves that script and says to read it before running it. Both wordings stay. The offline section says to download the package named on the server-install page, upload it, unpack it, and run `install.sh`, then choose 升级. The version in the command is the version in the filename. The amd64 example printed on the page is `monkeyai-v26111601-offline-linux-amd64.tgz`, and the page says to replace that version with the file you downloaded. The arm64 filename uses arm64 in the same pattern. After the upgrade, open the original address and confirm that members, resources, and the existing configuration are still there. The client section says that if an update does not appear on its own, open 设置, then 更新, and click 检查更新. That screen shows the current version. The page does not print a fee, and it does not print a password.
+- The [release notes](https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d), read the same day, still print under v20261108 that an installer without an update service no longer shows 检查更新. That wording and the upgrade page’s instruction to click 检查更新 both stay.
+
+Still open after those pages, rechecked the same day:
+
+- The [product introduction](https://work.docs.baizhi.cloud/node/01a14440-f426-72fc-82fd-417386794cec), `updated_at` 2026-11-25, still lists 整理文件 in the office capability cell. The typical-task cell still names a report and a sales analysis, and does not name file organization. The [project page](https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658), `updated_at` 2026-11-24, still assigns an ordinary task to documents, spreadsheets, code, and analysis, and does not name 整理文件.
+- The introduction capability cell still names 短剧制作. The typical-task cell still says 视频内容. The [design-task page](https://work.docs.baizhi.cloud/node/01a1535e-f696-7c44-9d01-b91765ccaa81), `updated_at` 2026-11-24, still names 视频 and does not name 短剧.
+- The [credits page](https://work.docs.baizhi.cloud/node/01a1535f-91b0-7585-beb0-c56f268c7997), `updated_at` 2026-11-24, still tells an administrator to set a credit price and prints no yuan amount. A cash price for one credit was not printed.
+
 ## Editorial choices
 
 - English is the international default, with Chinese and Spanish help content.
