@@ -197,6 +197,16 @@ The guides index still opened with “MonkeyAI setup and help guides” and the 
 - The homepage demo dialog script linked that day shows the app server as https://demo.work.baizhi.cloud/ and says to sign in with an email code. The admin steps use the page’s admin address and print the account admin@baizhi.cloud with the password work.baizhi.cloud. That password is the admin demo in the browser. It is not the app login.
 - The [install page](https://work.docs.baizhi.cloud/node/01a14442-25b2-7c57-80f6-9436f2f5387d), `updated_at` 2026-12-03, says to install on Linux online or offline, set the directory and access address, open the address the terminal prints, and then do quick configuration. [Quick configuration](https://work.docs.baizhi.cloud/node/01a14442-b75a-7354-8584-2d4b28175332), `updated_at` 2026-12-03, says to sign in to the admin console, add members, and prepare one usable model before members use a client. Neither page prints a paid fee.
 
+## Round 7 recheck, 2026-12-04 (Asia/Shanghai)
+
+The model index still opened with “Explore AI model families” and the label “KNOW THE ENGINE. CHOOSE YOUR DIRECTION.” A reader could not tell whether to open Llama and run the weights, call a hosted API, or pick a DeepSeek model that accepts an image. The free-edition table, the guide choice, and the rates already printed on the family profiles were not rewritten. No account was used, and no quote was requested.
+
+- The [Llama 4 Scout card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) still grants a royalty-free license to use and modify the weights, and requires a separate Meta license only above 700 million monthly active users. Scout is the 16-expert release with a 10 million token context. Maverick is the 128-expert release with 1 million. The card says image understanding was tested for up to 5 input images. It does not print a token price. A line on the same card offers to run the model with HF Jobs and does not print a fee for that run.
+- The [OpenAI latest-model guide](https://developers.openai.com/api/docs/guides/latest-model) still says to use GPT-6.2 Astra for the most demanding tasks and GPT-6.2 Sol for complex work at a lower cost. The [pricing page](https://developers.openai.com/api/docs/pricing) still lists standard rates at or under 272K input tokens of $8 and $40 per million tokens for `gpt-6.2-astra`, and $2 and $10 for `gpt-6.2-sol`. Above 272K those rates are still $16 and $60, and $4 and $15. That matches the profile, so the profile was not rewritten.
+- The [DeepSeek pricing page](https://api-docs.deepseek.com/quick_start/pricing) still marks vision on `deepseek-flash` and not on `deepseek-v4-pro`. Off-peak cache-miss rates still match the profile: $0.15 and $0.60 for flash, and $0.66 and $1.98 for v4-pro. Peak hours still double the off-peak cache-miss rate. The page lists API names and does not offer a weight file. Speech, file-parsing, and cache-write rows were not copied.
+
+The homepage line “One workspace. Many ways to make.” was left as it stood.
+
 ## Editorial choices
 
 - English is the international default, with Chinese and Spanish help content.
