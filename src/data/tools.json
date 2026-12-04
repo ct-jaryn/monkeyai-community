@@ -341,41 +341,61 @@
     "category": "creative",
     "mark": "Cf",
     "color": "#3c9364",
-    "sourceUrl": "https://comfy.org/",
-    "reviewed": "2026-11-10",
+    "sourceUrl": "https://docs.comfy.org/tutorials/basic/text-to-image",
+    "additionalSources": [
+      {
+        "url": "https://github.com/Comfy-Org/ComfyUI",
+        "en": "Local workflows and saved settings",
+        "zh": "本地工作流与设置保存",
+        "es": "Flujos locales y ajustes guardados"
+      },
+      {
+        "url": "https://comfy.org/pricing/",
+        "en": "Comfy Cloud plans and credit usage",
+        "zh": "Comfy Cloud 方案与点数用量",
+        "es": "Planes y consumo de créditos de Comfy Cloud"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "Make visual AI workflows visible and reusable",
       "seoDescription": "Explore ComfyUI’s node-based canvas for reusable visual AI workflows. Results depend on the models, settings, and resources you choose.",
-      "description": "ComfyUI organizes visual AI work as connected steps on a canvas. This makes it useful for learning how models, processing operations, and outputs fit together, or for developing a repeatable creative workflow. Begin with a simple example and inspect each stage before adding complexity. Your results depend on the selected models, settings, and resources available to the workflow.",
+      "description": "Use ComfyUI to compare two versions of the same image. Drag the example image from the text-to-image tutorial onto the canvas to load its workflow. Place an SD 1.5 checkpoint in ComfyUI/models/checkpoints, select it in Load Checkpoint and queue a generation. The Save Image node shows the result.",
       "useCases": [
-        "Explore image generation pipelines",
-        "Inspect individual processing steps",
-        "Build a repeatable visual workflow"
+        "Generate a first image with the sample workflow",
+        "Keep the prompt and seed fixed while varying the sampling steps",
+        "Save the workflow as JSON to reuse the settings"
       ],
-      "caveat": "Review model and extension licenses, hardware needs, and the trustworthiness of any third-party nodes."
+      "caveat": "An example image can restore the workflow when it contains the workflow metadata. You still need the matching model files. Check the license for each model you add.",
+      "sourceLabel": "Text-to-image tutorial",
+      "cost": "You can run a local model on your own hardware without a Comfy Cloud subscription. Paid Partner Nodes can use credits even from a local workflow. Comfy Cloud offers new users who sign up with Google five free runs of up to ten minutes each. Continued cloud use requires a paid plan. Cloud GPU usage is billed for active execution time. For one image on your own machine, the electricity cost was unknown on 2026-12-04. It depends on the machine, runtime and local tariff."
     },
     "zh": {
       "tagline": "让视觉 AI 工作流清晰、可复用",
       "seoDescription": "了解 ComfyUI 如何用节点画布组织可复用的视觉 AI 工作流；结果取决于所选模型、配置和资源。",
-      "description": "ComfyUI 通过画布上相互连接的步骤组织视觉 AI 工作。它适合用来理解模型、处理操作和输出之间的关系，也能帮助搭建可重复执行的创作流程。建议先从简单示例入手，检查每一步的输入与结果后再增加复杂度。最终效果取决于所选模型、配置和可用资源。",
+      "description": "用 ComfyUI 可以比较同一幅图在不同设置下的效果。把文生图教程中的示例图片拖到画布上，载入它的工作流。将 SD 1.5 模型文件放入 ComfyUI/models/checkpoints，在 Load Checkpoint 节点选中它，提交一次生成任务。结果会显示在 Save Image 节点。",
       "useCases": [
-        "探索图像生成流程",
-        "检查各个处理步骤",
-        "搭建可重复的视觉工作流"
+        "用示例工作流生成第一张图",
+        "固定提示词和随机种子，只改变采样步数，比较出图效果",
+        "将工作流保存为 JSON，供下次复用设置"
       ],
-      "caveat": "请查看模型及扩展许可、硬件要求，并评估第三方节点的可信程度。"
+      "caveat": "示例图片的元数据中须包含工作流，拖入画布后才能还原设置。运行时还需要相应的模型文件。添加模型前请核对各自的许可。",
+      "sourceLabel": "文生图教程",
+      "cost": "用自己的硬件运行本地模型无需订阅 Comfy Cloud。本地工作流调用付费合作方节点时也可能消耗点数。通过 Google 首次注册 Comfy Cloud 的用户可免费运行五次，每次最长十分钟。之后继续使用云端需订阅付费方案，云端 GPU 按实际执行时间计费。截至 2026-12-04，在自己机器上生成一张图的电费仍未知，具体取决于设备、运行时间和当地电价。"
     },
     "es": {
       "tagline": "Flujos de IA visual que puedes inspeccionar y reutilizar",
       "seoTitle": "Flujos de IA visual que puedes reutilizar",
       "seoDescription": "Descubre ComfyUI y sus flujos visuales de IA con nodos. Los resultados dependen de los modelos, ajustes y recursos elegidos.",
-      "description": "ComfyUI organiza el trabajo con IA visual mediante pasos conectados en un lienzo. Sirve para aprender cómo encajan los modelos, las operaciones de procesamiento y los resultados, o para crear un flujo repetible. Empieza con un ejemplo sencillo e inspecciona cada etapa antes de añadir complejidad. El resultado depende de los modelos, ajustes y recursos elegidos.",
+      "description": "Con ComfyUI puedes comparar dos versiones de una misma imagen. Arrastra al lienzo la imagen de ejemplo del tutorial de texto a imagen para cargar su flujo. Coloca un modelo SD 1.5 en ComfyUI/models/checkpoints, selecciónalo en Load Checkpoint y añade la tarea a la cola. Verás el resultado en el nodo Save Image.",
       "useCases": [
-        "Explorar procesos de generación de imágenes",
-        "Inspeccionar cada etapa",
-        "Crear un flujo visual repetible"
+        "Crear una primera imagen con el flujo de ejemplo",
+        "Mantener el texto y la semilla fijos para comparar distintos números de pasos de muestreo",
+        "Guardar el flujo en JSON para reutilizar los ajustes"
       ],
-      "caveat": "Revisa las licencias de modelos y extensiones, los requisitos de hardware y la confianza en nodos de terceros."
+      "caveat": "Para recuperar el flujo desde una imagen, sus metadatos deben incluirlo. Para ejecutarlo también necesitas los archivos del modelo correspondiente. Revisa la licencia de cada modelo que añadas.",
+      "sourceLabel": "Tutorial de texto a imagen",
+      "cost": "Puedes ejecutar un modelo en tu equipo sin suscribirte a Comfy Cloud. Los nodos de socios de pago pueden consumir créditos incluso en un flujo local. Comfy Cloud ofrece cinco ejecuciones gratuitas de hasta diez minutos cada una a quienes se registren por primera vez con Google. Después hace falta un plan de pago para seguir usando la nube. La GPU se factura por tiempo de ejecución. A fecha de 2026-12-04 se desconocía el coste eléctrico de generar una imagen en tu propio equipo. Depende de la máquina, el tiempo de ejecución y la tarifa local."
     },
     "license": {
       "name": "GPL-3.0",
@@ -390,41 +410,67 @@
     "mark": "Fi",
     "color": "#c76667",
     "sourceUrl": "https://firefly.adobe.com/",
-    "reviewed": "2026-11-11",
+    "additionalSources": [
+      {
+        "url": "https://helpx.adobe.com/firefly/web/work-with-images/generate-images/generate-images-from-text-descriptions.html",
+        "en": "Image models and reference settings",
+        "zh": "图像模型与参考图设置",
+        "es": "Modelos de imagen y ajustes de referencia"
+      },
+      {
+        "url": "https://www.adobe.com/products/firefly/plans.html",
+        "en": "Compare Firefly plans",
+        "zh": "Firefly 方案对比",
+        "es": "Comparación de planes de Firefly"
+      },
+      {
+        "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html",
+        "en": "Generative credits FAQ",
+        "zh": "生成式点数常见问题",
+        "es": "Preguntas sobre créditos generativos"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "Generate images, video, audio, and more",
       "seoTitle": "Explore generative ideas visually",
       "seoDescription": "Explore Adobe Firefly for generating images, video, audio, and more with multiple AI models. Confirm the current terms before publishing.",
-      "description": "Adobe Firefly is a generative media app. Its official app page, reviewed again on 2026-11-11, says it can generate images, video, audio, and more with more than 30 AI models in one place. Use it to explore a project's visual direction, build a mood board, or try variations before committing to production. Inspect generated assets and confirm the current terms before publishing. The page also lists text-to-vector and generative recolor features; which models belong to Adobe or to partners is not stated there.",
+      "description": "Adobe Firefly brings together 30+ AI models for images, video and audio. To sketch a poster, open Generate image, choose a Firefly image model and describe the scene. Use a composition reference to guide the layout or a style reference to guide the look. Adjust the reference strength and compare the results before downloading.",
       "useCases": [
-        "Explore a visual direction",
-        "Generate and refine images, video, or audio",
-        "Compare results from the available models"
+        "Turn a layout sketch into poster variations",
+        "Use your own artwork as a style reference",
+        "Find an earlier result in generation history and reuse its settings"
       ],
-      "caveat": "Model availability, usage allowances, and commercial terms can differ by model and plan. Confirm the current terms for what you use."
+      "caveat": "The image controls and number of results depend on the model. Firefly Image 4 returns four variations per generation. Image 4 Ultra returns one. The model picker also includes partner models.",
+      "sourceLabel": "Firefly app overview",
+      "cost": "Firefly Free offers a limited number of daily generations on selected models. The exact daily count was unknown on 2026-12-04. For individuals, Firefly Standard includes 2,000 monthly premium credits. Adobe lists Image 4 Ultra at 20 credits per generation. Check your remaining balance in the Adobe account menu."
     },
     "zh": {
       "tagline": "生成图像、视频、音频等内容",
       "seoDescription": "了解 Adobe Firefly：用多种 AI 模型生成图像、视频、音频等内容；发布前确认当前使用条款。",
-      "description": "Adobe Firefly 是生成式媒体应用。2026-11-11 再次复查的官方应用页称，它可以在同一处使用 30 多种 AI 模型生成图像、视频、音频等内容。可以用它探索项目的视觉方向、整理情绪板，或在正式制作前尝试不同方案。使用生成素材前，应检查异常细节并确认当前条款。该页面同时列出了文字转矢量（Text to Vector）与生成式重上色（Generative Recolor）功能；但哪些模型属于 Adobe、哪些来自合作方，页面并未说明。",
+      "description": "Adobe Firefly 集合了 30 多种 AI 模型，可生成图像、视频和音频。起草海报时，打开“生成图像”，选择一个 Firefly 图像模型并描述画面。在构图设置中上传草图，可以引导画面布局。在样式设置中上传参考图，可以引导视觉风格。调整参考强度，比较不同结果后再下载。",
       "useCases": [
-        "探索视觉方向",
-        "生成并调整图像、视频或音频",
-        "比较当前可用模型的结果"
+        "根据布局草图生成多版海报",
+        "用自己的作品作为风格参考",
+        "从生成历史中找到之前的结果并复用设置"
       ],
-      "caveat": "可用模型、额度和商用条款可能随模型与方案变化；请确认当前使用条款。"
+      "caveat": "可用控件和每次返回的图像数取决于所选模型。Firefly Image 4 一次生成四个版本，Image 4 Ultra 一次生成一张。模型菜单也包含合作方模型。",
+      "sourceLabel": "Firefly 应用介绍",
+      "cost": "Firefly 免费版每天可用指定模型生成有限次数。截至 2026-12-04，确切的每日次数仍未知。面向个人的 Firefly Standard 每月提供 2,000 个可用于高级生成功能的点数。Adobe 列出的 Image 4 Ultra 用量为每次生成 20 点，可在 Adobe 账户菜单查看余额。"
     },
     "es": {
       "tagline": "Genera imágenes, vídeo, audio y más",
       "seoTitle": "Explora ideas generativas visuales",
       "seoDescription": "Descubre Adobe Firefly para generar imágenes, vídeo, audio y más con varios modelos de IA. Confirma las condiciones antes de publicar.",
-      "description": "Adobe Firefly es una aplicación de medios generativos. Su página oficial, revisada de nuevo el 2026-11-11, indica que puede generar imágenes, vídeo, audio y más con más de 30 modelos de IA en un mismo lugar. Úsala para explorar una dirección visual, preparar un tablero de inspiración o probar variantes antes de producir la pieza. Revisa los detalles y confirma las condiciones vigentes antes de publicar. La página también menciona funciones de texto a vector y recolor generativo; no indica qué modelos son de Adobe y cuáles de socios.",
+      "description": "Adobe Firefly reúne más de 30 modelos de IA para crear imágenes, vídeo y audio. Para esbozar un cartel, abre Generar imagen, elige un modelo de imagen Firefly y describe la escena. Usa una referencia de composición para guiar la distribución de los elementos o una referencia de estilo para guiar su aspecto. Ajusta la intensidad de la referencia y compara los resultados antes de descargarlos.",
       "useCases": [
-        "Explorar una dirección visual",
-        "Generar y ajustar imagen, vídeo o audio",
-        "Comparar resultados de los modelos disponibles"
+        "Crear variantes de un cartel a partir de un boceto de su composición",
+        "Usar una obra propia como referencia de estilo",
+        "Recuperar un resultado del historial para reutilizar sus ajustes"
       ],
-      "caveat": "Los modelos disponibles, las cuotas y las condiciones comerciales pueden depender del modelo y del plan. Confirma los términos vigentes."
+      "caveat": "Los controles disponibles y el número de imágenes dependen del modelo. Firefly Image 4 produce cuatro variantes por generación. Image 4 Ultra produce una. El selector también incluye modelos de socios.",
+      "sourceLabel": "Descripción de la aplicación Firefly",
+      "cost": "Firefly Free permite un número limitado de generaciones diarias con determinados modelos. La cifra diaria exacta seguía siendo desconocida el 2026-12-04. El plan individual Firefly Standard incluye 2000 créditos mensuales para funciones prémium. Adobe indica que Image 4 Ultra consume 20 créditos por generación. Puedes consultar el saldo en el menú de tu cuenta de Adobe."
     }
   },
   {

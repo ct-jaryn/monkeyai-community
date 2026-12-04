@@ -342,7 +342,10 @@
       "https://work.docs.baizhi.cloud/",
       "https://github.com/chaitin/MonkeyCode/blob/ad169c9b946ea04a1fc19a7abff9815d38116a73/monkeyai/README.md",
       "https://github.com/chaitin/MonkeyCode/blob/ad169c9b946ea04a1fc19a7abff9815d38116a73/README.md",
-      "https://github.com/chaitin/MonkeyCode/pull/1507"
+      "https://github.com/chaitin/MonkeyCode/pull/1507",
+      "https://work.docs.baizhi.cloud/node/01a1535d-e514-7636-9590-97f1c85d1f19",
+      "https://work.docs.baizhi.cloud/node/01a1535e-8e6f-73e0-9d77-f8b4e4ec4ac5",
+      "https://work.docs.baizhi.cloud/node/01a1535f-91b0-7585-beb0-c56f268c7997"
     ],
     "en": {
       "title": "Understand models, MCP, and shared resources",
@@ -352,7 +355,7 @@
           "heading": "Models and tools do different jobs",
           "paragraphs": [
             "A model interprets your instructions and generates responses. A connected tool gives the assistant a way to work with another capability or system. MonkeyAI lets teams configure their own model services and connect business tools through MCP connectors. Which options you see depends on the resources your administrator has made available. The upstream fix merged on 2026-11-10 checks client model lists and calls by resource authorization. Administrator identity no longer grants client access to a system model by itself.",
-            "Choose a model according to the task and the services your team has approved. Do not assume every connected model supports the same inputs or outputs. For a first trial, use a simple request and sample data, then inspect the result before using that setup in a larger workflow."
+            "To summarize a pasted order confirmation, choose a model that can read the input. If a colleague has already shared a personal model with you, select it in the conversation. Its owner maintains the settings and the associated provider account pays for calls. Recipients can use the model but cannot edit or share it onward."
           ],
           "bullets": [
             "Ask which model service processes your request.",
@@ -363,7 +366,8 @@
           "heading": "Treat an MCP connection as access to a tool",
           "paragraphs": [
             "MCP means Model Context Protocol. In MonkeyAI, MCP connectors are one way to bring tools into a team's workflow. Connecting a service does not by itself explain what actions it can perform. Read the connector's instructions and identify what it can read or change before using it.",
-            "Start with a read-only task when possible, such as looking up an item you already know. Compare the returned information with the source system. If a connector can change records or publish content, establish the intended scope and review process before asking the assistant to perform those actions."
+            "If you also need the order’s current delivery status, select a connector that offers that lookup. A centrally authorized connector uses permissions set by the administrator. With individual authorization, sign in to the service and select your credential in the conversation. A service that needs no credential can be used directly.",
+            "When setting up a connector, test it to see the list of available tools, then save it. Look up one known order and compare its status with the original record. If other orders are missing, check what the selected credential can read."
           ],
           "bullets": [
             "Connect only services you need for the task.",
@@ -385,7 +389,7 @@
           "heading": "Check data flow and troubleshoot methodically",
           "paragraphs": [
             "Self-hosting does not mean every AI operation stays on your own server. The upstream FAQ explains that relevant content can be sent to the external model or tool services you configure. Before connecting private data, map the service, the content it receives, and the access allowed by your organization.",
-            "If a request fails, identify whether the problem involves the model, connector, permissions, or input. Reproduce it with a minimal non-sensitive example and record the error and the relevant configuration without secrets. Use the official help documentation for current setup details; this community guide does not invent interface fields or provider compatibility."
+            "For a cost estimate, ask which model and tool the task will call. The team can set token rates, a model multiplier and a credit charge for each tool call. The provider bills according to its own terms. The price of one delivery-status lookup was unknown on 2026-12-04."
           ],
           "bullets": [
             "Do not put API keys or tokens into public issue reports.",
@@ -402,7 +406,7 @@
           "heading": "模型与工具承担不同工作",
           "paragraphs": [
             "模型负责理解任务说明并生成响应；连接的工具让助手能够使用其他能力或业务系统。MonkeyAI 允许团队配置自己的模型服务，并通过 MCP 连接器接入业务工具。你实际看到的选项，取决于管理员已经提供的资源以及你的访问权限。2026-11-10 合并的上游修复说明，客户端模型列表和实际调用按资源授权校验；管理员身份本身不再自动获得系统模型的客户端访问。",
-            "选择模型时，应结合任务需要和团队已经批准的服务。不要默认所有模型都支持相同的输入、输出与工具能力。首次连接后，先用简单请求和示例数据做小规模验证，检查真实成果，再把这个配置用于更复杂的流程。具体配置字段应以当前官方文档和部署版本为准。"
+            "如果只是概括一份粘贴进来的订单确认单，选择能读取该输入的模型即可。同事已共享个人模型时，可以直接在会话中选择。模型所有者维护配置，调用产生的上游费用由对应的服务商账号承担。接收者可以使用该模型，但不能修改或再次分享。"
           ],
           "bullets": [
             "先确认本次请求由哪一个模型服务处理。",
@@ -413,7 +417,8 @@
           "heading": "把 MCP 连接理解为工具访问",
           "paragraphs": [
             "MCP 是 Model Context Protocol，即模型上下文协议。MonkeyAI 通过 MCP 连接器把工具接入团队流程。连接成功本身并不能说明工具能做什么；使用前应阅读连接器说明，了解它能读取什么、能修改什么，以及使用哪个账号或身份访问目标服务。",
-            "条件允许时，先尝试只读任务，例如查询一条你已经知道的记录，再和来源系统核对结果。如果连接器能修改记录或发布内容，应先明确任务范围和审核方式。工具权限、任务要求和人工检查要相互对应，不能把一次连接误认为任意操作都已经获得授权。"
+            "如果还要查订单当前的配送状态，就选择提供查询功能的连接器。集中授权使用管理员设置的权限。独立授权需要你登录服务，并在会话里选择自己的凭证。无需凭证的服务可以直接使用。",
+            "配置连接器时，先测试以查看可用工具，再保存配置。用一笔已知订单试查，把返回的状态与原始记录核对。如果查不到其他订单，检查当前所选凭证可以读取哪些记录。"
           ],
           "bullets": [
             "只连接本次工作确实需要的服务。",
@@ -435,7 +440,7 @@
           "heading": "核对数据流向，有步骤地排错",
           "paragraphs": [
             "私有化部署并不意味着所有 AI 操作都留在自己的服务器。上游常见问题明确说明，使用配置的外部模型和工具时，相关内容仍可能发送到对应服务。接入私有资料前，应梳理服务提供方、发送的内容，以及组织允许的访问范围。",
-            "请求失败时，先区分模型、连接器、权限与输入问题。用不含敏感数据的最小示例复现，记录报错与相关配置，但不要公开凭据。需要最新配置步骤时请查官方帮助文档；本社区指南不会凭空编造界面字段或未经核实的服务商兼容性。"
+            "估算费用时，先确认任务会调用哪个模型、哪项工具。团队可以设置 Token 单价、模型倍率和每次工具调用的积分扣费。上游服务商按自己的规则结算。截至 2026-12-04，查询一次配送状态的实际费用仍未知。"
           ],
           "bullets": [
             "公开问题报告中不要包含 API Key、访问令牌或密码。",
@@ -452,7 +457,7 @@
           "heading": "Los modelos y las herramientas cumplen funciones distintas",
           "paragraphs": [
             "Un modelo interpreta instrucciones y genera respuestas. Una herramienta conectada permite trabajar con otra capacidad o sistema. MonkeyAI permite configurar servicios de modelos propios del equipo y conectar herramientas mediante conectores MCP. Las opciones visibles dependen de los recursos y permisos que haya preparado el administrador. La corrección de upstream fusionada el 2026-11-10 comprueba las listas y llamadas del cliente según la autorización del recurso. La identidad de administrador ya no concede por sí sola acceso en el cliente a un modelo del sistema.",
-            "Elige el modelo según la tarea y los servicios aprobados por tu equipo. No presupongas que todos admiten las mismas entradas, salidas o herramientas. Empieza con una petición sencilla y datos de ejemplo; inspecciona el resultado antes de incorporar esa configuración a un proceso más amplio."
+            "Para resumir una confirmación de pedido que has pegado en la conversación, elige un modelo que admita esa entrada. Si un colega ya te ha compartido un modelo personal, puedes seleccionarlo directamente. El propietario mantiene la configuración y la cuenta asociada asume los cargos del proveedor. Los destinatarios pueden usar el modelo, pero carecen de permiso para editarlo o volver a compartirlo."
           ],
           "bullets": [
             "Identifica qué servicio procesa la solicitud.",
@@ -463,7 +468,8 @@
           "heading": "Una conexión MCP da acceso a una herramienta",
           "paragraphs": [
             "MCP significa Model Context Protocol. Los conectores MCP permiten incorporar herramientas al flujo del equipo en MonkeyAI. Una conexión activa no explica por sí sola las operaciones disponibles. Lee su documentación y averigua qué información puede consultar o modificar y con qué identidad accede al servicio.",
-            "Cuando sea posible, comienza con una tarea de consulta: busca un elemento conocido y contrasta la respuesta con el sistema original. Si el conector permite modificar registros o publicar contenido, define antes el alcance y el proceso de revisión. Los permisos deben corresponder al trabajo que quieres realizar."
+            "Si también necesitas saber el estado actual del envío, elige un conector que permita consultarlo. Con la autorización centralizada se aplican los permisos configurados por el administrador. Con la autorización individual, inicia sesión en el servicio y selecciona tu credencial en la conversación. Los servicios que prescinden de credenciales se pueden usar directamente.",
+            "Al configurar un conector, prueba la conexión para ver las herramientas disponibles y guarda la configuración. Consulta un pedido conocido y comprueba el estado en el registro original. Si faltan otros pedidos, revisa a qué registros da acceso la credencial elegida."
           ],
           "bullets": [
             "Conecta únicamente los servicios necesarios.",
@@ -485,7 +491,7 @@
           "heading": "Comprueba los datos y diagnostica por partes",
           "paragraphs": [
             "El alojamiento propio no mantiene necesariamente todas las operaciones de IA dentro del servidor. Las preguntas frecuentes del proyecto explican que los modelos y herramientas externos configurados pueden recibir contenido relacionado con la tarea. Identifica el servicio, los datos enviados y el acceso permitido antes de conectar información privada.",
-            "Si algo falla, distingue entre modelo, conector, permisos y entrada. Reproduce el problema con un ejemplo mínimo sin datos confidenciales. Registra el error y la configuración relevante sin incluir secretos. Consulta la ayuda oficial para los campos y compatibilidades actuales; esta guía no presupone opciones de interfaz."
+            "Para estimar el coste, pregunta qué modelo y qué herramienta intervendrán. El equipo puede fijar tarifas por token, un multiplicador para el modelo y un cargo en créditos por llamada a la herramienta. El proveedor factura según sus propias condiciones. A fecha de 2026-12-04 se desconocía el precio de una consulta sobre un envío."
           ],
           "bullets": [
             "No publiques claves de API, contraseñas ni tokens.",
@@ -494,11 +500,13 @@
         }
       ]
     },
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedSlugs": [
       "use-a-knowledge-base",
       "configure-team-model",
-      "skills-and-experts"
+      "skills-and-experts",
+      "account-resource-credits-faq",
+      "mcp-personal-connectors"
     ]
   },
   {

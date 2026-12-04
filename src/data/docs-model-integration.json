@@ -604,7 +604,7 @@
     "slug": "use-a-knowledge-base",
     "category": "Connect & extend",
     "docGroup": "models",
-    "reviewed": "2026-11-26",
+    "reviewed": "2026-12-04",
     "readMinutes": 7,
     "relatedSlugs": [
       "configure-team-model",
@@ -613,7 +613,11 @@
     ],
     "sourceUrls": [
       "https://work.docs.baizhi.cloud/node/01a1f6ec-ffc8-7c1b-a91e-48f59f53341c",
-      "https://work.docs.baizhi.cloud/node/01a1535f-664a-78a5-a317-3e4a5a4c6cb7"
+      "https://work.docs.baizhi.cloud/node/01a1535f-664a-78a5-a317-3e4a5a4c6cb7",
+      "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d",
+      "https://raw.githubusercontent.com/chaitin/MonkeyAI/1c519dd74bd790bde9ce1c561c6760c425aea3ce/monkeyai/design/knowledge-base-file-parsing.md",
+      "https://raw.githubusercontent.com/chaitin/MonkeyAI/1c519dd74bd790bde9ce1c561c6760c425aea3ce/monkeyai/web/src/lib/kb-file-import.ts",
+      "https://raw.githubusercontent.com/chaitin/MonkeyAI/1c519dd74bd790bde9ce1c561c6760c425aea3ce/monkeyai/design/knowledge-base-models.md"
     ],
     "en": {
       "title": "Use a MonkeyAI knowledge base",
@@ -622,15 +626,15 @@
         {
           "heading": "Decide whether you need a new base",
           "paragraphs": [
-            "Put material you will look up again into a knowledge base, run learning, then select that base in a conversation. A personal base, a system base an administrator authorized, and a base someone shared with you are different sources. The official page checked on 2026-11-26 says a useful setup has three parts: a base you can open, at least one document that learned successfully, and a new conversation where that base is enabled and the assistant can retrieve the learned material.",
-            "Do not create another copy when a team base or a shared base already holds the material. This page is for a member using the client. Creating a system base, importing a resource pack, and configuring the embedding model are administrator work, and those steps stay on the team-model guide. This community did not create a base or run a retrieval test. The official page also does not say a knowledge base replaces a file a single task must edit; if the task needs that file, still provide it."
+            "For material you use repeatedly, first look for a base you can open under Settings. It may be your own, one the team administrator maintains, or one another member shared with you. Reuse the existing base if it already contains the documents. For a task that must edit a particular file, give the task the working copy.",
+            "Members can maintain a personal base. Administrators create system bases, import resource packs and configure the embedding model used for learning. To retrieve a document in chat, you need access to the base, a document that finished learning, and a conversation with that base enabled."
           ],
           "bullets": [
             "An unlearned document is not available as knowledge-base material.",
             "Skip a new base when an existing one already contains the documents."
           ],
           "table": {
-            "caption": "Where a knowledge base can come from, on the page checked on 2026-11-26. This site did not sign in.",
+            "caption": "Knowledge sources and access, checked 2026-12-04",
             "headers": [
               "Source",
               "Open it when",
@@ -659,8 +663,10 @@
           "heading": "Create a personal base and learn the documents",
           "paragraphs": [
             "Create a personal base when you need to keep personal or small-group material. The form asks for a name and can also take a description, tags, and an icon. The icon can be uploaded, previewed, and cleared. After the server supports knowledge bases, the client lists the bases you may open under Settings, and a separate window can show the tree, search, and reading.",
-            "Inside the base, organize folders and write or import Markdown and TXT documents. You can edit a document in place, drag items in the tree, and move or delete in a batch. The page checked on 2026-11-26 names those two formats and does not list PDF or Office files, so do not assume those import the same way.",
-            "After you add or change content, run learning. Changed content needs learning again. The page says search uses vector retrieval and full-text retrieval together. If the status says learning failed, ask an administrator to confirm a working embedding model and a successful connectivity test, then learn again."
+            "The member guide checked on 2026-11-26 described writing or importing Markdown and TXT, editing text in place and organizing files in folders. The v20261201 release added PDF, Office document and image imports. You can also ask the assistant to import a workspace file. With an Office document or PDF, inspect the read-only extracted text and download the original to check a table or figure.",
+            "The upstream web importer at revision 1c519dd7 allows up to 16 MiB per TXT, Markdown, HTML, SVG or CSV file. The limit is 100 MiB per PDF, DOCX, XLSX, PPTX, JPEG, PNG or WebP file. Convert older DOC, XLS or PPT files in your office application before uploading. The import checks the contents as well as the extension.",
+            "After you add or change content, run learning. Changed content needs learning again. The page says search uses vector retrieval and full-text retrieval together. If the status says learning failed, ask an administrator to confirm a working embedding model and a successful connectivity test, then learn again.",
+            "Importing a standalone image sends it to the configured knowledge-base vision model to describe its contents. The provider can charge for that call even though it runs outside the team’s internal credit ledger. If the first result was never saved, retrying can incur another charge. The fee per image and the total storage allowance per base were unknown in the sources checked on 2026-12-04 (Asia/Shanghai)."
           ],
           "bullets": [
             "Check the learning status before you trust a reply that claims to use the base.",
@@ -671,7 +677,7 @@
           "heading": "Select the base in a conversation",
           "paragraphs": [
             "Turn on the Knowledge base connector so the assistant can retrieve learned documents you are allowed to open. At the start of a conversation you can select one or more bases. A base you use often can be set to load by default in new conversations. Conversations that already exist stay as they are until you change them.",
-            "To check it, ask something the learned material should answer and see whether the reply uses that material rather than only general knowledge. That check is what the official page describes. This community did not run it.",
+            "For example, after a policy PDF finishes learning, ask for the approval deadline for a specific expense in that policy. Compare the answer with the passage in the original. If the date differs, inspect the extracted text and check which base is selected in the conversation.",
             "Within an authorization you already have, Agent API and MCP can query bases and documents, move documents, learn again, and read or write images. For an ordinary conversation, select the base in the client. You do not need the API for that."
           ],
           "bullets": [
@@ -699,15 +705,15 @@
         {
           "heading": "先判断要不要新建",
           "paragraphs": [
-            "把以后还要查阅的资料放进知识库，完成学习，再在对话里选用。个人知识库、管理员授权的系统知识库，以及他人分享给你的知识库，是不同来源。2026-11-26 核对的官方页面写明，可用的设置要同时满足三件事：你能打开至少一个知识库，其中至少有一份文档学习成功，并且在新对话里启用后，助理能检索到已学习的内容。",
-            "团队知识库或他人分享的知识库里已经有这些资料时，不要再复制一份。本页写给使用客户端的成员。创建系统知识库、导入资源包和配置嵌入模型是管理员的工作，步骤留在团队模型指南里。本社区没有创建知识库，也没有做过检索测试。官方页面也没有说知识库可以代替某个任务必须编辑的文件；任务需要那份文件时，仍然要自己提供。"
+            "对于需要反复查阅的材料，先到「设置」里看有没有可用的知识库。它可能是你自己的个人库、管理员维护的系统库，或其他成员分享给你的库。已有相应文档时可直接选用。任务需要修改某个文件时，把那份工作副本交给任务。",
+            "成员可以维护个人知识库。系统库、资源包导入和学习所用的向量模型由管理员配置。在对话中检索某份文档，需要拥有知识库访问权限、该文档学习成功，并在当前对话中启用这个库。"
           ],
           "bullets": [
             "未学习成功就不能按知识库检索。",
             "已有资料就不要再建一份。"
           ],
           "table": {
-            "caption": "三种来源。2026-11-26 核对，本站未登录。",
+            "caption": "知识库来源与访问权限，核对日期为 2026-12-04",
             "headers": [
               "来源",
               "什么时候用",
@@ -736,8 +742,10 @@
           "heading": "创建并完成学习",
           "paragraphs": [
             "需要保存个人或小组常用资料时，再创建个人知识库。创建时填写名称，并可按需补充说明、标签和图标。图标可以上传、预览和清除。服务端支持知识库后，客户端在「设置」里列出你有权打开的知识库，独立窗口可以查看目录、搜索和阅读文档。",
-            "在知识库里整理文件夹，编写或导入 Markdown 与 TXT 文档。文档可以在正文里直接编辑，目录可以拖拽整理，也可以批量移动和删除。2026-11-26 核对的页面点名的是这两种格式，没有列出 PDF 或 Office 文件，所以不要默认那些文件也能同样导入。",
-            "添加或更新内容后要执行学习。内容有改动时要重新学习。该页说明查找使用向量检索和全文检索。状态显示学习失败时，请管理员确认已有可用的嵌入模型并且连通性测试成功，然后再学习一次。"
+            "2026-11-26 核对的成员指南介绍了 Markdown 和 TXT 的编写与导入，以及在库内编辑正文、按文件夹整理文档的方法。v20261201 新增 PDF、Office 文档和图片导入，也可以让助理直接导入工作区文件。导入 Office 文档或 PDF 后，可以查看只读的提取正文，遇到表格或图示时可下载原件核对。",
+            "上游版本 1c519dd7 的网页导入器对 TXT、Markdown、HTML、SVG、CSV 的单文件上限为 16 MiB，对 PDF、DOCX、XLSX、PPTX、JPEG、PNG、WebP 的单文件上限为 100 MiB。旧版 DOC、XLS 或 PPT 请先用办公软件另存为对应的新格式，上传时还会校验文件内容。",
+            "添加或更新内容后要执行学习。内容有改动时要重新学习。该页说明查找使用向量检索和全文检索。状态显示学习失败时，请管理员确认已有可用的嵌入模型并且连通性测试成功，然后再学习一次。",
+            "单独导入图片时，系统会把图片发送给配置的知识库视觉模型，由它生成内容描述。识图请求不走团队内部积分账本，服务商仍可能收费。如果首次识别结果没有保存，重试可能再次产生费用。截至 2026-12-04（上海时间），单张图片的实际费用和单个知识库的总存储额度在所查来源中均未知。"
           ],
           "bullets": [
             "先看学习状态。",
@@ -748,7 +756,7 @@
           "heading": "在对话里选用",
           "paragraphs": [
             "启用「知识库」连接器后，助理可以检索你有权打开、并且已经学习成功的文档。开始对话时可以选择一个或多个知识库。经常使用的知识库可以设为在新对话中默认启用。已经存在的对话保持原样，直到你单独调整。",
-            "要验证的话，提一个已学习材料应该能回答的问题，看回复用的是这些材料，而不是只靠通用知识。这是官方页面描述的检查方法。本社区没有跑过这个检查。",
+            "例如，报销制度 PDF 学习成功后，可以询问某类费用的审批期限，再对照原件中对应的条款。日期不一致时，查看提取的正文是否完整，并核对当前对话选中了哪个知识库。",
             "在你已经拥有的授权范围内，Agent API 和 MCP 可以查询库与文档、移动文档、重新学习，以及读写图片。日常对话在客户端里选用知识库即可，不需要为此使用 API。"
           ],
           "bullets": [
@@ -776,15 +784,15 @@
         {
           "heading": "Decide si hace falta una base nueva",
           "paragraphs": [
-            "Pon en una base de conocimiento el material que volverás a consultar, ejecuta el aprendizaje y luego selecciona esa base en una conversación. Una base personal, una base del sistema que autorizó un administrador y una base que alguien compartió contigo son orígenes distintos. La página oficial revisada el 2026-11-26 dice que una configuración útil tiene tres partes: una base que puedes abrir, al menos un documento que aprendió con éxito y una conversación nueva en la que esa base está activada y el asistente puede recuperar el material aprendido.",
-            "No crees otra copia cuando una base del equipo o una base compartida ya contiene el material. Esta página es para quien usa el cliente. Crear una base del sistema, importar un paquete de recursos y configurar el modelo de incrustación es trabajo de un administrador, y esos pasos siguen en la guía del modelo de equipo. Esta comunidad no creó una base ni ejecutó una prueba de recuperación. La página oficial tampoco dice que una base de conocimiento sustituya un archivo que una tarea concreta debe editar; si la tarea necesita ese archivo, hay que aportarlo."
+            "Si vas a consultar unos documentos a menudo, busca primero una base accesible en Ajustes. Puede ser tuya, del equipo o compartida por otro miembro. Usa la base existente si ya contiene el material. Cuando una tarea deba editar un archivo concreto, facilítale la copia de trabajo.",
+            "Los miembros pueden mantener una base personal. Los administradores crean las bases del sistema, importan paquetes de recursos y configuran el modelo vectorial usado en el aprendizaje. Para consultar un documento en el chat, necesitas acceso a la base, que el documento haya completado el aprendizaje y que la base esté activada en esa conversación."
           ],
           "bullets": [
             "Un documento que no ha aprendido no está disponible como material de la base.",
             "No crees una base nueva si otra ya contiene esos documentos."
           ],
           "table": {
-            "caption": "De dónde puede venir una base de conocimiento, según la página revisada el 2026-11-26. Este sitio no inició sesión.",
+            "caption": "Origen y permisos de las bases, comprobados el 2026-12-04",
             "headers": [
               "Origen",
               "Ábrela cuando",
@@ -813,8 +821,10 @@
           "heading": "Crea una base personal y aprende los documentos",
           "paragraphs": [
             "Crea una base personal cuando necesites guardar material personal o de un grupo pequeño. El formulario pide un nombre y también puede llevar una descripción, etiquetas y un icono. El icono se puede cargar, previsualizar y borrar. Cuando el servidor admite bases de conocimiento, el cliente lista en Ajustes las que puedes abrir, y una ventana aparte puede mostrar el árbol, la búsqueda y la lectura.",
-            "Dentro de la base, organiza carpetas y escribe o importa documentos Markdown y TXT. Puedes editar un documento en su lugar, arrastrar elementos en el árbol y mover o borrar por lotes. La página revisada el 2026-11-26 nombra esos dos formatos y no lista archivos PDF ni de Office, así que no des por hecho que se importan igual.",
-            "Después de añadir o cambiar contenido, ejecuta el aprendizaje. El contenido modificado hay que aprenderlo de nuevo. La página dice que la búsqueda usa recuperación vectorial y de texto completo a la vez. Si el estado dice que el aprendizaje falló, pide a un administrador que confirme un modelo de incrustación operativo y una prueba de conectividad correcta, y luego aprende otra vez."
+            "La guía para miembros consultada el 2026-11-26 describía cómo redactar o importar archivos Markdown y TXT, editar el texto y organizar los documentos en carpetas. La versión v20261201 añadió la importación de PDF, documentos de Office e imágenes. También puedes pedir al asistente que importe un archivo del espacio de trabajo. Para documentos de Office o PDF, puedes revisar el texto extraído, que es de solo lectura, y descargar el original para cotejar una tabla o una figura.",
+            "En el importador web de la revisión 1c519dd7, cada archivo TXT, Markdown, HTML, SVG o CSV puede ocupar hasta 16 MiB. El límite por archivo PDF, DOCX, XLSX, PPTX, JPEG, PNG o WebP es de 100 MiB. Convierte los archivos antiguos DOC, XLS o PPT en tu aplicación de oficina antes de subirlos. El importador comprueba tanto el contenido como la extensión.",
+            "Después de añadir o cambiar contenido, ejecuta el aprendizaje. El contenido modificado hay que aprenderlo de nuevo. La página dice que la búsqueda usa recuperación vectorial y de texto completo a la vez. Si el estado dice que el aprendizaje falló, pide a un administrador que confirme un modelo de incrustación operativo y una prueba de conectividad correcta, y luego aprende otra vez.",
+            "Al importar una imagen suelta, se envía al modelo de visión configurado para la base, que genera una descripción. El proveedor puede cobrar por esa llamada aunque quede fuera de la contabilidad interna de créditos del equipo. Si el primer resultado no se guardó, un segundo intento puede generar otro cargo. En las fuentes consultadas el 2026-12-04 (hora de Shanghái) se desconocen el coste por imagen y el espacio total disponible por base."
           ],
           "bullets": [
             "Mira el estado de aprendizaje antes de fiarte de una respuesta que dice usar la base.",
@@ -825,7 +835,7 @@
           "heading": "Selecciona la base en una conversación",
           "paragraphs": [
             "Activa el conector Base de conocimiento para que el asistente pueda recuperar documentos aprendidos que tienes permiso de abrir. Al empezar una conversación puedes seleccionar una o varias bases. Una base que usas a menudo se puede marcar para cargarse por defecto en conversaciones nuevas. Las conversaciones que ya existen siguen como están hasta que las cambies.",
-            "Para comprobarlo, pregunta algo que el material aprendido debería responder y mira si la respuesta usa ese material y no solo conocimiento general. Esa comprobación es la que describe la página oficial. Esta comunidad no la ejecutó.",
+            "Por ejemplo, cuando termine el aprendizaje de un PDF sobre la política de gastos, pregunta por el plazo de aprobación de un gasto concreto. Coteja la respuesta con el pasaje del original. Si la fecha difiere, revisa el texto extraído y qué base seleccionaste en la conversación.",
             "Dentro de una autorización que ya tienes, la API de agente y MCP pueden consultar bases y documentos, mover documentos, aprender de nuevo y leer o escribir imágenes. Para una conversación normal, selecciona la base en el cliente. No necesitas la API para eso."
           ],
           "bullets": [
