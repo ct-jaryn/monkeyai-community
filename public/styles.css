@@ -186,5 +186,11 @@ body.has-cookie-consent .toast{bottom:5rem}
 .analytics-choice{margin-top:18px;padding:14px 16px;border:1px solid #e7dff0;border-radius:12px;background:#fff}
 .analytics-choice p{margin:0 0 8px;color:#25242b;font-size:13px;line-height:1.5}
 .analytics-choice .analytics-id{font-size:12px;color:#3c3644}
+.docs-choice{max-width:730px;margin:22px 0 0;padding:0;list-style:none;display:grid;gap:16px}
+.docs-choice li{font-size:14px;line-height:1.7}
+.docs-choice a{font-weight:650;text-decoration:underline;text-underline-offset:2px}
+.docs-choice p{margin:4px 0 0}
+.docs-choice-sources{max-width:730px;margin:18px 0 0;font-size:13px;line-height:1.6}
+.docs-choice-sources a{text-decoration:underline;text-underline-offset:2px}
 .analytics-choice .cookie-actions{margin-top:4px}
 @media print{.cookie-consent,.analytics-choice{display:none!important}body.has-cookie-consent{padding-bottom:0}}
