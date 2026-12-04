@@ -6,8 +6,16 @@
     "category": "chat",
     "mark": "Cl",
     "color": "#b66a4d",
-    "sourceUrl": "https://claude.com/product/overview",
-    "reviewed": "2026-11-09",
+    "sourceUrl": "https://claude.com/pricing",
+    "additionalSources": [
+      {
+        "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+        "en": "Usage and length limits",
+        "zh": "用量与长度限制",
+        "es": "Límites de uso y de longitud"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "Think, write, and build in conversation",
       "seoDescription": "Explore Claude, Anthropic’s AI assistant for discussing ideas, drafting documents, and working with code. Review its answers and generated code.",
@@ -17,7 +25,8 @@
         "Revise a document draft",
         "Explore a code prototype"
       ],
-      "caveat": "Check account availability and current feature limits; review factual claims and generated code."
+      "caveat": "A free account can keep up to five projects. Paid plans add a session limit that starts with the first message and resets five hours later, plus a weekly limit. Claude on the web, the desktop app and Claude Code share that pool. There is no fixed message count: length, model and features change how quickly the allowance is used. Settings, then Usage, shows the remaining session and the weekly reset.",
+      "cost": "Free is $0, with limited use every five hours and every week. Pro is $20 a month, or $17 a month when $200 is billed annually up front. Max is $100 a month and includes five times Pro usage every five hours and every week. Ultra is $200 a month, with ten times Pro’s weekly usage and no five-hour limit for verified accounts. Prices exclude tax. The cash cost of one conversation was unknown on 2026-12-04 because it depends on length, model and features. API use is billed separately."
     },
     "zh": {
       "tagline": "在对话中思考、写作与构建",
@@ -28,7 +37,8 @@
         "修改文档草稿",
         "探索代码原型"
       ],
-      "caveat": "请查看账户可用性与当前功能限制，并复核事实和生成代码。"
+      "caveat": "免费账户最多可保留 5 个项目。付费方案另有会话限额：从第一条消息开始计算，五小时后重置，同时还有每周限额。网页、桌面应用和 Claude Code 共用这一额度。官方不公布固定的消息条数，对话长度、模型和所用功能都会改变消耗速度。设置 → 用量会显示本轮剩余额度和每周重置时间。",
+      "cost": "免费方案为 0 美元，每五小时和每周都有有限额度。Pro 每月 20 美元；若按年一次预付 200 美元，则相当于每月 17 美元。Max 每月 100 美元，每五小时和每周的用量为 Pro 的 5 倍。Ultra 每月 200 美元，每周用量为 Pro 的 10 倍，已验证账户没有五小时限额。标价不含税。截至 2026-12-04，一次对话的现金费用仍未知，因为它取决于长度、模型和功能。API 调用另行计费。"
     },
     "es": {
       "tagline": "Piensa, escribe y construye conversando",
@@ -39,7 +49,8 @@
         "Revisar un borrador",
         "Explorar un prototipo de código"
       ],
-      "caveat": "Consulta la disponibilidad de tu cuenta y los límites actuales; revisa los datos y el código."
+      "caveat": "Una cuenta gratuita puede guardar hasta cinco proyectos. Los planes de pago añaden un límite de sesión que empieza con el primer mensaje y se restablece cinco horas después, además de un límite semanal. Claude en la web, la aplicación de escritorio y Claude Code comparten ese cupo. No hay un número fijo de mensajes: la longitud, el modelo y las funciones cambian lo rápido que se consume. Ajustes → Uso muestra lo que queda de la sesión y el reinicio semanal.",
+      "cost": "El plan gratuito cuesta 0 USD y tiene un uso limitado cada cinco horas y cada semana. Pro cuesta 20 USD al mes, o 17 USD al mes si se pagan 200 USD por adelantado en el plan anual. Max cuesta 100 USD al mes e incluye cinco veces el uso de Pro cada cinco horas y cada semana. Ultra cuesta 200 USD al mes, con diez veces el uso semanal de Pro y sin límite de cinco horas para las cuentas verificadas. Los precios no incluyen impuestos. El 2026-12-04 se desconocía el coste en dinero de una conversación, porque depende de la longitud, el modelo y las funciones. El uso de la API se factura aparte."
     }
   },
   {
@@ -49,8 +60,16 @@
     "category": "chat",
     "mark": "G",
     "color": "#17816c",
-    "sourceUrl": "https://chatgpt.com/",
-    "reviewed": "2026-11-10",
+    "sourceUrl": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+    "additionalSources": [
+      {
+        "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+        "en": "ChatGPT Pro tiers",
+        "zh": "ChatGPT Pro 档位",
+        "es": "Niveles de ChatGPT Pro"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "A flexible starting point for everyday AI work",
       "seoDescription": "Explore ChatGPT, OpenAI’s conversational AI for drafts, explanations, and coding questions. Available tools depend on your account.",
@@ -60,7 +79,8 @@
         "Explain an unfamiliar concept",
         "Discuss a coding problem"
       ],
-      "caveat": "Available tools vary by account and region. Verify information and review data controls before uploading sensitive material."
+      "caveat": "Plus can cap messages, especially when demand is high, and OpenAI does not publish a fixed message count. A model can also stay unavailable until its own allowance resets. API calls are billed on a separate API account. If you let a connected tool use your included allowance, that use draws from the same allowance.",
+      "cost": "Plus is $20 a month, billed monthly, with no annual plan. Pro has three monthly prices: Pro 100 at $100, Pro 200 at $200 and Pro 500 at $500. Pro 200 includes more usage than Pro 100, and Pro 500 includes the most. The cash cost of one coding chat was unknown on 2026-12-04. Settings, then Usage, shows the remaining allowance and the reset time. Buying credits extends some features after the included allowance, and does not raise every model limit."
     },
     "zh": {
       "tagline": "从日常问题开始使用 AI",
@@ -71,7 +91,8 @@
         "理解陌生概念",
         "讨论编程问题"
       ],
-      "caveat": "工具随账户和地区而异。上传敏感材料前请查看数据设置，并核实生成信息。"
+      "caveat": "Plus 可能会限制消息条数，需求高时尤其如此，OpenAI 没有公布固定条数。某个模型用完自己的额度后，也会一直不可用，直到重置。API 调用记在单独的 API 账户上。若允许已连接的工具使用订阅包含的额度，那些调用会从同一额度中扣除。",
+      "cost": "Plus 为每月 20 美元，按月计费，帮助页写明不提供年付。Pro 有三档月费：Pro 100 为 100 美元，Pro 200 为 200 美元，Pro 500 为 500 美元。Pro 200 的用量高于 Pro 100，Pro 500 最高。截至 2026-12-04，一次编程对话的现金费用仍未知。设置 → 用量会显示剩余额度和重置时间。额度用完后可以购买点数以继续部分功能，但这不会提高每一个模型的上限。"
     },
     "es": {
       "tagline": "Un punto de partida para el trabajo diario con IA",
@@ -82,7 +103,8 @@
         "Entender un concepto nuevo",
         "Analizar un problema de programación"
       ],
-      "caveat": "Las herramientas varían por cuenta y región. Verifica los datos y revisa los controles antes de subir material sensible."
+      "caveat": "Plus puede limitar los mensajes, sobre todo cuando hay mucha demanda, y OpenAI no publica una cifra fija. Un modelo también puede quedar no disponible hasta que se restablezca su propio cupo. Las llamadas a la API se facturan en una cuenta de API distinta. Si permites que una herramienta conectada use tu cupo incluido, ese uso sale del mismo cupo.",
+      "cost": "Plus cuesta 20 USD al mes, con facturación mensual y sin plan anual. Pro tiene tres precios mensuales: Pro 100 a 100 USD, Pro 200 a 200 USD y Pro 500 a 500 USD. Pro 200 incluye más uso que Pro 100, y Pro 500 incluye el máximo. El 2026-12-04 se desconocía el coste en dinero de una conversación de programación. Ajustes → Uso muestra el cupo restante y la hora de reinicio. Comprar créditos amplía algunas funciones cuando se agota el cupo incluido, pero no sube el límite de todos los modelos."
     }
   },
   {
@@ -92,8 +114,16 @@
     "category": "chat",
     "mark": "Ge",
     "color": "#5577ce",
-    "sourceUrl": "https://gemini.google/gp/overview/?hl=en",
-    "reviewed": "2026-11-10",
+    "sourceUrl": "https://support.google.com/gemini/answer/16275805?hl=en",
+    "additionalSources": [
+      {
+        "url": "https://one.google.com/about/google-ai-plans/",
+        "en": "Google AI plan comparison",
+        "zh": "Google AI 方案对比",
+        "es": "Comparación de planes de Google AI"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "Explore ideas with Google’s AI assistant",
       "seoDescription": "Explore Google’s Gemini assistant for learning, planning, and creative ideas. Check its answers against original sources when accuracy matters.",
@@ -103,7 +133,8 @@
         "Explore project approaches",
         "Develop a writing brief"
       ],
-      "caveat": "Account, age, language, and regional restrictions may apply; confirm current features on Google’s site."
+      "caveat": "A personal account without a Google AI plan has a 32,000-token context window. Plus raises that to 128,000 tokens, and Pro and Ultra raise it to 1 million tokens. The allowance refreshes every five hours until a weekly cap. A short new chat uses less of it than a long thread, a large file, Deep Research or a video. In the EEA, Switzerland and the UK, a Google AI plan requires age 18 or older.",
+      "cost": "The Gemini app is included with a Google Account. The Google One plan comparison listed Google AI Plus at $4.99 a month, with twice the free allowance; Pro at $19.99 a month, with four times the free allowance; Ultra at $99.99 a month, with five times the Pro allowance; and Ultra at $199.99 a month, with twenty times the Pro allowance. The cash cost of one prompt was unknown on 2026-12-04. On Pro or Ultra, AI credits can continue a conversation after the included allowance and are charged at standard API rates. Settings, then Usage Limits, shows when the allowance refreshes."
     },
     "zh": {
       "tagline": "用 Google AI 助手探索想法",
@@ -114,7 +145,8 @@
         "探索项目方案",
         "完善写作任务说明"
       ],
-      "caveat": "可能存在账户、年龄、语言和地区限制，请在 Google 官网确认当前功能。"
+      "caveat": "没有 Google AI 方案的个人账户，上下文窗口为 32,000 个词元。Plus 提高到 128,000，Pro 和 Ultra 为 100 万。额度每五小时刷新一次，直到触及每周上限。新开一个短对话，比长对话、大文件、Deep Research 或视频更省额度。在欧洲经济区、瑞士和英国，使用 Google AI 方案需年满 18 岁。",
+      "cost": "Gemini 应用包含在 Google 账户中。Google One 的方案对比列出：Google AI Plus 每月 4.99 美元，额度为免费版的 2 倍；Pro 每月 19.99 美元，为 4 倍；一档 Ultra 每月 99.99 美元，为 Pro 的 5 倍；另一档 Ultra 每月 199.99 美元，为 Pro 的 20 倍。截至 2026-12-04，单次提问的现金费用仍未知。Pro 和 Ultra 可购买 AI 点数，在包含额度用完后按标准 API 价格继续对话。设置 → 用量限制会显示额度何时刷新。"
     },
     "es": {
       "tagline": "Explora ideas con el asistente de Google",
@@ -125,7 +157,8 @@
         "Explorar enfoques de proyecto",
         "Desarrollar un encargo de escritura"
       ],
-      "caveat": "Puede haber restricciones de cuenta, edad, idioma y región; confirma las funciones actuales en Google."
+      "caveat": "Una cuenta personal sin plan de Google AI tiene una ventana de contexto de 32.000 tokens. Plus la sube a 128.000, y Pro y Ultra a un millón. El cupo se renueva cada cinco horas hasta llegar al tope semanal. Un chat nuevo y breve consume menos que un hilo largo, un archivo grande, Deep Research o un vídeo. En el EEE, Suiza y el Reino Unido, un plan de Google AI exige tener 18 años o más.",
+      "cost": "La aplicación Gemini está incluida en una cuenta de Google. La comparación de planes de Google One indicaba Google AI Plus a 4,99 USD al mes, con el doble del cupo gratuito; Pro a 19,99 USD, con cuatro veces ese cupo; Ultra a 99,99 USD, con cinco veces el cupo de Pro; y Ultra a 199,99 USD, con veinte veces el cupo de Pro. El 2026-12-04 se desconocía el coste en dinero de una pregunta. En Pro o Ultra se pueden comprar créditos de IA para seguir después del cupo incluido, y se cobran a las tarifas estándar de la API. Ajustes → Límites de uso indica cuándo se renueva el cupo."
     }
   },
   {
@@ -135,8 +168,16 @@
     "category": "coding",
     "mark": "Cu",
     "color": "#52535b",
-    "sourceUrl": "https://cursor.com/",
-    "reviewed": "2026-11-10",
+    "sourceUrl": "https://cursor.com/docs/models-and-pricing",
+    "additionalSources": [
+      {
+        "url": "https://cursor.com/pricing",
+        "en": "Plan comparison",
+        "zh": "方案对比",
+        "es": "Comparación de planes"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "AI assistance inside a software development workflow",
       "seoTitle": "AI assistance inside your development workflow",
@@ -147,7 +188,8 @@
         "Draft a focused feature change",
         "Investigate a bug with context"
       ],
-      "caveat": "Generated changes need review and testing. Check repository access, permissions, and current product requirements."
+      "caveat": "Plus includes only Cursor’s own models, at fixed settings, and does not include third-party models. The included usage is one weekly pool shared with Grok. On Premium and above, a third-party model is charged from the first request at that model’s API list price, paid from prepaid credit. Older Pro, Pro+ and Ultra subscriptions keep two monthly pools instead of the weekly pool. Generated changes still need review and testing.",
+      "cost": "Free is $0, with limited Agent and Chat use. Plus is $8 a month. Premium is $30 a month, with four times Plus usage. Super is $100 a month, with fifteen times Plus usage. Ultra is $200 a month, with fifty times Plus usage. Annual billing is $80, $300, $1,000 and $2,000. Prices exclude tax. Inside the weekly pool there is no separate cash price for one Agent task. Past that pool, the models page listed Grok 4.7 at $2 per million input tokens and $6 per million output tokens. Editor settings show the remaining pool and the next reset."
     },
     "zh": {
       "tagline": "把 AI 辅助融入软件开发流程",
@@ -158,7 +200,8 @@
         "起草范围明确的功能修改",
         "结合上下文排查缺陷"
       ],
-      "caveat": "生成修改需要审阅与测试，请确认仓库访问权限和当前产品要求。"
+      "caveat": "Plus 只包含 Cursor 自己的模型，并使用固定设置，不包含第三方模型。包含的用量是与 Grok 共用的一个每周额度。Premium 及以上从第一次请求起，按该模型的 API 标价从预付余额中扣除第三方模型费用。较早的 Pro、Pro+ 和 Ultra 订阅仍使用两个按月额度，而不是这个每周额度。生成的修改仍需要审阅和测试。",
+      "cost": "免费版为 0 美元，Agent 和 Chat 的用量有限。Plus 每月 8 美元。Premium 每月 30 美元，用量为 Plus 的 4 倍。Super 每月 100 美元，为 Plus 的 15 倍。Ultra 每月 200 美元，为 Plus 的 50 倍。年付分别为 80、300、1,000 和 2,000 美元。标价不含税。在每周额度内，一次 Agent 任务没有单独的现金价格。超出之后，模型页列出的 Grok 4.7 为每百万输入词元 2 美元、每百万输出词元 6 美元。编辑器设置会显示剩余额度和下次重置时间。"
     },
     "es": {
       "tagline": "Asistencia de IA en el flujo de desarrollo",
@@ -169,7 +212,8 @@
         "Preparar un cambio de funcionalidad",
         "Investigar un error con contexto"
       ],
-      "caveat": "Revisa y prueba los cambios generados. Comprueba los permisos y los requisitos actuales del producto."
+      "caveat": "Plus incluye solo los modelos propios de Cursor, con ajustes fijos, y no incluye modelos de terceros. El uso incluido es un cupo semanal compartido con Grok. Desde Premium, un modelo de terceros se cobra desde la primera petición al precio de lista de su API y se paga con crédito prepago. Las suscripciones antiguas Pro, Pro+ y Ultra conservan dos cupos mensuales en lugar del cupo semanal. Los cambios generados siguen necesitando revisión y pruebas.",
+      "cost": "El plan gratuito cuesta 0 USD y limita el uso de Agent y Chat. Plus cuesta 8 USD al mes. Premium cuesta 30 USD al mes, con cuatro veces el uso de Plus. Super cuesta 100 USD al mes, con quince veces el uso de Plus. Ultra cuesta 200 USD al mes, con cincuenta veces el uso de Plus. La facturación anual es de 80, 300, 1.000 y 2.000 USD. Los precios no incluyen impuestos. Dentro del cupo semanal no hay un precio en dinero aparte para una tarea de Agent. Por encima de ese cupo, la página de modelos indicaba Grok 4.7 a 2 USD por millón de tokens de entrada y 6 USD por millón de tokens de salida. Los ajustes del editor muestran el cupo restante y el siguiente reinicio."
     }
   },
   {
@@ -179,8 +223,16 @@
     "category": "coding",
     "mark": "Co",
     "color": "#7654bd",
-    "sourceUrl": "https://github.com/features/copilot",
-    "reviewed": "2026-11-10",
+    "sourceUrl": "https://docs.github.com/en/copilot/get-started/plans",
+    "additionalSources": [
+      {
+        "url": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+        "en": "Individual AI credits",
+        "zh": "个人 AI 点数",
+        "es": "Créditos de IA para particulares"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "Coding assistance around your existing GitHub work",
       "seoTitle": "Coding help around your GitHub work",
@@ -191,7 +243,8 @@
         "Draft an implementation approach",
         "Prepare a reviewable code change"
       ],
-      "caveat": "Availability depends on the environment and account. Follow your project’s review, security, and licensing requirements."
+      "caveat": "Copilot Free includes 2,000 code completions a month and chooses the model automatically. On a paid plan, completions and next-edit suggestions are not billed in AI credits. Chat, the CLI and a cloud-agent session are. One AI credit equals $0.01. Included credits reset at 00:00 UTC on the first day of each month and do not carry over. Follow your project’s review, security and licensing requirements.",
+      "cost": "The plans page listed Copilot Pro at $10 a month, with 1,000 base credits, a 500-credit flex allotment and 1,500 credits in total. Pro+ was $39 a month, with 3,900 base credits, a 3,100-credit flex allotment and 7,000 in total. Max was $100 a month, with 10,000 base credits, a 10,000-credit flex allotment and 20,000 in total. Base credits stay tied to the subscription price. The flex allotment can change. Business was $19 per seat per month, with 1,900 credits per user added to a shared pool. The credit cost of one review depends on the model and the tokens, and was not a single published number on 2026-12-04. The usage dashboard shows what remains."
     },
     "zh": {
       "tagline": "围绕 GitHub 工作流使用编程辅助",
@@ -202,7 +255,8 @@
         "讨论实施思路",
         "准备便于审阅的修改"
       ],
-      "caveat": "可用功能取决于环境与账户，请遵循项目的审阅、安全和许可要求。"
+      "caveat": "Copilot Free 每月包含 2,000 次代码补全，并由系统自动选择模型。付费方案中，补全和下一次编辑建议不按 AI 点数计费；聊天、CLI 和云端代理会话则会计入。1 个 AI 点数等于 0.01 美元。包含的点数在每月 1 日 00:00（UTC）重置，不能结转。请遵守项目的审阅、安全和许可要求。",
+      "cost": "方案页列出的 Copilot Pro 为每月 10 美元，含 1,000 个基础点数和 500 个弹性点数，合计 1,500。Pro+ 为每月 39 美元，基础 3,900、弹性 3,100，合计 7,000。Max 为每月 100 美元，基础 10,000、弹性 10,000，合计 20,000。基础点数与订阅价格对应，弹性配额可能会变。Business 为每个席位每月 19 美元，每位用户 1,900 点，计入共享池。一次审阅消耗多少点数取决于模型和词元，2026-12-04 没有单一的公开数字。用量面板会显示剩余点数。"
     },
     "es": {
       "tagline": "Ayuda para programar dentro de tu trabajo con GitHub",
@@ -214,7 +268,8 @@
         "Preparar un enfoque de implementación",
         "Crear un cambio revisable"
       ],
-      "caveat": "La disponibilidad depende del entorno y la cuenta. Respeta las normas de revisión, seguridad y licencias del proyecto."
+      "caveat": "Copilot Free incluye 2.000 completaciones de código al mes y elige el modelo automáticamente. En un plan de pago, las completaciones y las sugerencias de la siguiente edición no se facturan en créditos de IA. El chat, la CLI y una sesión de agente en la nube sí se facturan en créditos de IA. Un crédito de IA equivale a 0,01 USD. Los créditos incluidos se restablecen a las 00:00 UTC del día 1 de cada mes y no se acumulan. Respeta las normas de revisión, seguridad y licencias del proyecto.",
+      "cost": "La página de planes indicaba Copilot Pro a 10 USD al mes, con 1.000 créditos base, una asignación flexible de 500 y 1.500 en total. Pro+ costaba 39 USD al mes, con 3.900 créditos base, una asignación flexible de 3.100 y 7.000 en total. Max costaba 100 USD al mes, con 10.000 créditos base, una asignación flexible de 10.000 y 20.000 en total. Los créditos base siguen ligados al precio de la suscripción. La asignación flexible puede cambiar. Business costaba 19 USD por puesto al mes, con 1.900 créditos por usuario añadidos a un fondo compartido. El coste en créditos de una revisión depende del modelo y de los tokens, y el 2026-12-04 no había una cifra única publicada. El panel de uso muestra lo que queda."
     }
   },
   {
@@ -480,8 +535,16 @@
     "category": "creative",
     "mark": "Bl",
     "color": "#cf7a37",
-    "sourceUrl": "https://docs.blender.org/manual/en/latest/getting_started/about/index.html",
-    "reviewed": "2026-11-11",
+    "sourceUrl": "https://www.blender.org/download/requirements/",
+    "additionalSources": [
+      {
+        "url": "https://www.blender.org/about/license/",
+        "en": "GPL license",
+        "zh": "GPL 许可",
+        "es": "Licencia GPL"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "An open-source 3D companion for creative workflows",
       "seoTitle": "An open-source 3D companion for creators",
@@ -492,7 +555,8 @@
         "Develop animation assets",
         "Refine a visual concept in 3D"
       ],
-      "caveat": "AI integrations are separate from Blender itself; check each add-on’s origin, permissions, and license. On 2026-11-11 the LTS page still listed 5.2 LTS (updated to 5.2.4 on 2026-11-10), while the latest manual had moved to 5.3."
+      "caveat": "The current requirements page asks for at least 8 GB of memory and a 4-core processor. On Windows and Linux it also asks for a GPU with 2 GB of video memory, OpenGL 4.3 and Vulkan 1.3. The recommended specification is 32 GB of memory and 8 cores, and 8 GB of video memory on Windows and Linux. Blender 5.0 and later need Apple Silicon and macOS 13 or newer. Blender 4.5 LTS is the last release for Intel Macs. AI add-ons are separate products.",
+      "cost": "Blender is free to download and is licensed under the GPL. There is no subscription and no per-render fee from the Blender project. A render still uses your computer’s electricity, and that cost was unknown on 2026-12-04 because it depends on the machine, the render time and the local tariff."
     },
     "zh": {
       "tagline": "搭配创意工作流的开源 3D 工具",
@@ -503,7 +567,8 @@
         "开发动画素材",
         "用 3D 完善视觉概念"
       ],
-      "caveat": "AI 集成与 Blender 本体需分别评估，请检查各插件的来源、权限和许可。2026-11-11 核对时，LTS 页面仍列出 5.2 LTS（2026-11-10 更新至 5.2.4），而 latest 手册已升到 5.3。"
+      "caveat": "当前的系统需求页要求至少 8 GB 内存和 4 核处理器。Windows 和 Linux 还要求显卡具备 2 GB 显存，并支持 OpenGL 4.3 与 Vulkan 1.3。推荐配置为 32 GB 内存和 8 核；Windows 和 Linux 的推荐显存为 8 GB。Blender 5.0 及更新版本需要 Apple Silicon 和 macOS 13 或更高版本。Blender 4.5 LTS 是最后一个支持 Intel Mac 的版本。AI 插件是各自独立的产品。",
+      "cost": "Blender 可免费下载，采用 GPL 许可。没有订阅，Blender 项目也不按次渲染收费。渲染仍会消耗电脑的电。截至 2026-12-04，这笔电费仍未知，因为它取决于机器、渲染时间和当地电价。"
     },
     "es": {
       "tagline": "Un complemento abierto de 3D para el trabajo creativo",
@@ -515,7 +580,8 @@
         "Desarrollar recursos de animación",
         "Refinar un concepto visual en 3D"
       ],
-      "caveat": "Las integraciones de IA son independientes; comprueba el origen, los permisos y la licencia de cada complemento. El 11-11-2026 la página LTS seguía mostrando 5.2 LTS (actualizada a 5.2.4 el 10-11-2026), mientras el manual más reciente ya era 5.3."
+      "caveat": "La página actual de requisitos pide al menos 8 GB de memoria y un procesador de 4 núcleos. En Windows y Linux también pide una GPU con 2 GB de memoria de vídeo, OpenGL 4.3 y Vulkan 1.3. La configuración recomendada es 32 GB de memoria y 8 núcleos, y 8 GB de memoria de vídeo en Windows y Linux. Blender 5.0 y las versiones posteriores necesitan Apple Silicon y macOS 13 o posterior. Blender 4.5 LTS es la última versión para Mac con Intel. Los complementos de IA son productos aparte.",
+      "cost": "Blender se puede descargar gratis y se licencia bajo la GPL. No hay suscripción ni una tarifa por render del proyecto Blender. Un render sí consume la electricidad de tu equipo, y ese coste seguía siendo desconocido el 2026-12-04 porque depende de la máquina, el tiempo de render y la tarifa local."
     },
     "license": {
       "name": "GPL-3.0-or-later",
@@ -529,8 +595,16 @@
     "category": "research",
     "mark": "Pe",
     "color": "#37838a",
-    "sourceUrl": "https://www.perplexity.ai/hub",
-    "reviewed": "2026-11-10",
+    "sourceUrl": "https://docs.perplexity.ai/docs/getting-started/pricing",
+    "additionalSources": [
+      {
+        "url": "https://www.perplexity.ai/hub/pricing",
+        "en": "App plans",
+        "zh": "应用方案",
+        "es": "Planes de la aplicación"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "Start a research trail with AI-assisted search",
       "seoDescription": "Explore Perplexity’s conversational search for finding web sources and starting research. Open citations and check their original context.",
@@ -540,7 +614,8 @@
         "Explore competing explanations",
         "Collect links for further reading"
       ],
-      "caveat": "A citation does not guarantee that a claim is correct or fully supported; inspect original sources and their dates."
+      "caveat": "Open each citation and check the source date. On 2026-12-04 the app’s public pricing page did not return a free-plan search allowance. An API key is a separate account from an app subscription.",
+      "cost": "The app subscription price was not readable on 2026-12-04. API use is a separate bill and is not included with the app. The API pricing page lists one successful standard Search API request at $0.005, or $0.001 when Fast Search is selected. Up to five queries in that request are still one charge. An Agent API standard web search is $0.0025 per invocation, and the model’s token rates are added on top."
     },
     "zh": {
       "tagline": "从 AI 辅助搜索建立研究线索",
@@ -551,7 +626,8 @@
         "探索不同解释",
         "收集延伸阅读链接"
       ],
-      "caveat": "带引用不等于结论正确或证据完整，请检查原始资料及其日期。"
+      "caveat": "请打开每条引用并核对资料日期。2026-12-04 公开的应用定价页没有返回免费方案的搜索额度。API 密钥与应用订阅是分开的账户。",
+      "cost": "2026-12-04 未能读到应用的订阅价格。API 另行计费，不包含在应用订阅中。API 定价页列出：一次成功的标准 Search API 请求为 0.005 美元；选择 Fast Search 时为 0.001 美元。该请求最多可以包含五条查询，仍只计一次费用。Agent API 的标准网页搜索为每次调用 0.0025 美元，此外还要加上模型的词元价格。"
     },
     "es": {
       "tagline": "Empieza una investigación con búsqueda asistida por IA",
@@ -563,7 +639,8 @@
         "Explorar explicaciones distintas",
         "Reunir enlaces para seguir leyendo"
       ],
-      "caveat": "Una cita no garantiza la exactitud ni el respaldo de una afirmación; revisa las fuentes originales y sus fechas."
+      "caveat": "Abre cada cita y comprueba la fecha de la fuente. El 2026-12-04 la página pública de precios de la aplicación no devolvió el cupo de búsqueda del plan gratuito. Una clave de API es una cuenta distinta de la suscripción a la aplicación.",
+      "cost": "El 2026-12-04 no se pudo leer el precio de la suscripción a la aplicación. El uso de la API se factura aparte y no está incluido en la aplicación. La página de precios de la API indica 0,005 USD por una petición correcta de Search API estándar, o 0,001 USD si se elige Fast Search. Hasta cinco consultas en esa petición siguen siendo un solo cargo. Una búsqueda web estándar de la Agent API cuesta 0,0025 USD por invocación, y además se suman las tarifas por token del modelo."
     }
   },
   {
@@ -573,8 +650,22 @@
     "category": "research",
     "mark": "N",
     "color": "#506ea5",
-    "sourceUrl": "https://support.google.com/notebooklm/?hl=en",
-    "reviewed": "2026-11-13",
+    "sourceUrl": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
+    "additionalSources": [
+      {
+        "url": "https://support.google.com/gemininotebook/answer/16215270?hl=en",
+        "en": "Source types and file limits",
+        "zh": "来源类型与文件限制",
+        "es": "Tipos de fuente y límites de archivo"
+      },
+      {
+        "url": "https://one.google.com/about/google-ai-plans/",
+        "en": "Google AI plan comparison",
+        "zh": "Google AI 方案对比",
+        "es": "Comparación de planes de Google AI"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "Ask focused questions of a set of sources",
       "seoTitle": "Focused Q&A on your own sources",
@@ -585,7 +676,8 @@
         "Ask questions about selected sources",
         "Compare themes across reading material"
       ],
-      "caveat": "Supported formats and limits change. Only upload material you are entitled to use, and verify cited passages."
+      "caveat": "Each source can hold up to 500,000 words, or 200 MB for an uploaded file. Google Slides sources stop at 100 slides, and Google Sheets sources at about 100,000 tokens. Without a Google AI plan, one person can keep 100 notebooks, with 50 sources other than notes in each. Plus raises that to 200 notebooks and 100 sources. Pro allows 500 notebooks and 300 sources. The Ultra 20 TB plan allows 500 of those sources, and the 30 TB plan allows 600. Notes are counted separately, and the free column lists 500 note sources per notebook. Sharing a notebook does not raise another person’s cap. A public YouTube source needs captions, and a web page contributes its text only. Upload only material you are entitled to use.",
+      "cost": "Gemini Notebook is included with a Google Account. Higher notebook and source caps require a Google AI plan. The Google One comparison listed Plus at $4.99 a month, Pro at $19.99, and Ultra at $99.99 or $199.99. The cash cost of one grounded answer was unknown on 2026-12-04. Daily quotas reset after 24 hours and monthly quotas after 30 days. The plans page did not print a chat count for a personal account."
     },
     "zh": {
       "tagline": "围绕一组资料提出具体问题",
@@ -596,7 +688,8 @@
         "针对选定资料提问",
         "比较阅读材料中的主题"
       ],
-      "caveat": "支持格式与限制可能变化。仅上传有权使用的资料，并检查引用原文。"
+      "caveat": "每个来源最多 50 万词，上传文件最大 200 MB。Google 幻灯片来源最多 100 页，Google 表格来源约为 10 万个词元。没有 Google AI 方案时，每人可保留 100 个笔记本，每个笔记本除笔记以外最多 50 个来源。Plus 提高到 200 个笔记本和 100 个来源。Pro 为 500 个笔记本和 300 个来源。Ultra 的 20 TB 方案允许 500 个这类来源，30 TB 方案允许 600 个。笔记另行计数，免费方案一列写明每个笔记本 500 个笔记来源。分享笔记本不会提高其他人的上限。公开的 YouTube 来源需要字幕，网页只导入正文。请只上传你有权使用的资料。",
+      "cost": "Gemini Notebook 包含在 Google 账户中。更高的笔记本和来源上限需要 Google AI 方案。Google One 的对比列出 Plus 每月 4.99 美元、Pro 每月 19.99 美元，Ultra 每月 99.99 或 199.99 美元。截至 2026-12-04，一次基于资料的回答要花多少钱仍未知。按日计算的配额在 24 小时后重置，按月计算的配额在 30 天后重置。方案页没有给出个人账户的对话次数。"
     },
     "es": {
       "tagline": "Haz preguntas concretas sobre una colección de fuentes",
@@ -608,7 +701,8 @@
         "Consultar fuentes seleccionadas",
         "Comparar temas entre lecturas"
       ],
-      "caveat": "Los formatos y límites pueden cambiar. Sube únicamente material que puedas utilizar y comprueba los pasajes citados."
+      "caveat": "Cada fuente puede contener hasta 500.000 palabras, o 200 MB si es un archivo subido. Las fuentes de Google Slides se detienen en 100 diapositivas, y las de Google Sheets en unos 100.000 tokens. Sin un plan de Google AI, una persona puede guardar 100 cuadernos, con 50 fuentes que no sean notas en cada uno. Plus sube eso a 200 cuadernos y 100 fuentes. Pro permite 500 cuadernos y 300 fuentes. El plan Ultra de 20 TB permite 500 de esas fuentes, y el de 30 TB permite 600. Las notas se cuentan aparte, y la columna gratuita indica 500 fuentes de notas por cuaderno. Compartir un cuaderno no aumenta el tope de otra persona. Una fuente pública de YouTube necesita subtítulos, y una página web solo aporta su texto. Sube únicamente material que tengas derecho a usar.",
+      "cost": "Gemini Notebook está incluido en una cuenta de Google. Unos topes más altos de cuadernos y fuentes requieren un plan de Google AI. La comparación de Google One indicaba Plus a 4,99 USD al mes, Pro a 19,99 USD y Ultra a 99,99 o 199,99 USD. El 2026-12-04 se desconocía el coste en dinero de una respuesta basada en las fuentes. Las cuotas diarias se restablecen a las 24 horas y las mensuales a los 30 días. La página de planes no indicaba un número de chats para una cuenta personal."
     }
   },
   {
@@ -618,8 +712,22 @@
     "category": "research",
     "mark": "Hf",
     "color": "#af8a2d",
-    "sourceUrl": "https://huggingface.co/",
-    "reviewed": "2026-11-10",
+    "sourceUrl": "https://huggingface.co/docs/hub/rate-limits",
+    "additionalSources": [
+      {
+        "url": "https://huggingface.co/docs/inference-providers/pricing",
+        "en": "Inference credits",
+        "zh": "推理点数",
+        "es": "Créditos de inferencia"
+      },
+      {
+        "url": "https://huggingface.co/docs/hub/billing",
+        "en": "Subscriptions and storage",
+        "zh": "订阅与存储",
+        "es": "Suscripciones y almacenamiento"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "Discover models, datasets, and community applications",
       "seoTitle": "Discover models, datasets, and apps",
@@ -630,7 +738,8 @@
         "Find datasets for exploration",
         "Learn from community applications"
       ],
-      "caveat": "Licenses, quality, hardware requirements, and access rules differ by repository. Treat downloaded code and data as third-party material."
+      "caveat": "The rate-limits page, which dates its table to September 2025, allows a signed-in free account 1,000 Hub API requests, 5,000 file-resolve requests and 200 page requests in each five-minute window. An anonymous address is lower, at 500, 3,000 and 100. That page says the free and anonymous figures can change. Send a token with downloads so they count as your account. Licenses and hardware needs still differ by repository.",
+      "cost": "Reading a model card and downloading a public file does not require a subscription. A free account has no included inference credits. PRO includes $2 of compute credits each month, used before any extra charge. The monthly PRO fee was not printed on the billing or inference-pricing pages read on 2026-12-04. Extra inference is passed through at the provider’s rate, with no Hugging Face markup. Paid compute stops when the credit balance reaches $0, unless the organization is billed through a cloud marketplace. A CPU Basic Space is free. Private storage above the included 1 TB starts at $18 per TB each month."
     },
     "zh": {
       "tagline": "发现模型、数据集与社区应用",
@@ -641,7 +750,8 @@
         "寻找探索用的数据集",
         "学习社区应用示例"
       ],
-      "caveat": "不同仓库的许可、质量、硬件和访问规则各异，请把下载的代码与数据视为第三方材料。"
+      "caveat": "速率限制页把表格标注为 2025 年 9 月的数字：已登录的免费账户每 5 分钟可发出 1,000 次 Hub API 请求、5,000 次文件获取请求和 200 次页面请求。匿名地址更低，分别为 500、3,000 和 100。该页说明免费和匿名数字可能变化。下载时附上令牌，请求才会记到你的账户。各仓库的许可和硬件要求仍然不同。",
+      "cost": "阅读模型卡片和下载公开文件不需要订阅。免费账户没有包含的推理点数。PRO 每月包含 2 美元计算点数，会先于额外费用使用。2026-12-04 阅读的计费说明和推理定价页没有印出 PRO 的月费。超出部分按提供商的价格转收，Hugging Face 不加价。点数余额到达 0 美元后，付费计算会停止，除非组织通过云市场计费。CPU Basic 的 Space 免费。超出包含的 1 TB 之后，私有存储从每 TB 每月 18 美元起计。"
     },
     "es": {
       "tagline": "Descubre modelos, conjuntos de datos y aplicaciones",
@@ -653,7 +763,8 @@
         "Encontrar conjuntos de datos",
         "Aprender de aplicaciones comunitarias"
       ],
-      "caveat": "Las licencias, calidad, requisitos y reglas de acceso varían por repositorio. Trata el código y los datos como material de terceros."
+      "caveat": "La página de límites, que fecha su tabla en septiembre de 2025, permite a una cuenta gratuita con sesión iniciada 1.000 peticiones a la API del Hub, 5.000 peticiones de resolución de archivos y 200 peticiones de página en cada ventana de cinco minutos. Una dirección anónima tiene cifras más bajas: 500, 3.000 y 100. Esa página dice que las cifras gratuitas y anónimas pueden cambiar. Envía un token con las descargas para que cuenten en tu cuenta. Las licencias y el hardware siguen variando según el repositorio.",
+      "cost": "Leer la ficha de un modelo y descargar un archivo público no requiere suscripción. Una cuenta gratuita no incluye créditos de inferencia. PRO incluye 2 USD de créditos de cómputo al mes, que se usan antes de cualquier cargo extra. La cuota mensual de PRO no aparecía en las páginas de facturación y de precios de inferencia leídas el 2026-12-04. La inferencia adicional se repercute a la tarifa del proveedor, sin recargo de Hugging Face. El cómputo de pago se detiene cuando el saldo de créditos llega a 0 USD, salvo que la organización se facture a través de un marketplace en la nube. Un Space CPU Basic es gratuito. El almacenamiento privado por encima del TB incluido empieza en 18 USD por TB al mes."
     }
   },
   {
@@ -663,40 +774,51 @@
     "category": "creative",
     "mark": "Or",
     "color": "#5b57d6",
-    "sourceUrl": "https://github.com/Orkas-AI/Orkas",
-    "reviewed": "2026-11-10",
+    "sourceUrl": "https://orkas.ai/pricing/",
+    "additionalSources": [
+      {
+        "url": "https://github.com/Orkas-AI/Orkas",
+        "en": "README: credits and plans",
+        "zh": "README：点数与方案",
+        "es": "README: créditos y planes"
+      }
+    ],
+    "reviewed": "2026-12-04",
     "en": {
       "tagline": "Coordinate local AI work into reviewable deliverables",
       "seoDescription": "Explore Orkas, an open-source local-first desktop workspace where a Commander coordinates specialist agents and returns work for review.",
-      "description": "Orkas is an open-source, local-first desktop workspace reviewed on 2026-11-10. Its README says a Commander can coordinate specialist agents and return videos, web pages, reports, and presentations for review. Official downloads are listed for macOS and Windows. The core app is described as free, while built-in model credits, selected managed models, and optional services can have separate costs. Project files stay local by default, but requests still go to the model service you choose. This is a source review, not a hands-on test.",
+      "description": "Orkas is an open-source, local-first desktop workspace. Its README says a Commander can coordinate specialist agents and return videos, web pages, reports, and presentations for review. Packaged downloads are listed for macOS and Windows. Project files stay local by default, but a request still goes to the model service you choose. This record is a source review, not a hands-on test.",
       "useCases": [
         "Draft a report from project materials",
         "Prepare slides or a web page for review",
         "Coordinate specialist agents in one project"
       ],
-      "caveat": "Check current credits, provider costs, platform builds, and permissions. Do not treat generated deliverables as verified."
+      "caveat": "The packaged app asks you to sign in and runs on macOS 12 or newer and Windows 10 or newer. The source build has no account and can call a local model, including on glibc 2.34 Linux, but it does not include cloud sync or web-app publishing. A free account can share 5 projects with 5 members each and 100 MB of cloud storage. Lite, Pro and Max list 50 projects and 50 members, with 1 GB, 5 GB or 10 GB of cloud storage. Local files do not use that cloud allowance. Scheduled work needs the computer awake. Do not treat a generated deliverable as verified.",
+      "cost": "The app is MIT licensed and free to run. The packaged app includes 500 lifetime credits for the built-in model. The pricing page estimates 1,000 credits as 70 to 350 task chats, 2,000 web searches or 76 generated images, and lists web search at about 0.5 credits per search. It does not print a separate estimate for the 500-credit grant. Monthly plan credits are chosen on that page, from 0 to 50,000. They refresh at renewal and do not roll over; monthly credits are used before lifetime credits. The README lists paid plans from $11.99 a month. A struck-through price is the comparison price, and checkout shows the amount charged. Calls made with your own provider key do not use Orkas credits and are billed by that provider, with no Orkas markup. The cash price of one report was unknown on 2026-12-04."
     },
     "zh": {
       "tagline": "把本地 AI 协作整理成可复核成果",
       "seoDescription": "了解 Orkas：一款开源、本地优先的桌面工作区，由指挥官协调专业 Agent，并把成果交给你复核。",
-      "description": "Orkas 是 2026-11-10 复核的开源、本地优先桌面工作区。README 说明，指挥官可以协调专业 Agent，并把视频、网页、报告和演示文稿交给你复核。官方下载列出 macOS 和 Windows。核心应用说明为免费，但内置模型积分、所选托管模型和可选服务可能另有费用。项目文件默认留在本机，但请求仍会发往你选择的模型服务。这是来源复核，不是亲手实测。",
+      "description": "Orkas 是开源、本地优先的桌面工作区。README 说明，指挥官可以协调专业 Agent，并把视频、网页、报告和演示文稿交给你复核。官方安装包列出 macOS 和 Windows。项目文件默认留在本机，但请求仍会发往你选择的模型服务。这是来源复核，不是亲手实测。",
       "useCases": [
         "根据项目资料起草报告",
         "准备待复核的幻灯片或网页",
         "在一个项目里协调专业 Agent"
       ],
-      "caveat": "请核对当前积分、服务商费用、平台版本和权限。不要把生成成果视为已验证结果。"
+      "caveat": "安装包需要登录，支持 macOS 12 及更新版本和 Windows 10 及更新版本。从源码运行没有账户层，可以调用本地模型，包括 glibc 2.34 的 Linux，但不包含云同步和网页应用发布。免费账户可共享 5 个项目，每个项目 5 名成员，云存储为 100 MB。Lite、Pro 和 Max 列出 50 个项目和 50 名成员，云存储分别为 1 GB、5 GB 和 10 GB。本地文件不占用这份云存储。定时任务需要电脑保持唤醒。不要把生成成果视为已验证结果。",
+      "cost": "应用采用 MIT 许可，可以免费运行。安装包包含 500 个终身点数，用于内置模型。定价页把 1,000 点估算为 70 到 350 次任务对话、2,000 次网页搜索或 76 张生成图像，并把网页搜索标为每次约 0.5 点。页面没有单独给出这 500 点的估算。月度方案点数在该页选择，范围是 0 到 50,000。它们在续费时刷新，不能结转；月度点数先于终身点数使用。README 写明付费方案从每月 11.99 美元起。划掉的价格是对照价，结账页显示实际收取的金额。使用你自己的服务商密钥时不消耗 Orkas 点数，由该服务商计费，Orkas 不加价。截至 2026-12-04，一份报告的现金价格仍未知。"
     },
     "es": {
       "tagline": "Coordina trabajo local de IA en entregas revisables",
       "seoDescription": "Conoce Orkas, un espacio de escritorio local y de código abierto donde un Commander coordina agentes especialistas y devuelve el trabajo para revisión.",
-      "description": "Orkas es un espacio de escritorio local y de código abierto revisado el 2026-11-10. Su README indica que un Commander puede coordinar agentes especialistas y devolver videos, páginas web, informes y presentaciones para revisión. Las descargas oficiales aparecen para macOS y Windows. La aplicación principal se describe como gratuita, pero los créditos del modelo integrado, los modelos gestionados elegidos y los servicios opcionales pueden tener costos aparte. Los archivos del proyecto permanecen locales de forma predeterminada, aunque las solicitudes van al servicio de modelo elegido. Esta es una revisión de fuentes, no una prueba práctica.",
+      "description": "Orkas es un espacio de escritorio local y de código abierto. Su README indica que un Commander puede coordinar agentes especialistas y devolver vídeos, páginas web, informes y presentaciones para revisión. Los instaladores oficiales aparecen para macOS y Windows. Los archivos del proyecto permanecen locales de forma predeterminada, aunque una petición va al servicio de modelo que elijas. Esta ficha es una revisión de fuentes, no una prueba práctica.",
       "useCases": [
         "Redactar un informe con materiales del proyecto",
         "Preparar diapositivas o una página web para revisión",
         "Coordinar agentes especialistas en un proyecto"
       ],
-      "caveat": "Comprueba créditos, costos del proveedor, versiones y permisos. No trates los resultados generados como verificados."
+      "caveat": "La aplicación empaquetada pide iniciar sesión y funciona en macOS 12 o posterior y en Windows 10 o posterior. La compilación desde el código no tiene cuenta y puede llamar a un modelo local, también en Linux con glibc 2.34, pero no incluye la sincronización en la nube ni la publicación de aplicaciones web. Una cuenta gratuita puede compartir 5 proyectos con 5 miembros cada uno y 100 MB de almacenamiento en la nube. Lite, Pro y Max indican 50 proyectos y 50 miembros, con 1 GB, 5 GB o 10 GB de almacenamiento en la nube. Los archivos locales no usan ese espacio. El trabajo programado necesita el equipo encendido. No trates un resultado generado como verificado.",
+      "cost": "La aplicación tiene licencia MIT y se puede ejecutar gratis. La aplicación empaquetada incluye 500 créditos de por vida para el modelo integrado. La página de precios estima 1.000 créditos como 70 a 350 chats de tareas, 2.000 búsquedas web o 76 imágenes generadas, y sitúa la búsqueda web en unos 0,5 créditos por búsqueda. No publica una estimación aparte para la concesión de 500 créditos. Los créditos mensuales del plan se eligen en esa página, de 0 a 50.000. Se renuevan en cada renovación y no se acumulan; los créditos mensuales se usan antes que los de por vida. El README indica planes de pago desde 11,99 USD al mes. Un precio tachado es el precio de comparación, y el pago muestra el importe que se cobra. Las llamadas con tu propia clave de proveedor no usan créditos de Orkas y las factura ese proveedor, sin recargo de Orkas. El 2026-12-04 se desconocía el precio en dinero de un informe."
     },
     "license": {
       "name": "MIT",
