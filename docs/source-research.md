@@ -217,6 +217,14 @@ The tools directory still opened with the English label “THE AI TOOLBOX” and
 
 The homepage line “One workspace. Many ways to make.” was left as it stood.
 
+## Round 9 recheck, 2026-12-04 (Asia/Shanghai)
+
+The community page still opened with the label “CURIOSITY IS BETTER TOGETHER” and the slogan “Build the community together.” A reader could not tell whether a usage question belonged in Discord, in the WeChat group, or in GitHub issues. The tool choice, the model-family choice, the guide choice, the free-edition table, and the listing prices already on the page were not rewritten. No account was used, the Discord server was not joined, and the WeChat QR was not scanned. The homepage line “One workspace. Many ways to make.” was left as it stood.
+
+- The [English README](https://github.com/chaitin/MonkeyAI/blob/main/README.md#community-and-support), commit `d73ea25c04e0` on 2026-12-03, still says to join Discord to ask questions, share tips, and learn how others use and deploy MonkeyAI. The same list links contact sales and [GitHub issues](https://github.com/chaitin/MonkeyAI/issues). The sales link was not copied onto the community page. The repository publishes no CONTRIBUTING file and no SECURITY file. Its community profile has no issue template, so those pages do not split a bug from a suggestion and do not name a private security form.
+- `https://discord.gg/2pPmuyr4pP` returned HTTP 301 to `https://discord.com/invite/2pPmuyr4pP`. With `Accept-Language: en-US`, that page was titled Join the MonkeyAI Discord Server, ending in an exclamation mark, and described the server as an open-source AI workspace for teams that delivers finished work, with 296 members. The invite record lists a member verification gate and does not set an expiry. The rules text was not read. The page did not print a fee.
+- The [Chinese README](https://github.com/chaitin/MonkeyAI/blob/main/README.zh-CN.md), commit `75f16719ce94` on 2026-12-03, says to join the WeChat group to exchange use and deployment experience and to get an AI resource pack. It shows `monkeyai/landing/public/wecom-community-qr.png`, whose alt text is 百智办公微信交流群二维码. That image file returned HTTP 200. The section does not print a join URL, a pack price, or a list of what the pack contains. It does not mention Discord. Its issue link is still `https://github.com/chaitin/MonkeyCode/issues`, which returned HTTP 301 to `https://github.com/chaitin/MonkeyAI/issues`. The English issues address returned HTTP 200.
+
 ## Editorial choices
 
 - English is the international default, with Chinese and Spanish help content.
