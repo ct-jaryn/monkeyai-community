@@ -7,7 +7,10 @@
       "https://work.docs.baizhi.cloud/",
       "https://aistudio.google.com/docs/models",
       "https://developers.openai.com/api/docs/models",
-      "https://github.com/chaitin/MonkeyCode/pull/1507"
+      "https://github.com/chaitin/MonkeyCode/pull/1507",
+      "https://developers.openai.com/api/docs/pricing",
+      "https://platform.claude.com/docs/en/models/overview",
+      "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct"
     ],
     "en": {
       "title": "How to choose an AI model for your workflow",
@@ -40,7 +43,8 @@
           "heading": "Check the operational tradeoffs",
           "paragraphs": [
             "Compare the current terms of the specific release: access controls, data handling, regional availability, and permitted use. The upstream fix merged on 2026-11-10 checks client model lists and calls by resource authorization. Administrator identity no longer grants client access to a system model by itself. Open weights describe a distribution method; they do not guarantee a single license or remove hardware and maintenance work. Hosted access also does not guarantee identical tools, quotas, or features across products.",
-            "Measure response time and usage with your own inputs. Read the current official pricing and model documentation before estimating ongoing cost. Include retries, human review, and integration work. A result that needs extensive correction may be less useful for your workflow even if the initial response looks impressive."
+            "Measure response time and usage with your own inputs. Read the current official pricing and model documentation before estimating ongoing cost. Include retries, human review, and integration work. A result that needs extensive correction may be less useful for your workflow even if the initial response looks impressive.",
+            "On 2026-12-04 the comparison recorded a starting rate for each family. For hosted coding, the OpenAI guide points to gpt-6.2-sol at $2 per million input tokens and $10 per million output tokens on the standard rate at or under 272K input tokens, and the Claude overview points to claude-opus-5-5 at $4 and $20. Llama 4 Scout published a royalty-free license and no token price. Those pages did not print the cash cost of one task."
           ],
           "bullets": [
             "Check the license of the exact checkpoint you plan to deploy.",
@@ -91,7 +95,8 @@
           "heading": "核对部署与长期使用的取舍",
           "paragraphs": [
             "查看具体版本的访问控制、数据处理、地区可用性和使用条款。2026-11-10 合并的上游修复说明，客户端模型列表和实际调用按资源授权校验；管理员身份本身不再自动获得系统模型的客户端访问。“开放权重”说明了一种分发方式，并不代表只有一种许可证，也不会免除硬件配置和维护工作。托管入口同样不保证不同产品拥有相同的工具、额度或功能。",
-            "用自己的材料测量响应时间和用量；估算长期成本前，阅读当前官方价格与型号说明。把重试、人工检查和接入维护的成本一并考虑。如果结果需要大量返工，即使第一眼很出色，也未必适合你的工作流程。"
+            "用自己的材料测量响应时间和用量；估算长期成本前，阅读当前官方价格与型号说明。把重试、人工检查和接入维护的成本一并考虑。如果结果需要大量返工，即使第一眼很出色，也未必适合你的工作流程。",
+            "2026-12-04 的对比表为每个家族记下了一个起步费率。托管编程任务中，OpenAI 指南指向 gpt-6.2-sol：标准价格、输入不超过 272K 词元时，每百万输入词元 2 美元、每百万输出词元 10 美元；Claude 概览指向 claude-opus-5-5，为 4 美元和 20 美元。Llama 4 Scout 公布的是免版税许可，没有词元价格。这些页面都没有印出一次任务的现金费用。"
           ],
           "bullets": [
             "部署前检查所选检查点的实际许可证。",
@@ -142,7 +147,8 @@
           "heading": "Comprueba las condiciones operativas",
           "paragraphs": [
             "Consulta el acceso, el tratamiento de datos, la disponibilidad regional y las condiciones de la versión concreta. La corrección de upstream fusionada el 2026-11-10 comprueba las listas y llamadas del cliente según la autorización del recurso. La identidad de administrador ya no concede por sí sola acceso en el cliente a un modelo del sistema. Los pesos abiertos describen una forma de distribución: no garantizan una licencia única ni eliminan el trabajo de hardware y mantenimiento. El acceso alojado tampoco asegura herramientas, cuotas o funciones idénticas entre productos.",
-            "Mide tiempo de respuesta y consumo con tus propios materiales. Revisa los precios y la documentación actuales antes de estimar el coste. Incluye reintentos, revisión humana e integración. Una respuesta que exige muchas correcciones puede resultar menos útil aunque su primera impresión sea buena."
+            "Mide tiempo de respuesta y consumo con tus propios materiales. Revisa los precios y la documentación actuales antes de estimar el coste. Incluye reintentos, revisión humana e integración. Una respuesta que exige muchas correcciones puede resultar menos útil aunque su primera impresión sea buena.",
+            "El 2026-12-04 la comparación registró una tarifa de partida para cada familia. Para programación alojada, la guía de OpenAI señala gpt-6.2-sol a 2 USD por millón de tokens de entrada y 10 USD por millón de tokens de salida con la tarifa estándar y hasta 272K tokens de entrada, y la descripción de Claude señala claude-opus-5-5 a 4 USD y 20 USD. Llama 4 Scout publicó una licencia libre de regalías y ningún precio por token. Esas páginas no imprimieron el coste en dinero de una tarea."
           ],
           "bullets": [
             "Comprueba la licencia del modelo exacto antes de desplegarlo.",
@@ -162,6 +168,6 @@
         }
       ]
     },
-    "reviewed": "2026-11-10"
+    "reviewed": "2026-12-04"
   }
 ]
