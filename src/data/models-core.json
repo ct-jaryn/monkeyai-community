@@ -6,7 +6,7 @@
     "officialUrl": "https://developers.openai.com/api/docs/models",
     "apiDocsUrl": "https://developers.openai.com/api/docs/guides/latest-model",
     "access": "hosted",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedTools": [
       "chatgpt"
     ],
@@ -14,7 +14,8 @@
       "https://developers.openai.com/api/docs/models",
       "https://developers.openai.com/api/docs/guides/latest-model",
       "https://developers.openai.com/api/docs/guides/tools",
-      "https://developers.openai.com/api/docs/guides/structured-outputs"
+      "https://developers.openai.com/api/docs/guides/structured-outputs",
+      "https://developers.openai.com/api/docs/pricing"
     ],
     "en": {
       "tagline": "General-purpose models for reasoning, software, and tool-connected work",
@@ -34,8 +35,8 @@
         "A schema-valid response can still contain incorrect facts or values.",
         "Web access and external actions depend on the tools you configure; model output alone does not prove a source was checked."
       ],
-      "accessNote": "Access the hosted models through OpenAI’s API and SDKs. ChatGPT features and API model capabilities should be checked separately. The latest-model guide checked on 2026-11-10 starts with Using GPT-6. Specific model names and capabilities can change, so confirm the current documentation before use.",
-      "selectionTip": "Test a difficult example and a routine example with the same acceptance criteria. Pick the model that completes your task reliably within your constraints."
+      "accessNote": "Access the hosted models through OpenAI’s API and SDKs. ChatGPT features and API model capabilities should be checked separately. The latest-model guide checked on 2026-12-04 starts with Using GPT-6.2. Specific model names and capabilities can change, so confirm the current documentation before use.",
+      "selectionTip": "On 2026-12-04 the latest-model guide says to use gpt-6.2-astra for the most demanding tasks and gpt-6.2-sol for complex work at a lower rate. Standard pricing at or under 272K input tokens is $8 per million input tokens and $40 per million output tokens for gpt-6.2-astra, and $2 and $10 for gpt-6.2-sol. Above 272K those rates are $16 and $60, and $4 and $15. The cash cost of one task was unknown."
     },
     "zh": {
       "tagline": "面向推理、软件开发与工具协作的通用模型",
@@ -53,8 +54,8 @@
         "符合结构约束的结果，也可能包含错误的事实或字段值。",
         "联网和外部操作取决于所配置的工具；仅有模型回答不能证明已经核对来源。"
       ],
-      "accessNote": "通过 OpenAI API 和 SDK 使用托管模型。ChatGPT 产品功能与 API 型号能力需要分别核对。2026-11-10 核查的最新模型指南以“Using GPT-6”为入口；具体型号和能力可能变化，使用前以当前文档为准。",
-      "selectionTip": "用同一验收标准测试一项复杂任务和一项日常任务，选择能在约束内可靠完成工作的型号。"
+      "accessNote": "通过 OpenAI API 和 SDK 使用托管模型。ChatGPT 产品功能与 API 型号能力需要分别核对。2026-12-04 核查的最新模型指南以“Using GPT-6.2”为入口；具体型号和能力可能变化，使用前以当前文档为准。",
+      "selectionTip": "2026-12-04 的最新模型指南写明：要求最高的任务用 gpt-6.2-astra，复杂工作、费率更低时用 gpt-6.2-sol。标准价格在输入不超过 272K 词元时，gpt-6.2-astra 为每百万输入词元 8 美元、每百万输出词元 40 美元；gpt-6.2-sol 为 2 美元和 10 美元。超过 272K 后，这两档分别为 16 美元和 60 美元，以及 4 美元和 15 美元。一次任务的现金费用仍未知。"
     },
     "es": {
       "tagline": "Modelos generales para razonar, programar y trabajar con herramientas",
@@ -74,8 +75,8 @@
         "Una respuesta válida según el esquema puede contener datos incorrectos.",
         "El acceso web y las acciones externas dependen de las herramientas configuradas; una respuesta no demuestra que se haya comprobado una fuente."
       ],
-      "accessNote": "Utiliza los modelos alojados mediante la API y los SDK de OpenAI. Comprueba por separado las funciones de ChatGPT y las capacidades del modelo de API. La guía del modelo más reciente revisada el 2026-11-10 empieza por Using GPT-6. Los nombres y capacidades pueden cambiar, así que confirma la documentación vigente antes de usarlo.",
-      "selectionTip": "Prueba un caso difícil y otro habitual con los mismos criterios. Elige el modelo que complete tu tarea de forma fiable dentro de tus límites."
+      "accessNote": "Utiliza los modelos alojados mediante la API y los SDK de OpenAI. Comprueba por separado las funciones de ChatGPT y las capacidades del modelo de API. La guía del modelo más reciente revisada el 2026-12-04 empieza por Using GPT-6.2. Los nombres y capacidades pueden cambiar, así que confirma la documentación vigente antes de usarlo.",
+      "selectionTip": "El 2026-12-04 la guía del modelo más reciente indica usar gpt-6.2-astra para las tareas más exigentes y gpt-6.2-sol para trabajo complejo a una tarifa menor. Con el precio estándar y hasta 272K tokens de entrada, gpt-6.2-astra cuesta 8 USD por millón de tokens de entrada y 40 USD por millón de tokens de salida, y gpt-6.2-sol cuesta 2 USD y 10 USD. Por encima de 272K esas tarifas son 16 USD y 60 USD, y 4 USD y 15 USD. Se desconocía el coste en dinero de una tarea."
     }
   },
   {
@@ -85,7 +86,7 @@
     "officialUrl": "https://claude.com/product/overview",
     "apiDocsUrl": "https://platform.claude.com/docs/en/models/overview",
     "access": "hosted",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedTools": [
       "claude"
     ],
@@ -93,7 +94,8 @@
       "https://platform.claude.com/docs/en/models/overview",
       "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works",
       "https://platform.claude.com/docs/en/build-with-claude/vision",
-      "https://platform.claude.com/docs/en/build-with-claude/structured-outputs"
+      "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+      "https://platform.claude.com/docs/en/about-claude/pricing"
     ],
     "en": {
       "tagline": "A model family for writing, coding, and multi-step knowledge work",
@@ -113,8 +115,8 @@
         "Image interpretation can be imperfect; verify small text, counts, and important visual details.",
         "Tool execution and structured-output support depend on the selected model, platform, and integration."
       ],
-      "accessNote": "Use the Claude app for an end-user workflow or choose a hosted model through the Claude API and supported provider platforms. The model overview checked on 2026-11-10 labels Claude Opus 5.5 for most workloads and Claude Fable 5.2 for more demanding reasoning and long-running agent work. Model names can change, so confirm the current documentation before use.",
-      "selectionTip": "Compare a reasoning-heavy document task with a short extraction task. Evaluate completeness and constraint following using your own examples."
+      "accessNote": "Use the Claude app for an end-user workflow or choose a hosted model through the Claude API and supported provider platforms. The model overview checked on 2026-12-04 labels Claude Opus 5.5 for most workloads and Claude Fable 5.2 for more demanding reasoning and long-running agent work. Model names can change, so confirm the current documentation before use.",
+      "selectionTip": "On 2026-12-04 the model overview says to start with claude-opus-5-5 for most workloads, at $4 per million input tokens and $20 per million output tokens, and to use claude-fable-5-2 at $8 and $40 when Opus 5.5 at a higher effort still falls short. For high-volume classification, claude-haiku-5-5 starts at $0.10 and $0.50, and rises to $0.50 and $2.50 when the prompt is over 100,000 tokens. The cash cost of one document was unknown."
     },
     "zh": {
       "tagline": "面向写作、编程与多步骤知识工作的模型家族",
@@ -132,8 +134,8 @@
         "图像理解可能出错，小字、数量和关键视觉细节需要核对。",
         "工具执行与结构化输出支持情况取决于所选型号、平台及接入方式。"
       ],
-      "accessNote": "面向个人任务可使用 Claude 应用；开发集成则通过 Claude API 或受支持的服务平台选择托管模型。2026-11-10 核查的模型概览把 Claude Opus 5.5 标为多数任务的选择，把 Claude Fable 5.2 标为更高要求的推理和长程代理任务；型号可能变化，使用前以当前文档为准。",
-      "selectionTip": "用一项推理较多的文档任务和一项简短提取任务进行对照，以自己的样例检查完整性和遵守要求的情况。"
+      "accessNote": "面向个人任务可使用 Claude 应用；开发集成则通过 Claude API 或受支持的服务平台选择托管模型。2026-12-04 核查的模型概览把 Claude Opus 5.5 标为多数任务的选择，把 Claude Fable 5.2 标为更高要求的推理和长程代理任务；型号可能变化，使用前以当前文档为准。",
+      "selectionTip": "2026-12-04 的模型概览写明：多数任务从 claude-opus-5-5 开始，每百万输入词元 4 美元、每百万输出词元 20 美元；若提高 Opus 5.5 的努力程度仍达不到要求，再用 claude-fable-5-2，价格为 8 美元和 40 美元。大批量分类用 claude-haiku-5-5，提示不超过 10 万词元时为 0.10 美元和 0.50 美元，超过后为 0.50 美元和 2.50 美元。一份文档的现金费用仍未知。"
     },
     "es": {
       "tagline": "Una familia para escribir, programar y trabajar con conocimiento",
@@ -153,8 +155,8 @@
         "La interpretación de imágenes puede fallar; comprueba texto pequeño, cantidades y detalles importantes.",
         "Las herramientas y salidas estructuradas dependen del modelo, la plataforma y la integración seleccionados."
       ],
-      "accessNote": "Utiliza la aplicación Claude para tareas de usuario, o un modelo alojado mediante la API de Claude y los proveedores compatibles. La descripción de modelos revisada el 2026-11-10 marca Claude Opus 5.5 para la mayoría de las tareas y Claude Fable 5.2 para razonamiento más exigente y trabajo de agente de larga duración. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlos.",
-      "selectionTip": "Compara una tarea documental exigente con una extracción breve. Evalúa integridad y cumplimiento de requisitos con ejemplos propios."
+      "accessNote": "Utiliza la aplicación Claude para tareas de usuario, o un modelo alojado mediante la API de Claude y los proveedores compatibles. La descripción de modelos revisada el 2026-12-04 marca Claude Opus 5.5 para la mayoría de las tareas y Claude Fable 5.2 para razonamiento más exigente y trabajo de agente de larga duración. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlos.",
+      "selectionTip": "El 2026-12-04 la descripción de modelos indica empezar con claude-opus-5-5 para la mayoría de las cargas, a 4 USD por millón de tokens de entrada y 20 USD por millón de tokens de salida, y usar claude-fable-5-2 a 8 USD y 40 USD cuando Opus 5.5 con un esfuerzo mayor sigue sin bastar. Para clasificación de gran volumen, claude-haiku-5-5 empieza en 0,10 USD y 0,50 USD, y sube a 0,50 USD y 2,50 USD cuando el prompt supera los 100.000 tokens. Se desconocía el coste en dinero de un documento."
     }
   },
   {
@@ -164,7 +166,7 @@
     "officialUrl": "https://deepmind.google/models/gemini/",
     "apiDocsUrl": "https://aistudio.google.com/docs/models",
     "access": "hosted",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedTools": [
       "gemini",
       "notebooklm"
@@ -173,7 +175,8 @@
       "https://aistudio.google.com/docs/models",
       "https://aistudio.google.com/docs/tools",
       "https://aistudio.google.com/docs/image-understanding",
-      "https://aistudio.google.com/docs/structured-output"
+      "https://aistudio.google.com/docs/structured-output",
+      "https://ai.google.dev/gemini-api/docs/pricing"
     ],
     "en": {
       "tagline": "Multimodal models for understanding information and building connected workflows",
@@ -193,8 +196,8 @@
         "Input types, tools, and release stability vary across model endpoints.",
         "Grounding and schema compliance do not remove the need to check sources and factual values."
       ],
-      "accessNote": "Prototype with Google AI Studio and integrate through the Gemini API. Check the selected endpoint rather than inferring API access from an app feature. The model page checked on 2026-11-10 labels Gemini 4 Argon as the flagship reasoning model, with the gemini-4-argon endpoint. Model names can change, so confirm the current documentation before use.",
-      "selectionTip": "Create a small test set with text-only and visual examples. Check source fidelity and output format before comparing task time or usage."
+      "accessNote": "Prototype with Google AI Studio and integrate through the Gemini API. Check the selected endpoint rather than inferring API access from an app feature. The pricing page checked on 2026-12-04 lists Gemini 4 Carbon as the most capable reasoning model. gemini-4-argon is deprecated, and from 15 December 2026 requests route to gemini-4-carbon at Carbon rates. Model names can change, so confirm the current documentation before use.",
+      "selectionTip": "On 2026-12-04 the Gemini API pricing page lists gemini-4-hydrogen for everyday coding at no charge on the free tier, and at $1.50 per million input tokens and $7.50 per million output tokens on the paid tier. gemini-4-carbon, the most capable model on that page, is $4 and $20 and is not on the free tier. gemini-4-argon is deprecated and, from 15 December 2026, routes to gemini-4-carbon at Carbon rates. The cash cost of one prompt was unknown."
     },
     "zh": {
       "tagline": "理解多模态信息，构建连接工具的工作流",
@@ -212,8 +215,8 @@
         "不同模型端点的输入类型、工具和发布稳定性存在差异。",
         "Grounding 或符合结构约束的输出，不能替代来源核对和事实校验。"
       ],
-      "accessNote": "可在 Google AI Studio 中试验，再通过 Gemini API 集成。请核对具体端点，不要由应用功能推断 API 权限。2026-11-10 核查的模型页把 Gemini 4 Argon 标为旗舰推理模型，端点为 gemini-4-argon；型号可能变化，使用前以当前文档为准。",
-      "selectionTip": "准备包含纯文本与视觉样例的小型测试集，先检查是否忠实于材料和输出格式，再比较任务时间与用量。"
+      "accessNote": "可在 Google AI Studio 中试验，再通过 Gemini API 集成。请核对具体端点，不要由应用功能推断 API 权限。2026-12-04 核查的定价页把 Gemini 4 Carbon 列为能力最高的推理模型。gemini-4-argon 已弃用，2026 年 12 月 15 日起请求会转到 gemini-4-carbon，并按 Carbon 的价格计费。型号可能变化，使用前以当前文档为准。",
+      "selectionTip": "2026-12-04 的 Gemini API 定价页把 gemini-4-hydrogen 标为日常编程：免费档不收费，付费档为每百万输入词元 1.50 美元、每百万输出词元 7.50 美元。该页能力最高的 gemini-4-carbon 为 4 美元和 20 美元，且没有免费档。gemini-4-argon 已弃用，2026 年 12 月 15 日起会转到 gemini-4-carbon，并按 Carbon 的价格计费。一次提问的现金费用仍未知。"
     },
     "es": {
       "tagline": "Modelos multimodales para comprender información y conectar flujos",
@@ -233,8 +236,8 @@
         "Las entradas, herramientas y estabilidad de publicación varían entre endpoints.",
         "La fundamentación y el cumplimiento del esquema no sustituyen la verificación de fuentes y valores."
       ],
-      "accessNote": "Haz pruebas en Google AI Studio e integra mediante la API de Gemini. Comprueba cada endpoint sin deducir sus permisos de una función de la aplicación. La página de modelos revisada el 2026-11-10 marca Gemini 4 Argon como el modelo insignia de razonamiento, con el endpoint gemini-4-argon. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlo.",
-      "selectionTip": "Prepara un conjunto pequeño con ejemplos de texto e imágenes. Comprueba fidelidad al material y formato antes de comparar tiempo o consumo."
+      "accessNote": "Haz pruebas en Google AI Studio e integra mediante la API de Gemini. Comprueba cada endpoint sin deducir sus permisos de una función de la aplicación. La página de precios revisada el 2026-12-04 indica Gemini 4 Carbon como el modelo de razonamiento más capaz. gemini-4-argon está en desuso y, desde el 15 de diciembre de 2026, las peticiones pasan a gemini-4-carbon con las tarifas de Carbon. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlo.",
+      "selectionTip": "El 2026-12-04 la página de precios de la API de Gemini indica gemini-4-hydrogen para la programación cotidiana: sin cargo en el nivel gratuito, y a 1,50 USD por millón de tokens de entrada y 7,50 USD por millón de tokens de salida en el nivel de pago. gemini-4-carbon, el modelo más capaz de esa página, cuesta 4 USD y 20 USD y no está en el nivel gratuito. gemini-4-argon está en desuso y, desde el 15 de diciembre de 2026, las peticiones pasan a gemini-4-carbon con las tarifas de Carbon. Se desconocía el coste en dinero de una pregunta."
     }
   },
   {
@@ -244,7 +247,7 @@
     "officialUrl": "https://www.deepseek.com/",
     "apiDocsUrl": "https://api-docs.deepseek.com/",
     "access": "hybrid",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedTools": [
       "ollama",
       "hugging-face"
@@ -274,8 +277,8 @@
         "Hosted API endpoints and downloadable checkpoints can differ in features and behavior.",
         "Local inference needs a suitable runtime and hardware; tool conversations must follow provider-specific requirements."
       ],
-      "accessNote": "Choose the hosted API or a specific released checkpoint. Verify its own documentation and license; the DeepSeek chat app is a separate user interface. The pricing page checked on 2026-11-10 says Search and Fetch are separate APIs billed per successful request, not part of the model token price. Prices can change, so check the current pricing page before use.",
-      "selectionTip": "First decide whether you need an API service or to operate inference yourself. Then test the exact endpoint or checkpoint on your own workload."
+      "accessNote": "Choose the hosted API or a specific released checkpoint. Verify its own documentation and license; the DeepSeek chat app is a separate user interface. The pricing page checked on 2026-12-04 says Search and Fetch are separate APIs billed per successful request, not part of the model token price. Prices can change, so check the current pricing page before use.",
+      "selectionTip": "On 2026-12-04 the pricing page says peak hours double the off-peak cache-miss rate. deepseek-flash, which accepts images, is $0.15 per million input tokens and $0.60 per million output tokens off-peak. deepseek-v4-pro does not accept images and is $0.66 and $1.98 off-peak. Peak hours are 01:00–04:00 and 06:00–10:00 UTC, Monday to Friday, excluding Chinese public holidays. The cash cost of one chat was unknown."
     },
     "zh": {
       "tagline": "提供推理型 API，也有独立发布的模型权重",
@@ -293,8 +296,8 @@
         "托管 API 端点与可下载检查点的功能和行为可能不同。",
         "本地推理需要合适的运行环境和硬件，工具会话也必须符合厂商的具体要求。"
       ],
-      "accessNote": "选择托管 API 或具体已发布检查点，并分别核对文档与许可证；DeepSeek 对话应用是另一层用户界面。2026-11-10 核查的价格页说明，Search 和 Fetch 是独立 API，按成功请求计费，不是模型 Token 价格的一部分；具体价格可能调整，使用前以当前价格页为准。",
-      "selectionTip": "先决定需要现成 API 服务还是自行运维推理，再用自己的任务测试确切端点或检查点。"
+      "accessNote": "选择托管 API 或具体已发布检查点，并分别核对文档与许可证；DeepSeek 对话应用是另一层用户界面。2026-12-04 核查的价格页说明，Search 和 Fetch 是独立 API，按成功请求计费，不是模型 Token 价格的一部分；具体价格可能调整，使用前以当前价格页为准。",
+      "selectionTip": "2026-12-04 的定价页写明，高峰时段的缓存未命中价格是非高峰的两倍。可接收图像的 deepseek-flash 在非高峰为每百万输入词元 0.15 美元、每百万输出词元 0.60 美元。deepseek-v4-pro 不接收图像，非高峰为 0.66 美元和 1.98 美元。高峰为周一至周五的 UTC 01:00–04:00 和 06:00–10:00，不含中国法定节假日。一次对话的现金费用仍未知。"
     },
     "es": {
       "tagline": "Modelos de API orientados al razonamiento y pesos publicados por separado",
@@ -314,8 +317,8 @@
         "Los endpoints alojados y los checkpoints descargables pueden diferir en funciones y comportamiento.",
         "La inferencia local necesita entorno y hardware adecuados; las conversaciones con herramientas tienen requisitos específicos."
       ],
-      "accessNote": "Elige la API alojada o un checkpoint publicado concreto. Revisa su documentación y licencia; la aplicación de chat es una interfaz de usuario distinta. La página de precios revisada el 2026-11-10 indica que Search y Fetch son API independientes que se cobran por solicitud correcta, no forman parte del precio por token del modelo. Los precios pueden cambiar, así que consulta la página vigente antes de usarlas.",
-      "selectionTip": "Decide primero si necesitas un servicio de API o gestionar la inferencia. Después prueba el endpoint o checkpoint concreto con tu propia carga de trabajo."
+      "accessNote": "Elige la API alojada o un checkpoint publicado concreto. Revisa su documentación y licencia; la aplicación de chat es una interfaz de usuario distinta. La página de precios revisada el 2026-12-04 indica que Search y Fetch son API independientes que se cobran por solicitud correcta, no forman parte del precio por token del modelo. Los precios pueden cambiar, así que consulta la página vigente antes de usarlas.",
+      "selectionTip": "El 2026-12-04 la página de precios indica que las horas punta duplican la tarifa de horas valle cuando no hay acierto de caché. deepseek-flash, que acepta imágenes, cuesta 0,15 USD por millón de tokens de entrada y 0,60 USD por millón de tokens de salida en horas valle. deepseek-v4-pro no acepta imágenes y cuesta 0,66 USD y 1,98 USD en horas valle. Las horas punta son de 01:00 a 04:00 y de 06:00 a 10:00 UTC, de lunes a viernes, salvo festivos chinos. Se desconocía el coste en dinero de una conversación."
     }
   }
 ]

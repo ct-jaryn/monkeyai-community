@@ -142,8 +142,8 @@ function buildLlms(){
   const core=[
     row('AI tools','/','An independent directory of AI tools, model families and setup guides, with the date each listing was checked.'),
     row('AI tools directory','/tools/','Every reviewed tool, grouped by the task it helps with, with the licence linked for open-source software.'),
-    row('AI model families','/models/',models.length+' model families, each with access routes and the questions to ask before adopting one.'),
-    row('Model comparison','/models/compare/','A decision table across access options and starting tasks; not a leaderboard.'),
+    row('AI model families','/models/',models.length+' model families, each with access routes and a starting rate or license read from the vendor.'),
+    row('Model comparison','/models/compare/','A decision table of access, a starting task, and the rate or license each vendor printed; not a leaderboard.'),
     row('Guides and docs','/docs/','Setup, model connection, MCP, and troubleshooting guides.'),
     row('Community','/community/','How to suggest a tool or report a correction, and the current review and sponsorship rules.'),
     row('About','/about/','Who maintains the site, how facts are checked, and how privacy is handled.')

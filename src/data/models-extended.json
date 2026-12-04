@@ -6,7 +6,7 @@
     "officialUrl": "https://qwen.ai/",
     "apiDocsUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
     "access": "hybrid",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedTools": [
       "ollama",
       "hugging-face"
@@ -14,7 +14,8 @@
     "sourceUrls": [
       "https://qwen.readthedocs.io/en/latest/",
       "https://github.com/QwenLM/Qwen3.8",
-      "https://www.alibabacloud.com/help/en/model-studio/models"
+      "https://www.alibabacloud.com/help/en/model-studio/models",
+      "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
     ],
     "en": {
       "tagline": "Multilingual models with hosted and open-weight paths",
@@ -33,8 +34,8 @@
         "A family name does not guarantee that every release accepts images, audio, or tools.",
         "Local deployment needs compatible inference software and sufficient hardware; check the actual checkpoint license."
       ],
-      "accessNote": "Hosted access is documented in Alibaba Cloud Model Studio; downloadable releases have their own model cards, runtime requirements, and licenses. Qwen Studio and API access are separate products. The recommended-model page checked on 2026-11-10 labels qwen3.8-max for complex reasoning and coding, qwen3.7-plus for balanced performance, speed, and cost, and qwen3.8-flash for fast, lower-cost use. Model names can change, so confirm the current documentation before use.",
-      "selectionTip": "Choose Qwen when multilingual work or a hosted-versus-self-managed comparison matters, then test the specific release on your real task."
+      "accessNote": "Hosted access is documented in Alibaba Cloud Model Studio; downloadable releases have their own model cards, runtime requirements, and licenses. Qwen Studio and API access are separate products. The recommended-models page, updated 2026-12-02 and read on 2026-12-04, labels qwen4-max for complex reasoning and coding, qwen3.7-plus for balanced performance, speed, and cost, and qwen3.8-flash for fast, lower-cost use. Model names can change, so confirm the current documentation before use.",
+      "selectionTip": "On 2026-12-04 the recommended-models page labels qwen3.8-flash for fast, lower-cost work and qwen4-max for complex reasoning and coding. Singapore lists them at $0.15 and $0.47, and $1.50 and $4.50, per million input and output tokens. The China (Beijing) table lists the same IDs at $0.113 and $0.382, and $1.413 and $4.24. qwen3.7-plus is the balanced label; its Singapore list up to 256K tokens is $0.40 and $1.60, marked twenty percent off, and the discounted unit price was not printed. The cash cost of one call was unknown."
     },
     "zh": {
       "tagline": "兼具托管服务与开放权重路径的多语言模型",
@@ -52,8 +53,8 @@
         "同属 Qwen 不代表所有版本都支持图像、音频或工具调用。",
         "本地运行需要兼容的推理软件和足够硬件，许可证应以具体检查点为准。"
       ],
-      "accessNote": "托管服务入口见阿里云 Model Studio。可下载版本各有模型卡、运行要求和许可证；Qwen Studio 与 API 访问是不同产品。2026-11-10 核查的推荐页把 qwen3.8-max 标为复杂推理和编程，qwen3.7-plus 标为平衡性能、速度和成本，qwen3.8-flash 标为快速且成本较低；型号可能变化，使用前以当前文档为准。",
-      "selectionTip": "如果你重视多语言任务，或希望比较托管与自主部署，Qwen 值得纳入候选，但应测试具体版本。"
+      "accessNote": "托管服务入口见阿里云 Model Studio。可下载版本各有模型卡、运行要求和许可证；Qwen Studio 与 API 访问是不同产品。推荐页更新于 2026-12-02，并于 2026-12-04 再次阅读。它把 qwen4-max 标为复杂推理和编程，qwen3.7-plus 标为平衡性能、速度和成本，qwen3.8-flash 标为快速且成本较低；型号可能变化，使用前以当前文档为准。",
+      "selectionTip": "2026-12-04 的推荐模型页把 qwen3.8-flash 标为快速、较低成本，把 qwen4-max 标为复杂推理和编程。新加坡一栏分别为每百万输入和输出词元 0.15 美元和 0.47 美元，以及 1.50 美元和 4.50 美元。中国（北京）表中同一型号为 0.113 美元和 0.382 美元，以及 1.413 美元和 4.24 美元。qwen3.7-plus 是平衡档；新加坡列表在 256K 词元以内为 0.40 美元和 1.60 美元，并标注限时八折，折后单价没有单独印出。一次调用的现金费用仍未知。"
     },
     "es": {
       "tagline": "Modelos multilingües con API y pesos descargables",
@@ -71,8 +72,8 @@
         "No todas las versiones aceptan imágenes, audio o herramientas.",
         "La ejecución local requiere software compatible y hardware suficiente; comprueba la licencia del modelo concreto."
       ],
-      "accessNote": "Model Studio documenta el acceso alojado. Cada versión descargable tiene su ficha, requisitos y licencia. Qwen Studio y el acceso por API son productos distintos. La página de modelos recomendados revisada el 2026-11-10 marca qwen3.8-max para razonamiento complejo y programación, qwen3.7-plus para equilibrar rendimiento, velocidad y coste, y qwen3.8-flash para un uso rápido y de menor coste. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlos.",
-      "selectionTip": "Incluye Qwen si te importa el trabajo multilingüe o comparar API y alojamiento propio; evalúa la versión elegida con tus tareas."
+      "accessNote": "Model Studio documenta el acceso alojado. Cada versión descargable tiene su ficha, requisitos y licencia. Qwen Studio y el acceso por API son productos distintos. La página de modelos recomendados, actualizada el 2026-12-02 y leída el 2026-12-04, marca qwen4-max para razonamiento complejo y programación, qwen3.7-plus para equilibrar rendimiento, velocidad y coste, y qwen3.8-flash para un uso rápido y de menor coste. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlos.",
+      "selectionTip": "El 2026-12-04 la página de modelos recomendados marca qwen3.8-flash para un uso rápido y de menor coste, y qwen4-max para razonamiento complejo y programación. Singapur los lista a 0,15 USD y 0,47 USD, y a 1,50 USD y 4,50 USD, por millón de tokens de entrada y de salida. La tabla de China (Pekín) lista los mismos identificadores a 0,113 USD y 0,382 USD, y a 1,413 USD y 4,24 USD. qwen3.7-plus es la opción equilibrada; su tarifa de lista en Singapur hasta 256K tokens es 0,40 USD y 1,60 USD, marcada con un descuento del veinte por ciento, y el precio unitario ya descontado no se imprimió. Se desconocía el coste en dinero de una llamada."
     }
   },
   {
@@ -82,7 +83,7 @@
     "officialUrl": "https://dev.meta.ai/",
     "apiDocsUrl": "https://github.com/meta-llama/llama-models",
     "access": "open-weights",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedTools": [
       "hugging-face",
       "ollama"
@@ -111,7 +112,7 @@
         "Hardware, quantization, and inference support differ by release; downloadable does not mean lightweight."
       ],
       "accessNote": "Weights and technical resources are available through Meta’s official repositories and linked model pages. Downloads may require license acceptance; provider API access has separate terms. On 2026-11-10, llama.com, llama.meta.com, and dev.meta.ai redirected to Meta’s developer site. Its public page showed a Model API and Muse model entry and no longer showed the earlier region-unavailable notice. A public page does not mean an account is enabled or that every region can call the API, so confirm access with your own account before relying on it.",
-      "selectionTip": "Consider Llama when operating or adapting a model is part of the requirement, and include infrastructure and maintenance in the comparison."
+      "selectionTip": "On 2026-12-04 the Llama 4 Scout card grants a royalty-free license to use and modify the weights, and requires a separate Meta license only when the licensee’s products had more than 700 million monthly active users. Scout is the 16-expert release with a 10 million token context; Maverick is the 128-expert release with 1 million. No token price was printed. The cost of running one prompt was unknown."
     },
     "zh": {
       "tagline": "为自主运行的模型系统提供开放权重基础",
@@ -130,7 +131,7 @@
         "不同版本的硬件、量化与推理支持不同，可下载不等于轻量。"
       ],
       "accessNote": "Meta 官方仓库和其链接的模型页提供权重及技术资源，下载可能需要接受许可证。托管服务商的 API 访问另有条款。2026-11-10 再次核查时，llama.com、llama.meta.com 和 dev.meta.ai 都跳转到 Meta 开发者网站，公开页面展示 Model API 与 Muse 模型入口，没有再显示此前的“当前地区不可用”。页面展示不等于账号已开通或所有地区都能调用，开始前仍需用自己的账号确认。",
-      "selectionTip": "如果需求包含运行或适配模型，可考虑 Llama，同时把基础设施和维护成本纳入比较。"
+      "selectionTip": "2026-12-04 的 Llama 4 Scout 模型卡给出免版税许可，允许使用和修改权重；只有被许可方产品的月活超过 7 亿时，才需要另行向 Meta 申请许可。Scout 是 16 个专家、1000 万词元上下文的版本；Maverick 是 128 个专家、100 万词元上下文的版本。页面没有印出词元价格。运行一次提示的费用仍未知。"
     },
     "es": {
       "tagline": "Pesos abiertos para una infraestructura que tú gestionas",
@@ -150,7 +151,7 @@
         "El hardware, la cuantización y la compatibilidad dependen de la versión; descargable no significa ligero."
       ],
       "accessNote": "Los repositorios oficiales y sus fichas enlazadas ofrecen pesos y recursos. La descarga puede requerir aceptar una licencia; las API de proveedores tienen otras condiciones. El 2026-11-10, llama.com, llama.meta.com y dev.meta.ai redirigían al sitio para desarrolladores de Meta. Su página pública mostraba la Model API y modelos Muse, y ya no mostraba el aviso anterior de indisponibilidad regional. Una página pública no significa que la cuenta esté habilitada ni que todas las regiones puedan llamar a la API, así que confirma el acceso con tu propia cuenta antes de depender de ella.",
-      "selectionTip": "Considera Llama si gestionar o adaptar el modelo es un requisito e incluye infraestructura y mantenimiento en la comparación."
+      "selectionTip": "El 2026-12-04 la ficha de Llama 4 Scout concede una licencia libre de regalías para usar y modificar los pesos, y exige una licencia aparte de Meta solo si los productos del licenciatario superaron los 700 millones de usuarios activos mensuales. Scout es la versión de 16 expertos con un contexto de 10 millones de tokens; Maverick es la de 128 expertos con 1 millón. No se imprimió un precio por token. Se desconocía el coste de ejecutar un prompt."
     }
   },
   {
@@ -160,14 +161,15 @@
     "officialUrl": "https://mistral.ai/",
     "apiDocsUrl": "https://docs.mistral.ai/models",
     "access": "hybrid",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedTools": [
       "hugging-face"
     ],
     "sourceUrls": [
       "https://docs.mistral.ai/models",
       "https://docs.mistral.ai/inference/conversations/chat-completion",
-      "https://docs.mistral.ai/inference/deployment/local-deployment"
+      "https://docs.mistral.ai/inference/deployment/local-deployment",
+      "https://docs.mistral.ai/inference/pricing"
     ],
     "en": {
       "tagline": "Choose between a hosted platform and self-deployable releases",
@@ -186,8 +188,8 @@
         "The catalog mixes model types and services; text, vision, OCR, and audio support are not interchangeable.",
         "Open-weight availability and licenses vary by model; check requirements before self-hosting."
       ],
-      "accessNote": "Use the official model catalog for hosted access and the deployment guide for self-managed releases. Le Chat, API usage, and downloadable weights have distinct access conditions. The model overview checked on 2026-11-10 features Mistral Large 4 and describes it as an open-weight, general-purpose multimodal model. Model names can change, so confirm the current documentation before use.",
-      "selectionTip": "Shortlist Mistral when deployment flexibility matters, then choose the exact model and evaluate a concrete workflow rather than the vendor name alone."
+      "accessNote": "Use the official model catalog for hosted access and the deployment guide for self-managed releases. Le Chat, API usage, and downloadable weights have distinct access conditions. The model overview checked on 2026-12-04 features Mistral Large 4 and describes it as an open-weight, general-purpose multimodal model. Model names can change, so confirm the current documentation before use.",
+      "selectionTip": "On 2026-12-04 the pricing page lists Mistral Small 4 at $0.15 per million input tokens and $0.60 per million output tokens, and Mistral Large 4, the catalog’s most capable coding model, at $0.70 and $2.10, with cached input at $0.07. OCR 4.1 is a separate charge of $4 per 1,000 pages. A separate EU unit price was not printed. The cash cost of one chat was unknown."
     },
     "zh": {
       "tagline": "在托管平台与可自主部署版本之间选择",
@@ -205,8 +207,8 @@
         "目录包含不同模型和服务，文本、视觉、OCR 与音频能力不能互相代替。",
         "是否提供权重及其许可证因型号而异，自部署前需确认运行要求。"
       ],
-      "accessNote": "托管访问见官方模型目录，自主管理版本见部署指南。Le Chat、API 和可下载权重分别有不同的访问条件。2026-11-10 核查的模型概览把 Mistral Large 4 标为精选模型，并说明它是开放权重的通用多模态模型；型号可能变化，使用前以当前文档为准。",
-      "selectionTip": "重视部署灵活性时，可以把 Mistral 列为候选；再围绕具体工作流测试具体型号。"
+      "accessNote": "托管访问见官方模型目录，自主管理版本见部署指南。Le Chat、API 和可下载权重分别有不同的访问条件。2026-12-04 核查的模型概览把 Mistral Large 4 标为精选模型，并说明它是开放权重的通用多模态模型；型号可能变化，使用前以当前文档为准。",
+      "selectionTip": "2026-12-04 的定价页列出 Mistral Small 4 为每百万输入词元 0.15 美元、每百万输出词元 0.60 美元；目录中编程能力最高的 Mistral Large 4 为 0.70 美元和 2.10 美元，缓存输入为 0.07 美元。OCR 4.1 另行按每 1000 页 4 美元计费。页面没有印出单独的欧盟单价。一次对话的现金费用仍未知。"
     },
     "es": {
       "tagline": "Elige entre plataforma alojada y versiones autogestionadas",
@@ -225,8 +227,8 @@
         "El catálogo combina modelos y servicios; texto, visión, OCR y audio no son equivalentes.",
         "Los pesos y las licencias dependen del modelo; verifica los requisitos antes de alojarlo."
       ],
-      "accessNote": "Consulta el catálogo para acceso alojado y la guía de despliegue para versiones propias. Le Chat, la API y los pesos descargables tienen condiciones diferentes. La descripción de modelos revisada el 2026-11-10 destaca Mistral Large 4 y lo describe como un modelo multimodal de propósito general con pesos abiertos. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlo.",
-      "selectionTip": "Incluye Mistral si valoras la flexibilidad de despliegue y evalúa un modelo concreto con un flujo de trabajo real."
+      "accessNote": "Consulta el catálogo para acceso alojado y la guía de despliegue para versiones propias. Le Chat, la API y los pesos descargables tienen condiciones diferentes. La descripción de modelos revisada el 2026-12-04 destaca Mistral Large 4 y lo describe como un modelo multimodal de propósito general con pesos abiertos. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlo.",
+      "selectionTip": "El 2026-12-04 la página de precios lista Mistral Small 4 a 0,15 USD por millón de tokens de entrada y 0,60 USD por millón de tokens de salida, y Mistral Large 4, el modelo de programación más capaz del catálogo, a 0,70 USD y 2,10 USD, con la entrada en caché a 0,07 USD. OCR 4.1 es un cargo aparte de 4 USD por 1.000 páginas. No se imprimió un precio unitario distinto para la UE. Se desconocía el coste en dinero de una conversación."
     }
   },
   {
@@ -236,7 +238,7 @@
     "officialUrl": "https://grok.com/",
     "apiDocsUrl": "https://docs.x.ai/developers/models",
     "access": "hosted",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedTools": [],
     "sourceUrls": [
       "https://docs.x.ai/developers/models",
@@ -261,7 +263,7 @@
         "The Grok-1 open release does not establish download rights or equivalent capabilities for current API models."
       ],
       "accessNote": "Use Grok’s app for the consumer experience or the developer console and API documentation for integrations. This profile classifies the current developer path as hosted; historical open releases are separate.",
-      "selectionTip": "Consider Grok for a hosted tool-assisted experiment, and record the model, search settings, sources, and review criteria alongside the prompt."
+      "selectionTip": "On 2026-12-04 the models page says to use grok-4.7 for code and chat. Under 200,000 prompt tokens that is $2 per million input tokens, $0.50 cached, and $6 per million output tokens. At or above 200,000 tokens the whole request is $4, $1 and $12. grok-imagine-image-2.0 is $0.04 per image. The cash cost of one coding task was unknown."
     },
     "zh": {
       "tagline": "明确配置搜索工具的托管推理与工具工作流",
@@ -280,7 +282,7 @@
         "Grok-1 开放发布不等于当前 API 型号也可下载或具备相同能力。"
       ],
       "accessNote": "消费者体验请访问 Grok 应用，集成开发请使用开发者控制台和 API 文档。本介绍将当前开发者路径归为托管服务，历史开放发布另行区分。",
-      "selectionTip": "希望尝试托管工具工作流时可考虑 Grok，并将模型、搜索设置、资料来源和验收标准与提示词一并记录。"
+      "selectionTip": "2026-12-04 的模型页写明，编程和对话使用 grok-4.7。提示少于 20 万词元时，为每百万输入词元 2 美元、缓存输入 0.50 美元、每百万输出词元 6 美元。达到或超过 20 万词元时，整次请求为 4 美元、1 美元和 12 美元。grok-imagine-image-2.0 为每张图 0.04 美元。一次编程任务的现金费用仍未知。"
     },
     "es": {
       "tagline": "Razonamiento y herramientas alojadas con búsqueda explícita",
@@ -300,7 +302,7 @@
         "La publicación abierta de Grok-1 no demuestra derechos de descarga ni capacidades equivalentes de las API actuales."
       ],
       "accessNote": "La aplicación ofrece la experiencia de usuario; la consola y documentación de API sirven para integrar. Aquí la ruta actual se clasifica como alojada y se distingue de publicaciones históricas.",
-      "selectionTip": "Evalúa Grok en una prueba alojada con herramientas y registra modelo, búsquedas, fuentes y criterios de revisión junto a la instrucción."
+      "selectionTip": "El 2026-12-04 la página de modelos indica usar grok-4.7 para código y chat. Con menos de 200.000 tokens de prompt, son 2 USD por millón de tokens de entrada, 0,50 USD en caché y 6 USD por millón de tokens de salida. A partir de 200.000 tokens, toda la petición cuesta 4 USD, 1 USD y 12 USD. grok-imagine-image-2.0 cuesta 0,04 USD por imagen. Se desconocía el coste en dinero de una tarea de programación."
     }
   },
   {
@@ -310,7 +312,7 @@
     "officialUrl": "https://www.kimi.com/",
     "apiDocsUrl": "https://platform.kimi.ai/docs/get-your-api-key",
     "access": "hybrid",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedTools": [
       "hugging-face"
     ],
@@ -318,7 +320,8 @@
       "https://platform.kimi.ai/docs/get-your-api-key",
       "https://platform.kimi.ai/docs/guide/use-kimi-api-to-complete-tool-calls",
       "https://github.com/MoonshotAI/Kimi-K3",
-      "https://github.com/MoonshotAI/Kimi-K3/blob/main/LICENSE"
+      "https://github.com/MoonshotAI/Kimi-K3/blob/main/LICENSE",
+      "https://platform.kimi.ai/docs/pricing"
     ],
     "en": {
       "tagline": "Models for coding, analysis, and tool-driven tasks",
@@ -337,7 +340,7 @@
         "A downloadable release has its own license and hardware requirements; the Kimi app does not grant equivalent API access."
       ],
       "accessNote": "Use the Kimi application for its built-in experience, the developer platform for API access, and official model repositories for particular downloadable releases. These routes have distinct requirements. The quick start checked on 2026-11-10 recommends starting with Kimi K3.1 Pro and choosing the high-speed variant when faster output is needed. Model names can change, so confirm the current documentation before use.",
-      "selectionTip": "Consider Kimi for coding or multi-step tool experiments and verify tool execution and output quality before expanding the scope."
+      "selectionTip": "On 2026-12-04 the pricing page lists kimi-k3.1-pro at $2 per million input tokens and $10 per million output tokens, with a 1,048,576-token context. kimi-k3 is $3 and $15. K2 models are closed to accounts registered after 31 October 2026 and are planned to retire by the end of December 2026, so a new integration starts on K3. File APIs were temporarily free. Prices exclude tax. The cash cost of one call was unknown."
     },
     "zh": {
       "tagline": "面向编程、分析和工具驱动任务的模型家族",
@@ -356,7 +359,7 @@
         "可下载版本有自己的许可证与硬件要求，应用账户不等于相同的 API 访问权限。"
       ],
       "accessNote": "内置产品体验使用 Kimi 应用，API 访问使用开发者平台，指定可下载版本查看官方模型仓库；这些路径各有要求。2026-11-10 核查的快速入门建议从 Kimi K3.1 Pro 开始，需要更快输出时选择高速版；型号可能变化，使用前以当前文档为准。",
-      "selectionTip": "编程或多步骤工具实验可将 Kimi 列为候选，扩大任务范围前先验证工具执行和成果质量。"
+      "selectionTip": "2026-12-04 的定价页列出 kimi-k3.1-pro 为每百万输入词元 2 美元、每百万输出词元 10 美元，上下文 1,048,576 个词元。kimi-k3 为 3 美元和 15 美元。K2 系列已不对 2026 年 10 月 31 日之后注册的账户开放，并计划在 2026 年 12 月底停用，因此新接入从 K3 开始。文件 API 暂时免费。标价不含税。一次调用的现金费用仍未知。"
     },
     "es": {
       "tagline": "Modelos para código, análisis y tareas con herramientas",
@@ -376,7 +379,7 @@
         "Cada versión descargable tiene licencia y requisitos propios; la aplicación no concede un acceso equivalente a la API."
       ],
       "accessNote": "Usa la aplicación para su experiencia integrada, la plataforma para API y los repositorios oficiales para versiones descargables concretas. Sus requisitos son distintos. La guía rápida revisada el 2026-11-10 recomienda empezar con Kimi K3.1 Pro y elegir la variante de alta velocidad cuando se necesite una salida más rápida. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlo.",
-      "selectionTip": "Incluye Kimi en pruebas de código o procesos con herramientas y comprueba ejecución y calidad antes de ampliar su alcance."
+      "selectionTip": "El 2026-12-04 la página de precios lista kimi-k3.1-pro a 2 USD por millón de tokens de entrada y 10 USD por millón de tokens de salida, con un contexto de 1.048.576 tokens. kimi-k3 cuesta 3 USD y 15 USD. Los modelos K2 están cerrados a las cuentas registradas después del 31 de octubre de 2026 y se prevé retirarlos a finales de diciembre de 2026, así que una integración nueva empieza en K3. Las API de archivos eran temporalmente gratuitas. Los precios no incluyen impuestos. Se desconocía el coste en dinero de una llamada."
     }
   },
   {
@@ -386,7 +389,7 @@
     "officialUrl": "https://z.ai/",
     "apiDocsUrl": "https://docs.z.ai/guides/overview/quick-start",
     "access": "hybrid",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-04",
     "relatedTools": [
       "hugging-face"
     ],
@@ -394,7 +397,8 @@
       "https://docs.z.ai/guides/overview/quick-start",
       "https://docs.z.ai/guides/llm/glm-5",
       "https://github.com/zai-org/GLM-5",
-      "https://github.com/zai-org/GLM-5/blob/main/LICENSE"
+      "https://github.com/zai-org/GLM-5/blob/main/LICENSE",
+      "https://docs.z.ai/guides/overview/pricing"
     ],
     "en": {
       "tagline": "A model family oriented toward reasoning, coding, and agents",
@@ -413,8 +417,8 @@
         "Thinking controls, visual input, and endpoint support are model-specific.",
         "Standard API and coding-plan access differ; verify the exact release’s license and requirements for self-deployment."
       ],
-      "accessNote": "Z.ai documents hosted API and coding integration paths. Selected GLM releases also publish weights; the license and serving requirements must be checked for the exact artifact. On 2026-11-10, z.ai redirected to the chat.z.ai chat entry; API instructions remain on docs.z.ai. The quick start checked on 2026-11-10 labels GLM-5.3 as the latest flagship and GLM-5.3-Flash as a multimodal coding model. Model names and prices can change, so confirm the current documentation before use.",
-      "selectionTip": "Consider GLM for a controlled reasoning or coding evaluation and keep the endpoint, model ID, tools, and tests in the evaluation record."
+      "accessNote": "Z.ai documents hosted API and coding integration paths. Selected GLM releases also publish weights; the license and serving requirements must be checked for the exact artifact. On 2026-11-10, z.ai redirected to the chat.z.ai chat entry; API instructions remain on docs.z.ai. The quick start checked on 2026-12-04 labels GLM-5.4 as the latest flagship and GLM-5.3-Flash as a multimodal coding model. Model names and prices can change, so confirm the current documentation before use.",
+      "selectionTip": "On 2026-12-04 the quick start names GLM-5.4 as the latest flagship and GLM-5.3-Flash as the multimodal coding model. The pricing page lists GLM-5.4 at $1.40 per million input tokens and $4.40 per million output tokens, and GLM-5.3-Flash at $0.15 and $0.50. Web search is $0.01 per use. The quick start also lists a coding plan from $18 a month, which is a different bill from token use. The cash cost of one API task was unknown."
     },
     "zh": {
       "tagline": "围绕推理、编程和智能体任务的模型家族",
@@ -432,8 +436,8 @@
         "思考设置、视觉输入和端点支持取决于具体型号。",
         "标准 API 与编程套餐权限不同，自部署需核对实际版本的许可证和运行要求。"
       ],
-      "accessNote": "Z.ai 文档介绍托管 API 和编程集成路径，部分 GLM 版本也发布权重；具体文件的许可证与推理要求应逐一核实。2026-11-10 核查时，z.ai 会跳转到 chat.z.ai 聊天入口；API 说明仍以 docs.z.ai 为准。2026-11-10 核查的快速入门把 GLM-5.3 标为最新旗舰，并把 GLM-5.3-Flash 标为多模态编程型号；型号和价格可能变化，使用前以当前文档为准。",
-      "selectionTip": "可以用 GLM 开展受控的推理或编程评估，并记录端点、模型 ID、启用工具与测试结果。"
+      "accessNote": "Z.ai 文档介绍托管 API 和编程集成路径，部分 GLM 版本也发布权重；具体文件的许可证与推理要求应逐一核实。2026-11-10 核查时，z.ai 会跳转到 chat.z.ai 聊天入口；API 说明仍以 docs.z.ai 为准。2026-12-04 核查的快速入门把 GLM-5.4 标为最新旗舰，并把 GLM-5.3-Flash 标为多模态编程型号；型号和价格可能变化，使用前以当前文档为准。",
+      "selectionTip": "2026-12-04 的快速入门把 GLM-5.4 标为最新旗舰，把 GLM-5.3-Flash 标为多模态编程型号。定价页列出 GLM-5.4 为每百万输入词元 1.40 美元、每百万输出词元 4.40 美元，GLM-5.3-Flash 为 0.15 美元和 0.50 美元。网页搜索为每次 0.01 美元。快速入门另写编程方案每月 18 美元起，这与按词元计费是两笔账。一次 API 任务的现金费用仍未知。"
     },
     "es": {
       "tagline": "Una familia centrada en razonamiento, código y agentes",
@@ -452,8 +456,8 @@
         "El razonamiento, la visión y los endpoints compatibles dependen del modelo.",
         "La API estándar y el plan de programación tienen accesos diferentes; verifica licencia y requisitos del archivo descargado."
       ],
-      "accessNote": "Z.ai documenta rutas de API alojada e integración de código. Algunas versiones publican pesos; revisa la licencia y los requisitos del archivo concreto. El 2026-11-10, z.ai redirigía a la entrada de chat chat.z.ai; las instrucciones de API siguen en docs.z.ai. La guía rápida revisada el 2026-11-10 marca GLM-5.3 como el modelo insignia más reciente y GLM-5.3-Flash como modelo de programación multimodal. Los nombres y precios pueden cambiar, así que confirma la documentación vigente antes de usarlos.",
-      "selectionTip": "Evalúa GLM en una tarea controlada de razonamiento o código y registra endpoint, modelo, herramientas y pruebas."
+      "accessNote": "Z.ai documenta rutas de API alojada e integración de código. Algunas versiones publican pesos; revisa la licencia y los requisitos del archivo concreto. El 2026-11-10, z.ai redirigía a la entrada de chat chat.z.ai; las instrucciones de API siguen en docs.z.ai. La guía rápida revisada el 2026-12-04 marca GLM-5.4 como el modelo insignia más reciente y GLM-5.3-Flash como modelo de programación multimodal. Los nombres y precios pueden cambiar, así que confirma la documentación vigente antes de usarlos.",
+      "selectionTip": "El 2026-12-04 la guía rápida nombra GLM-5.4 como el modelo insignia más reciente y GLM-5.3-Flash como el modelo de programación multimodal. La página de precios lista GLM-5.4 a 1,40 USD por millón de tokens de entrada y 4,40 USD por millón de tokens de salida, y GLM-5.3-Flash a 0,15 USD y 0,50 USD. La búsqueda web cuesta 0,01 USD por uso. La guía rápida también indica un plan de programación desde 18 USD al mes, que es una factura distinta del uso por token. Se desconocía el coste en dinero de una tarea de API."
     }
   }
 ]
