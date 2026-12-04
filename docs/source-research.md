@@ -207,6 +207,16 @@ The model index still opened with “Explore AI model families” and the label 
 
 The homepage line “One workspace. Many ways to make.” was left as it stood.
 
+## Round 8 recheck, 2026-12-04 (Asia/Shanghai)
+
+The tools directory still opened with the English label “THE AI TOOLBOX” and the slogan “Find AI tools for your work.” A reader could not tell whether to open a chat in an app, run a model on their own computer, or generate an image. The model-family choice, the guide choice, the free-edition table, and the costs already printed on the tool cards were not rewritten. No account was used, and no image was generated.
+
+- The [Claude pricing page](https://claude.com/pricing) still lists chat on the web, desktop, and mobile on every individual plan, including Free at $0. Pro is still $20 a month, or $17 a month when $200 is billed annually. Max is still $100 a month with five times Pro usage every five hours and every week. Ultra is still $200 a month with ten times the weekly usage of Pro and no five-hour limit for verified accounts. Prices exclude tax. The same page lists $100 a month in API credits on Max and $200 on Ultra. Those credit rows were not copied onto the Claude card. The cash cost of one conversation was still not printed.
+- The [Ollama local FAQ](https://docs.ollama.com/faq) still says Ollama runs locally and does not see prompts or data when you run locally. Its API examples use `http://localhost:11434`. The [pricing page](https://ollama.com/pricing) lists Pay as you go at $0, with running models locally and no subscription, and bills each cloud model per token. Pro is $20 a month, or $200 a year at $16.67 a month, with $60 of usage credits. Max is $100 a month with $300 of usage credits. A note says running models on your own hardware is always unlimited. The per-model cloud price table was not copied. The cash cost of electricity for one local prompt was not printed.
+- The [Firefly plans page](https://www.adobe.com/products/firefly/plans.html) lists Firefly Standard at US$9.99 a month with 2,000 monthly generative credits, and says that allowance can generate up to 400 images and 20 five-second videos. The compare section lists Firefly Pro at US$19.99 a month with 4,000 monthly generative credits. Free still says limited daily generations and does not print a count. The blocks that name Firefly Pro Plus do not print a monthly fee. The [credits FAQ](https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html) still lists Firefly Image 4 Ultra at 20 credits per generation, and Firefly Standard at 2,000 for premium generations. The [generate-images page](https://helpx.adobe.com/firefly/web/work-with-images/generate-images/generate-images-from-text-descriptions.html), last updated 2026-11-04, still says Image 4 returns four variations and Image 4 Ultra returns one, and also names Firefly Image 5, which returns one. The Firefly card already records the 2,000 credits, the 20-credit line, and the four-and-one counts, so it was not rewritten. The daily free count remains unknown.
+
+The homepage line “One workspace. Many ways to make.” was left as it stood.
+
 ## Editorial choices
 
 - English is the international default, with Chinese and Spanish help content.
