@@ -178,6 +178,15 @@ The model comparison listed a starting task and a generic check, and the selecti
 - The [Kimi pricing page](https://platform.kimi.ai/docs/pricing) lists `kimi-k3.1-pro` at $2 / $10 with a 1,048,576-token context, and `kimi-k3` at $3 / $15. K2 models are closed to accounts registered after 31 October 2026 and are planned to retire by the end of December 2026. File APIs were temporarily free. Prices exclude tax. The cash cost of one call was not printed.
 - The [Z.ai quick start](https://docs.z.ai/guides/overview/quick-start) names GLM-5.4 as the latest flagship and GLM-5.3-Flash as the multimodal coding model, and lists a coding plan from $18 a month. The [pricing page](https://docs.z.ai/guides/overview/pricing) lists GLM-5.4 at $1.40 / $4.40 and GLM-5.3-Flash at $0.15 / $0.50. Web search is $0.01 per use. The cash cost of one API task was not printed.
 
+## Round 5 recheck, 2026-12-04 (Asia/Shanghai)
+
+The About page still opened with the slogan “Made for the curious” and a restatement of the community name. It did not say whether a team could start without a fee, or what the repository license required. The model-family rates from round 4 were not rewritten. No account was used, no quote was requested, and the competitor grid on the product homepage was not copied.
+
+- The [Chinese edition table](https://work.baizhi.cloud/#pricing) marks the free edition ¥0 for at most 10 seats. It does not include a cloud computer, custom branding, an agent hosting platform, automatic publication, or technical support, and it includes a basic set of AI resources (基础资源). The paid column says 咨询购买 and prints no fee or seat count.
+- The [English edition table](https://work.baizhi.cloud/en/#pricing) marks the free plan $0 with the same 10-seat limit and the same exclusions. It calls the included AI resources a basic selection and the paid column Contact sales. Neither table prints a paid amount. The community page spells the Chinese figure as 0 yuan, matching ¥0, and keeps the English figure as $0. The two amounts were not converted into each other.
+- The [consultation form](https://baizhi.cloud/consult) lists 百智办公 - MonkeyAI as a product option and does not print an edition fee. Its footer names 北京长亭科技有限公司. A banner on that page offers 1,000 yuan of compute subsidy (1000 元算力补贴) under 企业专享 for 长亭百智云. That banner is not in the MonkeyAI edition table.
+- `https://github.com/chaitin/MonkeyCode` returned HTTP 301 to `https://github.com/chaitin/MonkeyAI`. The repository API named the license AGPL-3.0. The [LICENSE file](https://github.com/chaitin/MonkeyAI/blob/main/LICENSE) opened with the GNU Affero General Public License, version 3. Section 2 permits running the unmodified program. Section 13 requires a modified version that users reach over a network to offer them the corresponding source at no charge.
+
 ## Editorial choices
 
 - English is the international default, with Chinese and Spanish help content.
