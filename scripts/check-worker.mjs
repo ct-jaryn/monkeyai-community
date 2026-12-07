@@ -117,6 +117,32 @@ for(const [route,headers,want] of [
   check(apex.headers.get('X-Robots-Tag')===null,'the live host sends X-Robots-Tag, which would keep the site out of search');
 }
 
+// 3b. Agent discovery: the api-catalog is a linkset document, and the short
+// llms.txt alias is a permanent redirect to the built file. Both live under
+// /.well-known/, so they must be answered before the dotfile guard.
+{
+  const llms=await request_('https://monkeyai.online/.well-known/llms.txt');
+  check(llms.status===301,'the llms.txt alias answers '+llms.status+' instead of 301');
+  check(llms.headers.get('Location')==='https://monkeyai.online/llms.txt','the llms.txt alias redirects to '+llms.headers.get('Location'));
+  check(llms.headers.get('Cache-Control')==='no-cache','the llms.txt alias is cached as '+llms.headers.get('Cache-Control'));
+  check(missingSecurity(llms).length===0,'the llms.txt alias drops '+missingSecurity(llms).join(', '));
+
+  const catalog=await request_('https://monkeyai.online/.well-known/api-catalog');
+  check(catalog.status===200,'the api catalog answers '+catalog.status+' instead of 200');
+  check(catalog.headers.get('Content-Type')==='application/linkset+json; charset=utf-8','the api catalog answers '+catalog.headers.get('Content-Type'));
+  check(catalog.headers.get('Access-Control-Allow-Origin')==='*','the api catalog does not allow cross-origin reads');
+  check(catalog.headers.get('Cache-Control')==='no-cache','the api catalog is cached as '+catalog.headers.get('Cache-Control'));
+  check(missingSecurity(catalog).length===0,'the api catalog drops '+missingSecurity(catalog).join(', '));
+  let body=null;
+  try{body=JSON.parse(await catalog.text());}catch{}
+  check(Boolean(body&&Array.isArray(body.linkset)&&body.linkset.length),'the api catalog is not a linkset document');
+  const entry=body&&body.linkset&&body.linkset[0]||{};
+  const targets=JSON.stringify(entry);
+  for(const p of ['/api/openapi.json','/api/index.json','/api/tools.json','/llms.txt'])
+    check(targets.includes(p),'the api catalog does not link '+p);
+  check(entry['service-desc']?.some(link=>String(link.href).endsWith('/api/openapi.json')),'the api catalog has no service-desc for the OpenAPI document');
+}
+
 if(failures.length){
   console.log(JSON.stringify({status:'failed',checks,failures},null,2));
   process.exit(1);

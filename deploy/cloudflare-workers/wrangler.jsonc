@@ -31,7 +31,9 @@
       "!/*.woff2",
       "!/*.json",
       "!/*.xml",
-      "!/*.txt"
+      "!/robots.txt",
+      "!/llms.txt",
+      "!/llms-full.txt"
     ]
   }
 }

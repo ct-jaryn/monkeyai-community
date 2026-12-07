@@ -65,3 +65,31 @@
 # workers.dev copies (production and staging names) stay out of search indexes.
 https://:version.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
+
+# The read-only data API, agent indexes and Markdown mirrors are meant to be
+# fetched cross-origin. JSON and XML are never cached at the edge, matching the
+# cache map in worker.js; .md keeps an explicit Markdown media type.
+/api/*
+  ! Cache-Control
+  Cache-Control: no-cache
+  Access-Control-Allow-Origin: *
+
+/llms.txt
+  Access-Control-Allow-Origin: *
+
+/llms-full.txt
+  Access-Control-Allow-Origin: *
+
+/*.md
+  ! Cache-Control
+  Cache-Control: no-cache
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/*.json
+  ! Cache-Control
+  Cache-Control: no-cache
+
+/*.xml
+  ! Cache-Control
+  Cache-Control: no-cache
