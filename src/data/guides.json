@@ -989,5 +989,699 @@
       ]
     },
     "reviewed": "2026-11-12"
+  },
+  {
+    "slug": "workspace-permissions-and-mcp-safety",
+    "category": "MCP & connectors",
+    "docGroup": "mcp",
+    "readMinutes": 11,
+    "sourceUrls": [
+      "https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658",
+      "https://work.docs.baizhi.cloud/node/01a1535e-8e6f-73e0-9d77-f8b4e4ec4ac5",
+      "https://work.docs.baizhi.cloud/node/01a15360-fa4c-72b0-9a71-21b6e407f552",
+      "https://github.com/chaitin/MonkeyCode/pull/1507",
+      "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/backend/internal/mcp/transport.go",
+      "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/backend/internal/mcp/credential.go"
+    ],
+    "en": {
+      "title": "Workspace boundaries, permission modes, and MCP tool safety",
+      "description": "Decide what an AI task may read, write, or run by separating the working folder, action approval, resource authorization, and MCP credentials.",
+      "sections": [
+        {
+          "heading": "The short answer",
+          "paragraphs": [
+            "Treat the project folder as the boundary of the task, not the boundary of your computer. In the reviewed client, a project points at one local working folder, @ references resolve inside that folder, and files the AI writes land there. The default partial-trust mode can ask before it writes files or runs commands, so read each request before approving it.",
+            "Safety comes from four separate controls: the working folder, per-action approval, resource authorization for models and connectors, and the credential a connector uses. Passing one control does not grant the others. The shortest rule: use a dedicated folder with only task material, keep approval on for the first run, and give each connector the narrowest credential that still completes a small test."
+          ],
+          "bullets": [
+            "Never point a project at a home directory or a folder holding unrelated private files.",
+            "Approve a command only when you can explain what it reads, writes, or sends.",
+            "Test every connector with non-sensitive sample data before real work."
+          ]
+        },
+        {
+          "heading": "What the workspace boundary covers",
+          "paragraphs": [
+            "A project groups related sessions and working files. The official guide describes choosing a local folder as the working directory when you create the project, and files written by the AI go into that folder. It suggests one project per kind of work, with a folder that already holds the material you want to reference.",
+            "Typing @ references a file or folder from the project workspace. That reference covers the project folder only, not the whole computer. A file outside it is not found until you place a copy inside, which is the intended behavior rather than a bug to work around.",
+            "The boundary is also a privacy boundary. The reviewed guide warns that nothing in the working folder is private from a task that can read it. Keep exports, credentials, customer lists, and unrelated archives out of that folder, and move finished material elsewhere when the task no longer needs it."
+          ],
+          "bullets": [
+            "Create one folder per engagement, with a short note describing what may be read.",
+            "Keep secrets in the connector credential fields, never in the folder or a prompt.",
+            "Remove old material before widening the scope of a task."
+          ]
+        },
+        {
+          "heading": "Permission layers and when to use them",
+          "paragraphs": [
+            "The product exposes several controls that are easy to confuse because they all look like permission. The table separates what each layer actually decides. The layer names are descriptive categories for this guide, not fixed product labels; the current client may group them differently.",
+            "Use the narrowest layer that solves the problem. Do not make a folder public to avoid fixing a model authorization, and do not grant a broad connector credential to avoid organizing files. Test each layer on its own before combining them in one task."
+          ],
+          "table": {
+            "caption": "Four permission layers and the safe starting point",
+            "headers": ["Layer", "What it decides", "Safe starting point", "How to verify"],
+            "rows": [
+              ["Working folder", "Which local files a task can read and where it writes", "A dedicated folder with sample data", "Ask the task to list visible files, then compare with the folder"],
+              ["Action approval", "Whether a file write or command runs now", "Keep confirmation on for the first run", "Read the prompt and approve one action at a time"],
+              ["Resource authorization", "Who may use a team model, skill, expert, or connector", "Explicit user or group authorization", "Sign in as the member and confirm the resource appears"],
+              ["Connector credential", "What an MCP tool may read or change", "A dedicated least-privilege credential", "Run a read-only call and check the service log"]
+            ]
+          }
+        },
+        {
+          "heading": "Command approval in practice",
+          "paragraphs": [
+            "The reviewed client release documents a default partial-trust mode. In that mode, actions such as writing files or running commands may ask for confirmation. The approval is a chance to inspect the actual operation, not a formality to clear quickly.",
+            "Read the command, its arguments, and the working directory. A short command can still delete files, push a branch, install a package, or send data to a remote service. If the request is unclear, reject it and ask the assistant to explain the effect and the rollback in plain language before trying again.",
+            "Approval fatigue is a real risk. A long run with dozens of prompts invites blind clicking, so split the work: let the assistant propose a short plan, approve the read-only steps, inspect the first write, then continue. Stop the run when the plan changes scope. A closed terminal is not proof that a process stopped; confirm it ended before starting another run."
+          ],
+          "bullets": [
+            "Approve one action at a time while you are still learning the task.",
+            "Reject any command that needs credentials you did not intend to use.",
+            "Confirm that background processes ended before re-running a failed step."
+          ]
+        },
+        {
+          "heading": "MCP tool safety checklist",
+          "paragraphs": [
+            "A team connector is configured by an administrator and can use no authorization, centralized authorization, or independent authorization. A personal connector or local tool is added by the member and may run a command on that computer. In both cases, a successful connection test proves reachability and tool discovery, not permission for every operation or data set.",
+            "The reviewed backend blocks automatic redirects, checks the resolved destination, and applies the configured private-network rules. Those rules differ between releases, so confirm the deployed revision with the operator instead of assuming a private address works. Keep credentials in the credential fields and use HTTPS when credentials or sensitive data are sent."
+          ],
+          "table": {
+            "caption": "MCP checks before a real task",
+            "headers": ["Check", "Why it matters", "Evidence to keep"],
+            "rows": [
+              ["Endpoint", "A model API address is not an MCP endpoint", "Provider URL and a successful connection test"],
+              ["Credential scope", "A broad token can reach more data than the task needs", "Credential owner, scope, and rotation date"],
+              ["Enabled tools", "Authorization alone does not enable a connector", "Connector card and enabled tool count"],
+              ["Destination", "Private and special-use ranges follow policy", "Operator confirmation and service log"],
+              ["First call", "A read-only call can reveal missing access safely", "Request, response, and reviewer"]
+            ]
+          }
+        },
+        {
+          "heading": "Troubleshooting and FAQ",
+          "paragraphs": [
+            "Start with the layer that failed. A missing model, a disabled connector, a rejected command, and an unreachable private address produce different fixes. Record the exact error, the account, the workspace, and the time; that keeps the investigation short and avoids sharing a credential in a support request.",
+            "The table lists the first checks that resolve most cases in the reviewed documentation. If a step needs a server-side change, ask the operator; a member cannot widen a network range or grant a team resource by editing a URL."
+          ],
+          "table": {
+            "caption": "Common symptoms and first checks",
+            "headers": ["Symptom", "First check", "Escalate when"],
+            "rows": [
+              ["Model is missing", "Team membership and resource authorization", "The member is authorized but still cannot see it"],
+              ["Connector test fails", "Endpoint, authorization mode, and credentials", "The service is reachable but the backend rejects it"],
+              ["Tool is missing", "Connector enabled and tool selected", "The card shows the tool but calls still fail"],
+              ["Command was rejected", "The action's files, arguments, and destination", "The same safe action is rejected repeatedly"],
+              ["Private address fails", "Deployed revision and allowed ranges", "The operator confirms the range and it still fails"]
+            ]
+          },
+          "bullets": [
+            "Q: Can I point a project at my whole home folder? A: It may work, but it removes the main boundary; use a dedicated folder instead.",
+            "Q: Is a green connection test enough? A: No. It confirms reachability and discovery, not permission for every operation.",
+            "Q: Should I disable approvals to save time? A: Not for unfamiliar work; shorten the task and keep approval until the steps are predictable.",
+            "Q: Who can change a private-network rule? A: The server operator; it is a backend setting, not a connector URL change."
+          ]
+        },
+        {
+          "heading": "A safe rollout sequence",
+          "paragraphs": [
+            "Begin with a folder that contains only synthetic or approved material. Connect one model and one connector, run a read-only task, and check the output against the source. Then add a write step with approval on, and only after that consider a longer run.",
+            "Write down the folder, the model ID, the connector, the credential owner, and the approval decisions. When a release changes, repeat the small test before trusting the old workflow. This record is more useful than a general promise that the setup is secure."
+          ],
+          "bullets": [
+            "Start read-only, then add one write, then add automation.",
+            "Review the folder contents after every run.",
+            "Re-test after a client, connector, or policy change."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "工作区边界、权限模式与 MCP 工具安全",
+      "description": "从工作目录、命令审批、资源授权和 MCP 凭证四层，判断 AI 任务能读写什么，并给出可执行的排错清单。",
+      "sections": [
+        {
+          "heading": "先给结论",
+          "paragraphs": [
+            "把项目文件夹当作任务边界，而不是电脑边界。在已复核的客户端中，项目指向一个本地工作目录，@ 引用只在该目录内解析，AI 写入的文件也落在这里。默认的部分信任模式可能在写文件或运行命令前请求确认，因此每次批准前都应看清具体操作。",
+            "安全来自四个彼此独立的控制：工作目录、逐次操作审批、模型与连接器的资源授权，以及连接器使用的凭证。通过其中一层，不代表获得其他层的权限。最短规则是：使用只放任务材料的专用目录，首次运行保留审批，并让每个连接器使用能完成小测试的最小凭证。"
+          ],
+          "bullets": [
+            "不要把项目指向主目录或存放无关私人文件的文件夹。",
+            "只有能说清命令会读取、写入或发送什么时，才批准它。",
+            "先用不敏感的示例数据测试每个连接器，再处理真实工作。"
+          ]
+        },
+        {
+          "heading": "工作区边界到底覆盖什么",
+          "paragraphs": [
+            "项目把相关会话和工作文件放在一起。官方指南说明，创建项目时选择一个本地文件夹作为工作目录，AI 写入的文件会进入该文件夹；并建议按工作类型各建一个项目，目录里预先放好需要引用的材料。",
+            "输入 @ 可以引用项目工作区中的文件或文件夹。该引用只覆盖项目目录，不覆盖整台电脑；目录外的文件不会被找到，除非先把副本放进去。这是预期的边界，不应绕过。",
+            "这条边界也是隐私边界。已复核的指南提醒，工作目录中的内容对能够读取该目录的任务并不私密。请把导出文件、凭证、客户名单和无关归档留在目录外；任务不再需要时，及时把成品移走。"
+          ],
+          "bullets": [
+            "每项工作单独建目录，并放一份简短说明，写清允许读取的范围。",
+            "密钥只放在连接器凭证字段，不要放进目录或提示词。",
+            "扩大任务范围前，先清理不再需要的旧材料。"
+          ]
+        },
+        {
+          "heading": "权限层级与适用场景",
+          "paragraphs": [
+            "产品里有多个控制都像权限，容易混淆。下表拆开说明每一层实际决定什么。表中的层级名称是本指南为了解释而做的分类，不是固定的产品标签；当前客户端的分组方式可能不同。",
+            "用能解决问题的最窄一层。不要为了绕开模型授权而把目录公开，也不要为了省去整理文件而授予范围过大的连接器凭证。各层应先分别测试，再组合到同一个任务中。"
+          ],
+          "table": {
+            "caption": "四层权限与安全起点",
+            "headers": ["层级", "它决定什么", "较安全的起点", "如何验证"],
+            "rows": [
+              ["工作目录", "任务能读取哪些本地文件，以及把结果写到哪里", "只放示例数据的专用目录", "让任务列出可见文件，再与目录内容对照"],
+              ["操作审批", "这次写文件或运行命令是否立即执行", "首次运行保留确认", "阅读提示，一次只批准一个操作"],
+              ["资源授权", "谁可以使用团队模型、技能、专家或连接器", "按用户或群组显式授权", "用成员账号登录，确认资源可见"],
+              ["连接器凭证", "MCP 工具可以读取或修改什么", "专用的最小权限凭证", "执行一次只读调用，并检查服务日志"]
+            ]
+          }
+        },
+        {
+          "heading": "命令审批的实际做法",
+          "paragraphs": [
+            "已复核的客户端版本记录了默认的部分信任模式。在该模式下，写文件或运行命令等操作可能请求确认。审批是检查实际操作的机会，不是快速点掉的流程。",
+            "看清命令、参数和工作目录。短短一行命令也可能删除文件、推送分支、安装软件包或把数据发到远程服务。要求不清楚时先拒绝，让助手用平实语言说明影响和回滚方式，再决定是否重试。",
+            "审批疲劳是真实风险。一次长任务弹出几十个提示，很容易变成盲点允许。把工作拆开：先让助手给出简短计划，批准只读步骤，检查第一次写入，再继续。计划范围变化时就停止。关闭终端不能证明进程已经结束，开始下一次运行前应先确认。"
+          ],
+          "bullets": [
+            "还在熟悉任务时，一次只批准一个操作。",
+            "拒绝任何需要使用非预期凭证的命令。",
+            "重新运行失败步骤前，确认后台进程已经结束。"
+          ]
+        },
+        {
+          "heading": "MCP 工具安全检查",
+          "paragraphs": [
+            "团队连接器由管理员配置，可选择无需授权、集中授权或独立授权。个人连接器或本机工具由成员添加，可能在这台电脑上运行命令。两种情况下，连接测试成功只证明网络可达和工具被发现，并不证明对所有操作和数据都有权限。",
+            "已复核的后端会阻止自动重定向，按解析后的地址校验目标，并应用配置的内网规则。这些规则随版本变化，应向运维确认实际部署的修订版本，不要假定某个内网地址一定可用。凭证应放在凭证字段；传输凭证或敏感数据时使用 HTTPS。"
+          ],
+          "table": {
+            "caption": "真实任务前的 MCP 检查",
+            "headers": ["检查项", "为什么重要", "保留什么证据"],
+            "rows": [
+              ["服务地址", "模型 API 地址不等于 MCP 端点", "提供方地址与成功的连接测试"],
+              ["凭证范围", "范围过大的令牌能访问超出任务的数据", "凭证所有者、权限范围和轮换日期"],
+              ["已启用工具", "仅有授权不会自动启用连接器", "连接器卡片与已启用工具数量"],
+              ["目标地址", "内网和特殊用途网段受策略限制", "运维确认与实际服务日志"],
+              ["首次调用", "只读调用能安全暴露权限缺口", "请求、响应与复核人"]
+            ]
+          }
+        },
+        {
+          "heading": "排障清单与常见问题",
+          "paragraphs": [
+            "先判断是哪一层失败。模型缺失、连接器未启用、命令被拒绝和内网地址不可达，对应不同修法。记录准确错误、账号、工作空间和时间，可以缩短排查，也避免在求助时泄露凭证。",
+            "下表列出已复核文档中最先能解决多数问题的检查。需要服务端改动的步骤应交给运维；成员无法通过修改 URL 扩大网段或获得团队资源。"
+          ],
+          "table": {
+            "caption": "常见现象与首轮检查",
+            "headers": ["现象", "首先检查", "何时升级处理"],
+            "rows": [
+              ["看不到模型", "团队成员身份与资源授权", "成员已获授权仍不可见"],
+              ["连接测试失败", "服务地址、授权模式与凭证", "服务可达但后端拒绝"],
+              ["工具没有出现", "连接器是否启用、工具是否选中", "卡片显示工具但调用仍失败"],
+              ["命令被拒绝", "操作涉及的文件、参数和目标", "同样的安全操作反复被拒绝"],
+              ["内网地址失败", "部署版本与允许的网段", "运维确认网段后仍然失败"]
+            ]
+          },
+          "bullets": [
+            "问：可以把项目指向整个主目录吗？答：技术上或许可行，但那会失去主要边界，应改用专用目录。",
+            "问：连接测试变绿就够了吗？答：不够。它只证明可达和工具发现，不证明所有操作都有权限。",
+            "问：为了省时间可以关闭审批吗？答：不熟悉的任务不要关闭；先缩小任务，等步骤可预测后再调整。",
+            "问：谁能修改内网规则？答：服务端运维；这是后端设置，不是改连接器地址就能解决。"
+          ]
+        },
+        {
+          "heading": "安全的启用顺序",
+          "paragraphs": [
+            "先用只含合成数据或已批准材料的目录。接入一个模型和一个连接器，运行只读任务，并把输出与来源对照。然后打开审批，增加一次写入步骤；确认无误后，再考虑更长的自动运行。",
+            "记录目录、模型 ID、连接器、凭证所有者和审批决定。版本变化后，先重跑小测试，再信任旧流程。这样的记录比一句已经安全的承诺更有用。"
+          ],
+          "bullets": [
+            "先只读，再加一次写入，最后才加自动化。",
+            "每次运行后检查目录内容。",
+            "客户端、连接器或策略变化后重新测试。"
+          ]
+        }
+      ]
+    },
+    "es": {
+      "title": "Límites del espacio de trabajo, permisos y seguridad de MCP",
+      "description": "Decide qué puede leer, escribir o ejecutar una tarea con cuatro controles: carpeta, aprobación, autorización y credenciales MCP.",
+      "sections": [
+        {
+          "heading": "La respuesta breve",
+          "paragraphs": [
+            "Trata la carpeta del proyecto como el límite de la tarea, no como el límite del equipo. En el cliente revisado, un proyecto apunta a una carpeta local, las referencias con @ se resuelven dentro de ella y los archivos que escribe la IA quedan allí. El modo de confianza parcial predeterminado puede pedir confirmación antes de escribir archivos o ejecutar comandos, así que lee cada solicitud antes de aprobarla.",
+            "La seguridad depende de cuatro controles separados: la carpeta de trabajo, la aprobación de cada acción, la autorización de modelos y conectores, y la credencial que usa un conector. Superar un control no concede los demás. Regla corta: una carpeta dedicada solo al material de la tarea, aprobación activa en la primera ejecución y la credencial más limitada que complete una prueba pequeña."
+          ],
+          "bullets": [
+            "No apuntes un proyecto a tu carpeta personal ni a archivos privados sin relación.",
+            "Aprueba un comando solo si puedes explicar qué lee, escribe o envía.",
+            "Prueba cada conector con datos de ejemplo antes del trabajo real."
+          ]
+        },
+        {
+          "heading": "Qué cubre realmente el límite del espacio",
+          "paragraphs": [
+            "Un proyecto agrupa sesiones y archivos de trabajo. La guía oficial describe la elección de una carpeta local como directorio de trabajo al crear el proyecto, y los archivos que escribe la IA van a esa carpeta. Sugiere un proyecto por tipo de trabajo y una carpeta que ya contenga el material que quieres consultar.",
+            "Al escribir @ se referencia un archivo o una carpeta del espacio del proyecto. Esa referencia cubre solo la carpeta del proyecto, no todo el equipo; un archivo externo no aparece hasta que pones una copia dentro. Es el comportamiento previsto, no un fallo que debas evitar.",
+            "El límite también es de privacidad. La guía revisada advierte de que nada dentro de la carpeta de trabajo es privado para una tarea que puede leerla. Mantén fuera exportaciones, credenciales, listas de clientes y archivos ajenos; mueve el material terminado cuando la tarea ya no lo necesite."
+          ],
+          "bullets": [
+            "Crea una carpeta por encargo, con una nota breve sobre lo que se puede leer.",
+            "Guarda los secretos en los campos de credenciales, nunca en la carpeta ni en el mensaje.",
+            "Retira el material antiguo antes de ampliar el alcance."
+          ]
+        },
+        {
+          "heading": "Capas de permiso y cuándo usarlas",
+          "paragraphs": [
+            "El producto ofrece varios controles que parecen permisos y es fácil confundirlos. La tabla separa lo que decide cada capa. Los nombres son categorías de esta guía, no etiquetas fijas del producto; el cliente actual puede agruparlos de otra forma.",
+            "Usa la capa más estrecha que resuelva el problema. No publiques una carpeta para evitar arreglar la autorización de un modelo, y no concedas una credencial amplia para no ordenar archivos. Prueba cada capa por separado antes de combinarlas."
+          ],
+          "table": {
+            "caption": "Cuatro capas de permiso y un punto de partida seguro",
+            "headers": ["Capa", "Qué decide", "Inicio más seguro", "Cómo comprobarlo"],
+            "rows": [
+              ["Carpeta de trabajo", "Qué archivos locales lee la tarea y dónde escribe", "Una carpeta dedicada con datos de ejemplo", "Pide una lista de archivos visibles y compárala"],
+              ["Aprobación de acciones", "Si una escritura o un comando se ejecuta ahora", "Mantener la confirmación en la primera ejecución", "Lee el aviso y aprueba una acción cada vez"],
+              ["Autorización de recursos", "Quién puede usar un modelo, skill, experto o conector", "Autorización explícita a usuario o grupo", "Entra como el miembro y confirma que aparece"],
+              ["Credencial del conector", "Qué puede leer o cambiar una herramienta MCP", "Una credencial dedicada de mínimo privilegio", "Haz una llamada de solo lectura y revisa el registro"]
+            ]
+          }
+        },
+        {
+          "heading": "La aprobación de comandos en la práctica",
+          "paragraphs": [
+            "La versión revisada del cliente documenta un modo de confianza parcial predeterminado. En ese modo, acciones como escribir archivos o ejecutar comandos pueden pedir confirmación. La aprobación sirve para inspeccionar la operación real, no es un trámite para despachar rápido.",
+            "Lee el comando, sus argumentos y el directorio de trabajo. Una línea corta también puede borrar archivos, subir una rama, instalar un paquete o enviar datos a un servicio remoto. Si no está claro, rechaza y pide al asistente que explique el efecto y la reversión en lenguaje llano antes de reintentar.",
+            "La fatiga de aprobación es un riesgo real. Una ejecución larga con decenas de avisos invita a pulsar sin leer. Divide el trabajo: pide un plan breve, aprueba los pasos de solo lectura, revisa la primera escritura y continúa. Detente si cambia el alcance. Cerrar la terminal no demuestra que el proceso terminó; confírmalo antes de otra ejecución."
+          ],
+          "bullets": [
+            "Aprueba una acción cada vez mientras aprendes la tarea.",
+            "Rechaza cualquier comando que necesite credenciales que no pensabas usar.",
+            "Confirma que los procesos en segundo plano terminaron antes de reintentar."
+          ]
+        },
+        {
+          "heading": "Lista de seguridad para herramientas MCP",
+          "paragraphs": [
+            "Un conector de equipo lo configura un administrador y puede usar sin autorización, autorización centralizada o autorización independiente. Un conector personal o una herramienta local la añade el miembro y puede ejecutar un comando en ese equipo. En ambos casos, una prueba de conexión correcta demuestra alcance y descubrimiento de herramientas, no permiso para toda operación o dato.",
+            "El backend revisado bloquea redirecciones automáticas, comprueba el destino resuelto y aplica las reglas de red privada configuradas. Esas reglas cambian entre versiones, así que confirma la revisión desplegada con el operador en lugar de suponer que una dirección privada funciona. Guarda las credenciales en sus campos y usa HTTPS al enviar credenciales o datos sensibles."
+          ],
+          "table": {
+            "caption": "Comprobaciones MCP antes de una tarea real",
+            "headers": ["Comprobación", "Por qué importa", "Evidencia que guardar"],
+            "rows": [
+              ["Dirección del servicio", "Una API de modelo no es un endpoint MCP", "URL del proveedor y prueba de conexión correcta"],
+              ["Alcance de la credencial", "Un token amplio alcanza más datos de los necesarios", "Titular, alcance y fecha de rotación"],
+              ["Herramientas activas", "La autorización sola no activa el conector", "Tarjeta del conector y número de herramientas"],
+              ["Destino", "Las redes privadas y de uso especial siguen una política", "Confirmación del operador y registro del servicio"],
+              ["Primera llamada", "Una llamada de solo lectura revela accesos sin riesgo", "Petición, respuesta y revisor"]
+            ]
+          }
+        },
+        {
+          "heading": "Diagnóstico y preguntas frecuentes",
+          "paragraphs": [
+            "Empieza por la capa que falló. Un modelo ausente, un conector desactivado, un comando rechazado y una dirección privada inaccesible tienen arreglos distintos. Anota el error exacto, la cuenta, el espacio y la hora; acorta la investigación y evita compartir una credencial.",
+            "La tabla recoge las primeras comprobaciones que resuelven la mayoría de los casos en la documentación revisada. Si hace falta un cambio en el servidor, pídelo al operador; un miembro no amplía un rango de red ni obtiene un recurso de equipo editando una URL."
+          ],
+          "table": {
+            "caption": "Síntomas habituales y primeras comprobaciones",
+            "headers": ["Síntoma", "Primera comprobación", "Cuándo escalar"],
+            "rows": [
+              ["No aparece el modelo", "Pertenencia al equipo y autorización del recurso", "El miembro está autorizado y sigue sin verlo"],
+              ["Falla la prueba de conexión", "Dirección, modo de autorización y credenciales", "El servicio responde pero el backend lo rechaza"],
+              ["Falta una herramienta", "Conector activo y herramienta seleccionada", "La tarjeta la muestra pero las llamadas fallan"],
+              ["Se rechazó un comando", "Archivos, argumentos y destino de la acción", "La misma acción segura se rechaza repetidamente"],
+              ["Falla una dirección privada", "Revisión desplegada y rangos permitidos", "El operador confirma el rango y sigue fallando"]
+            ]
+          },
+          "bullets": [
+            "P: ¿Puedo apuntar el proyecto a toda mi carpeta personal? R: Puede funcionar, pero elimina el límite principal; usa una carpeta dedicada.",
+            "P: ¿Basta con que la prueba de conexión esté en verde? R: No. Confirma alcance y descubrimiento, no permiso para toda operación.",
+            "P: ¿Conviene desactivar las aprobaciones para ahorrar tiempo? R: No en trabajo desconocido; reduce la tarea y mantén la aprobación hasta que los pasos sean previsibles.",
+            "P: ¿Quién cambia una regla de red privada? R: El operador del servidor; es un ajuste del backend, no la URL del conector."
+          ]
+        },
+        {
+          "heading": "Secuencia de puesta en marcha segura",
+          "paragraphs": [
+            "Empieza con una carpeta que solo contenga datos sintéticos o aprobados. Conecta un modelo y un conector, ejecuta una tarea de solo lectura y contrasta la salida con la fuente. Después añade una escritura con la aprobación activa; solo entonces considera una ejecución más larga.",
+            "Anota la carpeta, el ID del modelo, el conector, el titular de la credencial y las decisiones de aprobación. Cuando cambie una versión, repite la prueba pequeña antes de confiar en el flujo anterior. Este registro es más útil que prometer que la configuración es segura."
+          ],
+          "bullets": [
+            "Primero solo lectura, luego una escritura y al final automatización.",
+            "Revisa el contenido de la carpeta después de cada ejecución.",
+            "Vuelve a probar tras un cambio de cliente, conector o política."
+          ]
+        }
+      ]
+    },
+    "reviewed": "2026-12-08"
+  },
+  {
+    "slug": "choosing-models-for-code-and-documents",
+    "category": "Model selection",
+    "docGroup": "models",
+    "readMinutes": 10,
+    "relatedModels": ["claude", "gemini", "openai-gpt", "qwen", "llama"],
+    "relatedTools": ["cursor", "github-copilot", "notebooklm", "ollama"],
+    "relatedSlugs": ["choosing-an-ai-model", "models-and-mcp", "use-a-knowledge-base", "workspace-permissions-and-mcp-safety"],
+    "sourceUrls": [
+      "https://developers.openai.com/api/docs/models",
+      "https://aistudio.google.com/docs/models",
+      "https://work.docs.baizhi.cloud/",
+      "https://github.com/chaitin/MonkeyCode/pull/1507"
+    ],
+    "en": {
+      "title": "Choosing model families for code, long documents, and multi-step workflows",
+      "description": "Test model families and access routes against three small, verifiable tasks: code refactoring, long documents, and tool-driven automation.",
+      "sections": [
+        {
+          "heading": "The short answer",
+          "paragraphs": [
+            "There is no single best family for code, documents, and automation. Start from the work: a refactor needs a reviewable diff and tests; a long document needs source fidelity and section-level coverage; a multi-step task needs tool permissions and a stop condition. Choose two candidate families, run the same small task on both, and keep the one that finishes with less correction.",
+            "Separate the family from the route. A hosted API, a chat application, and an open-weight checkpoint can expose different versions, context limits, tools, and data policies. Record the exact model ID and service. The profiles on this site describe families and link their official sources; they are starting points, not benchmark scores."
+          ],
+          "bullets": [
+            "Write one acceptance check per scenario before comparing models.",
+            "Test the exact endpoint or checkpoint you plan to use.",
+            "Prefer the cheaper route only after it passes the same checks."
+          ]
+        },
+        {
+          "heading": "Match the task to a starting family",
+          "paragraphs": [
+            "The table maps common work to families whose reviewed profiles list relevant strengths. It is a shortlist for testing, not a ranking. A family can appear in more than one row because the exact release and configuration matter more than the brand.",
+            "For code, the tool around the model often decides the result: repository context, diff review, and test execution. For documents, the retrieval layer and citation behavior matter as much as the model. For automation, the connector and its permissions decide what can actually happen."
+          ],
+          "table": {
+            "caption": "Starting points for three common workloads",
+            "headers": ["Workload", "Families to test first", "What the profile highlights", "Acceptance check"],
+            "rows": [
+              ["Code refactor", "Claude, GLM, Kimi", "Reviewing a change against stated behavior; coding and tool tasks", "A small diff, tests pass, no unrelated edits"],
+              ["Long documents", "Gemini, Claude, OpenAI GPT", "Reasoning over supplied material; structured writing; extraction", "Every section covered, quotes traceable"],
+              ["Multi-step automation", "OpenAI GPT, Claude, GLM, Grok", "Tool-connected work; defined external tools; hosted tool experiments", "Stop condition met, actions logged"],
+              ["Multilingual documents", "Qwen, Mistral, Gemini", "Multilingual drafting; extraction and summarization; multimodal input", "Native review of each language"],
+              ["Self-managed inference", "Llama, Qwen, DeepSeek, Mistral", "Open weights and self-deployment paths", "Hardware, licence, and quality checked"]
+            ]
+          }
+        },
+        {
+          "heading": "Refactoring code: judge the diff, not the explanation",
+          "paragraphs": [
+            "Give the assistant the current behavior, the expected behavior, and a reproduction. Ask for the smallest change that satisfies the tests, and require it to name the files it will touch before editing. A confident explanation is not evidence that the code works.",
+            "Run the relevant tests yourself and read the diff. Look for unrelated formatting, silent fallbacks, weakened assertions, and new dependencies. If the model cannot run tests, ask for the exact commands and the expected result, then run them in a suitable environment.",
+            "Coding tools such as Cursor and GitHub Copilot add editor and repository context, but the review standard does not change. Keep generated changes reviewable, and check licence and security requirements before accepting a dependency. When a task spans many files, split it into phases with a commit or checkpoint between them."
+          ],
+          "bullets": [
+            "State the behavior that must not change.",
+            "Require a test or a reproducible check for the fix.",
+            "Reject diffs that touch files outside the agreed scope."
+          ]
+        },
+        {
+          "heading": "Long documents: coverage, citations, and loss",
+          "paragraphs": [
+            "Long inputs fail in quiet ways: a middle section is skipped, a table is flattened, or a number loses its unit. Ask for a section-by-section outline first, with the heading or page range for each part, and check that every part is represented before requesting prose.",
+            "Require quotes or anchors for claims that matter, then open the source and confirm the quote. A summary that reads well but cannot be traced is not ready for a decision. For a set of sources, a tool such as Gemini Notebook (NotebookLM) can keep questions tied to the supplied material; the same rule applies: verify the cited passage.",
+            "Context limits are route-specific. A long-context endpoint may accept more text, but recall and cost still need testing. Chunking with overlap and a running outline often beats one oversized prompt, especially when the document has tables, footnotes, or numbered clauses."
+          ],
+          "bullets": [
+            "Ask for a coverage table before the summary.",
+            "Check numbers, units, dates, and names against the source.",
+            "Keep the original file and the prompt version with the output."
+          ]
+        },
+        {
+          "heading": "Multi-step automation: permissions and stop conditions",
+          "paragraphs": [
+            "Automation multiplies both useful work and mistakes. Define the goal, the allowed tools, the data each tool may touch, and the condition that stops the run. A task that can write files, call an API, or drive a browser needs a narrower boundary than a conversation that only drafts text.",
+            "Use least-privilege credentials and a dedicated working folder. Test the read path first, then one write, then the full sequence. Log the tool calls and compare them with the plan; an action that was not in the plan is a reason to stop, not a detail to ignore.",
+            "Model choice matters less than the harness. A family with strong tool use can still fail if the connector is disabled, the credential is too narrow, or the approval prompt is dismissed without reading. Review the permission layers in the companion guide before adding autonomy."
+          ],
+          "bullets": [
+            "Write a stop condition and a maximum number of steps.",
+            "Keep a read-only test for every connector.",
+            "Review the log after the first complete run."
+          ]
+        },
+        {
+          "heading": "A 30-minute evaluation you can repeat",
+          "paragraphs": [
+            "Use three small tasks: one refactor with tests, one document section with a traceable claim, and one two-step tool action. Run them on two candidate routes with the same prompts and materials. Score completion, corrections, and time to a usable result.",
+            "Keep the failures. A model that produces one impressive demo but needs repeated repair is a poor fit for recurring work. Record the exact model ID, provider, date, settings, and limits so the comparison can be repeated after a release change."
+          ],
+          "table": {
+            "caption": "A repeatable three-task evaluation",
+            "headers": ["Step", "What to do", "Pass criterion"],
+            "rows": [
+              ["1. Refactor", "Fix one small bug with a test", "Tests pass and the diff stays in scope"],
+              ["2. Document", "Summarize a section with quotes", "Coverage is complete and quotes match"],
+              ["3. Automation", "Run a read-only tool call, then one write", "Both steps are logged and stop as planned"],
+              ["4. Compare", "Repeat on the second route", "Same inputs yield a defensible choice"],
+              ["5. Record", "Write the decision and limits", "Another person can repeat the test"]
+            ]
+          }
+        },
+        {
+          "heading": "FAQ and the decision record",
+          "paragraphs": [
+            "A decision record can be short: workload, candidates, exact model IDs, test cases, results, cost observations, and the conditions that would trigger a new review. It prevents a team from re-litigating a choice from memory and makes a version change visible.",
+            "Revisit the choice when the model, endpoint, price, connector, or task changes. A new release is not automatically better for your work, and a cheaper route is not automatically worse. The site's family profiles and comparison table are the starting point; your own checked task is the evidence."
+          ],
+          "bullets": [
+            "Q: Is a larger context window always better? A: No; test recall and cost on your document, not the advertised limit.",
+            "Q: Can I compare a chat app with an API? A: Only if you test the same task and record the route; features differ.",
+            "Q: Should I use one model for everything? A: Usually not; code, documents, and automation stress different abilities.",
+            "Q: When should I choose open weights? A: When control, data location, or adaptation outweigh hardware and maintenance work."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "代码重构、长文档归纳与多步自动化：模型选型指南",
+      "description": "用同一组小任务比较模型家族与使用入口，为代码、长文档和多步工具流程做出可复核的选型。",
+      "sections": [
+        {
+          "heading": "先给结论",
+          "paragraphs": [
+            "代码、文档和自动化没有唯一最佳模型家族。应从工作本身出发：重构需要可审阅的差异和测试；长文档需要来源忠实和章节覆盖；多步任务需要工具权限和停止条件。选出两个候选家族，用同一项小任务分别运行，保留返工更少的那个。",
+            "把模型家族与使用入口分开。托管 API、聊天应用和开放权重检查点可能提供不同版本、上下文上限、工具和数据政策。记录准确的模型标识和服务。本站的家族介绍说明特点并链接官方来源，是测试起点，不是跑分排名。"
+          ],
+          "bullets": [
+            "比较前，为每个场景写一条验收标准。",
+            "测试你实际要用的端点或检查点。",
+            "较便宜的路线也要先通过同样的检查。"
+          ]
+        },
+        {
+          "heading": "把任务对应到起始家族",
+          "paragraphs": [
+            "下表把常见工作对应到已复核资料中列出相关能力的家族，是测试候选清单，不是排名。同一家族可能出现在多行，因为具体版本和配置比品牌更重要。",
+            "代码任务中，模型周围的工具往往决定结果：仓库上下文、差异审阅和测试执行。文档任务中，检索层和引用行为与模型同样重要。自动化任务中，连接器及其权限决定实际能做什么。"
+          ],
+          "table": {
+            "caption": "三类常见工作的测试起点",
+            "headers": ["工作类型", "优先测试的家族", "站内资料强调的能力", "验收检查"],
+            "rows": [
+              ["代码重构", "Claude、GLM、Kimi 等家族", "按既定行为审阅改动；编程与工具任务", "差异小、测试通过、无无关修改"],
+              ["长文档", "Gemini、Claude、OpenAI GPT 等家族", "基于所给材料推理；结构化写作；信息提取", "章节齐全、引文可追溯"],
+              ["多步自动化", "OpenAI GPT、Claude、GLM、Grok 等家族", "连接工具的工作；受控外部工具；托管工具实验", "达到停止条件、动作有记录"],
+              ["多语言文档", "Qwen、Mistral、Gemini 等家族", "多语言写作；提取与摘要；多模态输入", "每种语言都经母语复核"],
+              ["自管推理", "Llama、Qwen、DeepSeek、Mistral 等家族", "开放权重与自部署路径", "硬件、许可和质量均已核查"]
+            ]
+          }
+        },
+        {
+          "heading": "重构代码：看差异，不看解释",
+          "paragraphs": [
+            "向助手说明当前行为、预期行为和复现方法。要求给出满足测试的最小修改，并在编辑前说明会改动哪些文件。解释得再自信，也不能证明代码可用。",
+            "自己运行相关测试并阅读差异。留意无关的格式改动、静默回退、被削弱的断言和新增依赖。如果模型不能运行测试，就让它给出准确命令和预期结果，再在合适环境中执行。",
+            "Cursor 和 GitHub Copilot 等编程工具提供编辑器和仓库上下文，但审阅标准不变。让生成的修改便于检查，接受依赖前核对许可证和安全要求。任务跨多个文件时，拆成阶段，并在阶段之间提交或留存检查点。"
+          ],
+          "bullets": [
+            "写明哪些行为不能改变。",
+            "修复必须附带测试或可复现的检查。",
+            "拒绝改动约定范围之外文件的差异。"
+          ]
+        },
+        {
+          "heading": "长文档：覆盖、引用与信息损失",
+          "paragraphs": [
+            "长输入容易悄悄出错：中间章节被跳过、表格被压平、数字丢了单位。先要求按章节列出大纲，并为每部分标出标题或页码范围；确认每部分都有对应内容后，再要求成文。",
+            "重要结论要附引文或定位，再打开来源核对。读起来顺畅却无法追溯的摘要，不适合作为决策依据。处理一组来源时，Gemini Notebook（NotebookLM）等工具可以把问题限定在已给材料内；规则相同：核对被引用的段落。",
+            "上下文上限因入口而异。长上下文端点可以接收更多文本，但召回效果和成本仍需测试。带重叠的分块加滚动大纲，通常优于一个过大的提示词，尤其当文档包含表格、脚注或编号条款时。"
+          ],
+          "bullets": [
+            "先要覆盖表，再要摘要。",
+            "对照来源检查数字、单位、日期和名称。",
+            "把原始文件、提示词版本和输出一起保存。"
+          ]
+        },
+        {
+          "heading": "多步自动化：权限与停止条件",
+          "paragraphs": [
+            "自动化会同时放大有效工作和错误。先定义目标、允许使用的工具、每个工具可接触的数据，以及结束运行的条件。能写文件、调用 API 或操作浏览器的任务，需要比只起草文字的对话更窄的边界。",
+            "使用最小权限凭证和专用工作目录。先测试读取路径，再加一次写入，最后跑完整流程。记录工具调用并与计划对照；计划之外的动作应当中止，而不是忽略。",
+            "模型选择不如执行框架重要。工具能力强的家族，也可能因为连接器未启用、凭证范围过窄，或审批提示未被阅读而失败。增加自主性前，先阅读配套指南中的权限分层。"
+          ],
+          "bullets": [
+            "写下停止条件和最大步数。",
+            "为每个连接器保留只读测试。",
+            "首次完整运行后检查日志。"
+          ]
+        },
+        {
+          "heading": "30 分钟可重复评估",
+          "paragraphs": [
+            "准备三项小任务：一个带测试的重构、一段带可追溯结论的文档、一项两步工具操作。用相同提示词和材料在两个候选入口上运行，记录完成度、返工量和得到可用结果所需时间。",
+            "保留失败案例。某个模型只做一次漂亮演示、却需要反复修补，就不适合重复性工作。记录准确模型标识、服务商、日期、设置和限制，以便版本变化后重复比较。"
+          ],
+          "table": {
+            "caption": "可重复的三任务评估",
+            "headers": ["步骤", "做什么", "通过标准"],
+            "rows": [
+              ["1. 重构", "带测试修复一个小缺陷", "测试通过且差异不越界"],
+              ["2. 文档", "用引文总结一个章节", "覆盖完整且引文一致"],
+              ["3. 自动化", "先只读调用工具，再执行一次写入", "两步均有记录并按计划停止"],
+              ["4. 比较", "在第二个入口重复", "相同输入得出有依据的选择"],
+              ["5. 记录", "写下决定与限制", "其他人可以复现测试"]
+            ]
+          }
+        },
+        {
+          "heading": "常见问题与决策记录",
+          "paragraphs": [
+            "决策记录可以很短：工作类型、候选、准确模型标识、测试用例、结果、成本观察，以及触发重新评估的条件。它能避免团队凭记忆反复争论，也让版本变化清晰可见。",
+            "模型、端点、价格、连接器或任务变化时，重新检查选择。新版本不一定更适合你的工作，更便宜的路线也不一定更差。本站的家族介绍和对比表是起点；经过检查的自有任务是证据。"
+          ],
+          "bullets": [
+            "问：上下文窗口越大越好吗？答：不一定；要用自己的文档测试召回和成本，而不是只看标称上限。",
+            "问：聊天应用和 API 可以一起比较吗？答：只有在相同任务下测试并记录入口时才可以，功能并不相同。",
+            "问：所有工作都用同一个模型吗？答：通常不必；代码、文档和自动化考验的能力不同。",
+            "问：什么时候选开放权重？答：当控制权、数据位置或可改造性比硬件和维护成本更重要时。"
+          ]
+        }
+      ]
+    },
+    "es": {
+      "title": "Elegir familias de modelos para código, documentos largos y flujos multi paso",
+      "description": "Compara familias y vías de acceso con tres tareas pequeñas y verificables para código, documentos y automatización.",
+      "sections": [
+        {
+          "heading": "La respuesta breve",
+          "paragraphs": [
+            "No hay una familia mejor para código, documentos y automatización a la vez. Empieza por el trabajo: una refactorización necesita un diff revisable y pruebas; un documento largo exige fidelidad a la fuente y cobertura por secciones; una tarea multi paso requiere permisos de herramientas y una condición de parada. Elige dos familias candidatas, ejecuta la misma tarea pequeña en ambas y conserva la que necesite menos correcciones.",
+            "Separa la familia de la vía de acceso. Una API alojada, una aplicación de chat y un checkpoint de pesos abiertos pueden ofrecer versiones, límites de contexto, herramientas y políticas distintas. Registra el identificador exacto y el servicio. Los perfiles del sitio describen familias y enlazan fuentes oficiales; son puntos de partida, no puntuaciones de referencia."
+          ],
+          "bullets": [
+            "Escribe un criterio de aceptación por escenario antes de comparar.",
+            "Prueba el endpoint o checkpoint exacto que vas a usar.",
+            "Elige la vía más barata solo después de que supere las mismas pruebas."
+          ]
+        },
+        {
+          "heading": "Relaciona la tarea con una familia inicial",
+          "paragraphs": [
+            "La tabla asigna trabajos habituales a familias cuyos perfiles revisados mencionan capacidades relevantes. Es una lista para probar, no una clasificación. Una familia puede aparecer en varias filas porque la versión y la configuración importan más que la marca.",
+            "En código, la herramienta que rodea al modelo suele decidir el resultado: contexto del repositorio, revisión del diff y ejecución de pruebas. En documentos, la capa de recuperación y el comportamiento de las citas importan tanto como el modelo. En automatización, el conector y sus permisos determinan lo que puede ocurrir."
+          ],
+          "table": {
+            "caption": "Puntos de partida para tres cargas habituales",
+            "headers": ["Trabajo", "Familias para probar", "Qué destaca el perfil", "Criterio de aceptación"],
+            "rows": [
+              ["Refactorizar código", "Claude, GLM y Kimi", "Revisar un cambio según el comportamiento; código y herramientas", "Diff pequeño, pruebas correctas, sin cambios ajenos"],
+              ["Documentos largos", "Gemini, Claude y OpenAI GPT", "Razonar con el material aportado; escritura estructurada; extracción", "Todas las secciones cubiertas y citas verificables"],
+              ["Automatización multi paso", "OpenAI GPT, Claude, GLM y Grok", "Trabajo con herramientas; herramientas externas definidas; experimentos alojados", "Condición de parada cumplida y acciones registradas"],
+              ["Documentos multilingües", "Qwen, Mistral y Gemini", "Redacción multilingüe; extracción y resumen; entrada multimodal", "Revisión nativa en cada idioma"],
+              ["Inferencia autogestionada", "Llama, Qwen, DeepSeek y Mistral", "Pesos abiertos y despliegue propio", "Hardware, licencia y calidad comprobados"]
+            ]
+          }
+        },
+        {
+          "heading": "Refactorizar: juzga el diff, no la explicación",
+          "paragraphs": [
+            "Explica el comportamiento actual, el esperado y la reproducción. Pide el cambio más pequeño que satisfaga las pruebas y exige saber qué archivos tocará antes de editar. Una explicación segura no demuestra que el código funcione.",
+            "Ejecuta las pruebas y lee el diff. Busca formato ajeno, fallbacks silenciosos, aserciones debilitadas y dependencias nuevas. Si el modelo no puede ejecutar pruebas, pide los comandos exactos y el resultado esperado, y ejecútalos en un entorno adecuado.",
+            "Cursor y GitHub Copilot aportan contexto del editor y del repositorio, pero el criterio de revisión no cambia. Mantén los cambios revisables y comprueba licencias y seguridad antes de aceptar una dependencia. Si la tarea abarca muchos archivos, divídela en fases con un commit o punto de control entre ellas."
+          ],
+          "bullets": [
+            "Indica qué comportamiento no debe cambiar.",
+            "Exige una prueba o comprobación reproducible para el arreglo.",
+            "Rechaza diffs que toquen archivos fuera del alcance acordado."
+          ]
+        },
+        {
+          "heading": "Documentos largos: cobertura, citas y pérdida",
+          "paragraphs": [
+            "Las entradas largas fallan en silencio: se omite una sección intermedia, se aplana una tabla o un número pierde su unidad. Pide primero un esquema por secciones, con el título o el rango de páginas de cada parte, y comprueba que todas estén representadas antes de pedir el texto.",
+            "Exige citas o anclas para las afirmaciones importantes y abre la fuente para confirmarlas. Un resumen fluido que no se puede rastrear no sirve para decidir. Para un conjunto de fuentes, Gemini Notebook (NotebookLM) puede mantener las preguntas ligadas al material aportado; la regla es la misma: verifica el pasaje citado.",
+            "Los límites de contexto dependen de la vía. Un endpoint de contexto largo acepta más texto, pero la recuperación y el coste siguen necesitando pruebas. Dividir con solapamiento y un esquema acumulativo suele superar a un único mensaje enorme, sobre todo con tablas, notas o cláusulas numeradas."
+          ],
+          "bullets": [
+            "Pide una tabla de cobertura antes del resumen.",
+            "Contrasta cifras, unidades, fechas y nombres con la fuente.",
+            "Guarda el archivo original y la versión del mensaje junto al resultado."
+          ]
+        },
+        {
+          "heading": "Automatización multi paso: permisos y paradas",
+          "paragraphs": [
+            "La automatización multiplica el trabajo útil y los errores. Define el objetivo, las herramientas permitidas, los datos que cada una puede tocar y la condición que detiene la ejecución. Una tarea que escribe archivos, llama a una API o controla un navegador necesita un límite más estrecho que una conversación que solo redacta.",
+            "Usa credenciales de mínimo privilegio y una carpeta dedicada. Prueba primero la lectura, luego una escritura y después la secuencia completa. Registra las llamadas y compáralas con el plan; una acción que no estaba prevista es motivo para detenerse, no un detalle que ignorar.",
+            "La familia importa menos que el entorno de ejecución. Una familia buena con herramientas puede fallar si el conector está desactivado, la credencial es demasiado limitada o se descarta el aviso de aprobación sin leerlo. Revisa las capas de permiso en la guía complementaria antes de añadir autonomía."
+          ],
+          "bullets": [
+            "Escribe una condición de parada y un número máximo de pasos.",
+            "Mantén una prueba de solo lectura para cada conector.",
+            "Revisa el registro tras la primera ejecución completa."
+          ]
+        },
+        {
+          "heading": "Una evaluación de 30 minutos que puedes repetir",
+          "paragraphs": [
+            "Usa tres tareas pequeñas: una refactorización con pruebas, una sección de documento con una afirmación rastreable y una acción de herramienta en dos pasos. Ejecútalas en dos vías candidatas con los mismos mensajes y materiales. Puntúa la finalización, las correcciones y el tiempo hasta un resultado útil.",
+            "Conserva los fallos. Un modelo que ofrece una demostración vistosa pero exige reparaciones repetidas no encaja en trabajo recurrente. Anota el identificador exacto, el proveedor, la fecha, la configuración y los límites para repetir la comparación tras un cambio de versión."
+          ],
+          "table": {
+            "caption": "Evaluación repetible de tres tareas",
+            "headers": ["Paso", "Qué hacer", "Criterio de superación"],
+            "rows": [
+              ["1. Refactorizar", "Corrige un fallo pequeño con una prueba", "Las pruebas pasan y el diff no se sale del alcance"],
+              ["2. Documento", "Resume una sección con citas", "La cobertura es completa y las citas coinciden"],
+              ["3. Automatización", "Haz una llamada de solo lectura y luego una escritura", "Ambos pasos quedan registrados y paran según el plan"],
+              ["4. Comparar", "Repite en la segunda vía", "Las mismas entradas producen una elección defendible"],
+              ["5. Registrar", "Escribe la decisión y los límites", "Otra persona puede repetir la prueba"]
+            ]
+          }
+        },
+        {
+          "heading": "Preguntas frecuentes y registro de la decisión",
+          "paragraphs": [
+            "El registro puede ser breve: trabajo, candidatos, identificadores exactos, casos, resultados, observaciones de coste y condiciones que obligarían a revisar la elección. Evita que el equipo vuelva a discutir de memoria y hace visible un cambio de versión.",
+            "Revisa la elección cuando cambien el modelo, el endpoint, el precio, el conector o la tarea. Una versión nueva no es automáticamente mejor para tu trabajo y una vía más barata no es automáticamente peor. Los perfiles y la tabla comparativa son el punto de partida; tu tarea comprobada es la evidencia."
+          ],
+          "bullets": [
+            "P: ¿Un contexto más grande siempre es mejor? R: No; prueba recuperación y coste con tu documento, no solo el límite anunciado.",
+            "P: ¿Puedo comparar una app de chat con una API? R: Solo si pruebas la misma tarea y registras la vía; las funciones difieren.",
+            "P: ¿Conviene un solo modelo para todo? R: Normalmente no; código, documentos y automatización exigen capacidades distintas.",
+            "P: ¿Cuándo elegir pesos abiertos? R: Cuando el control, la ubicación de los datos o la adaptación pesan más que el hardware y el mantenimiento."
+          ]
+        }
+      ]
+    },
+    "reviewed": "2026-12-08"
   }
 ]
