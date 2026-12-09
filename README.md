@@ -84,12 +84,12 @@ Headless Chrome refuses to lay out narrower than 500 CSS pixels from the command
 
 ## Maintainer status
 
-Checked against `origin/main` on 2026-11-26.
+Checked against `origin/main` on 2026-12-09.
 
 - **Site:** an independent community guide for MonkeyAI (百智办公 in Chinese), plus a reviewed tool directory and sourced model-family profiles. English, simplified Chinese, and Spanish stay in parallel. It is not the product site and not a copy of a sister directory.
-- **`origin/main`:** `dd3792b5d1fed0b834192acaef5970821431bc9d` (merge of pull request #9, 2026-11-26). That merge is the client-choice and SEO/GEO pass.
-- **Production:** that merge is already on https://monkeyai.online/. The operator recorded the production publish as 2026-11-27. A fetch on 2026-11-26 17:56 UTC opened https://monkeyai.online/docs/choose-a-monkeyai-client/ and the page showed the guide reviewed 2026-11-26. Do not describe that content as waiting to be published.
-- **This branch:** `cursor/seo-geo-readme-20261127-0a1c`, pull request [#10](https://github.com/ct-jaryn/monkeyai-community/pull/10). It adds the knowledge-base guide and corrects server sizing and installer ports from official pages fetched on 2026-11-26. It is not production. Opening the pull request does not deploy it.
+- **`origin/main`:** `857f642ab333ba97bef6de273d80be7d88a8922c` (2026-12-09). It adds two workflow guides in all three languages: long documents and spreadsheets, and team collaboration with a reviewable audit trail. Each guide has seven sections, dated official sources, stop conditions, tables and an acceptance checklist.
+- **Production:** that commit is on https://monkeyai.online/. The production publish on 2026-12-09 recorded Worker version `7491142e-0eac-4400-a5ef-54a61ea9b64a`. The deploy read 640 asset files and uploaded 216 changed files; 221 were already present. A fetch with `Cache-Control: no-cache` returned 200 for the six localized guide URLs, `/sitemap.xml`, `/llms.txt`, `/llms-full.txt` and `/api/docs.json`, and each carried the new slugs and the 2026-12-09 review date.
+- **Checks:** `npm run build` produced 198 localized pages plus the 404, sitemap and robots files. `npm run check` passed with 0 issues: 199 HTML files, 198 indexable routes, 35 guides, 14,765 internal links and a 61 KB search index. The three `/docs/` index pages gzip to 17,520, 19,025 and 17,901 bytes, under the 22,528-byte budget. `npm run check:browser` ran 623 checks with one failure, `search: Back returns to y=0 instead of 600`, on Chrome 158.0.8127.108. `public/app.js`, the styles and `/tools/` were unchanged in this commit, so the new guides do not explain that failure; it remains an open browser-check issue for a separate fix.
 - **Left untouched:** pull request #2 (`pranshuchittora:add-agent-qa-20261110`) and the zone Redirect Rules. Redirects for http to https and www to the apex stay in Cloudflare (Rules > Redirect Rules). This repository does not contain that rule; `worker.js` only keeps a fallback.
 
 ## Deployment
