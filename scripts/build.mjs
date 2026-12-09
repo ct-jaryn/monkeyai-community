@@ -39,7 +39,7 @@ if(process.env.GOOGLE_SITE_VERIFICATION)config.googleSiteVerification=process.en
 if(process.env.BING_SITE_VERIFICATION)config.bingSiteVerification=process.env.BING_SITE_VERIFICATION;
 if(!/^G-[A-Z0-9]+$/.test(config.googleAnalyticsId||''))throw new Error('site.config.json googleAnalyticsId must be a GA4 measurement ID');
 const tools=JSON.parse(fs.readFileSync('src/data/tools.json','utf8'));
-const guides=['guides.json','model-selection-guide.json','docs-install.json','docs-model-integration.json','docs-mcp-faq.json','docs-client-usage.json','docs-scenarios.json'].flatMap(file=>JSON.parse(fs.readFileSync(`src/data/${file}`,'utf8')));
+const guides=['guides.json','model-selection-guide.json','docs-install.json','docs-model-integration.json','docs-mcp-faq.json','docs-client-usage.json','docs-scenarios.json','docs-workflows.json'].flatMap(file=>JSON.parse(fs.readFileSync(`src/data/${file}`,'utf8')));
 const models=[...JSON.parse(fs.readFileSync('src/data/models-core.json','utf8')),...JSON.parse(fs.readFileSync('src/data/models-extended.json','utf8'))];
 const logos=JSON.parse(fs.readFileSync('src/data/logos.json','utf8'));
 const out='dist'; fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});fs.cpSync('public',out,{recursive:true});

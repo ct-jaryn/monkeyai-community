@@ -1,0 +1,830 @@
+[
+  {
+    "slug": "long-documents-and-spreadsheets",
+    "category": "Workflows",
+    "docGroup": "learn",
+    "reviewed": "2026-12-09",
+    "readMinutes": 12,
+    "relatedSlugs": [
+      "choosing-models-for-code-and-documents",
+      "use-a-knowledge-base",
+      "scenario-report-ppt",
+      "scenario-data-reconciliation"
+    ],
+    "sourceUrls": [
+      "https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658",
+      "https://work.docs.baizhi.cloud/node/01a1f6ec-ffc8-7c1b-a91e-48f59f53341c",
+      "https://work.docs.baizhi.cloud/node/01a1538a-9693-781f-b134-97e7625ddbcd",
+      "https://work.docs.baizhi.cloud/node/01a216b9-eec1-7d42-a924-410c28f56aaf",
+      "https://github.com/chaitin/MonkeyCode/blob/main/README.md"
+    ],
+    "en": {
+      "title": "Long documents and spreadsheets: a review-first workflow",
+      "description": "Split long sources, extract tables into records, and reconcile every number before anyone signs off.",
+      "sections": [
+        {
+          "heading": "The short answer",
+          "paragraphs": [
+            "For a long document or a dense table, one oversized prompt is the least reliable option. Run five passes instead: inventory the source, split it on its own headings or pages, extract tables into records, reconcile every number, and let a person sign off. Each pass leaves an artefact you can check, so a gap is found before the deliverable is sent.",
+            "Do the work in a normal task inside a project folder, reference only material that task may read, and keep the original file beside the output. A knowledge base suits questions repeated over a stable document set, but its files must finish learning before a chat can retrieve them. The official pages linked below were checked on 2026-12-09; context size and supported file types still depend on your deployment and model route."
+          ],
+          "bullets": [
+            "Ask for a coverage table before asking for prose.",
+            "Keep the source, the prompt and the exported result together.",
+            "Recompute totals yourself instead of trusting the model's arithmetic."
+          ]
+        },
+        {
+          "heading": "Choose the route before you split the file",
+          "paragraphs": [
+            "Three routes cover most document work. A one-off task in a project fits a single report or a single reconciliation. A knowledge base fits repeated questions over a stable set of documents. A spreadsheet export fits rows that must be filtered, joined or recalculated after the model has extracted them.",
+            "The routes preserve different things. A project task reads files placed in its working folder, and an @ reference does not reach outside it. A knowledge base is a separate collection that must be learned before retrieval. A table pasted into chat loses cell structure unless you ask for a structured record with a fixed column order."
+          ],
+          "table": {
+            "caption": "Routes for long documents and tables",
+            "headers": ["Route", "Good for", "What to keep", "Check before scaling"],
+            "rows": [
+              ["Project task", "One report, deck or reconciliation", "Source file, working folder, prompt version", "The task lists every section it read"],
+              ["Knowledge base", "Repeated questions over a stable document set", "Base name, document list, learning status", "A test question returns the right passage"],
+              ["Spreadsheet export", "Rows that must be filtered or recalculated", "CSV or XLSX file, column order, units", "Totals recompute and row counts match"]
+            ]
+          },
+          "bullets": [
+            "Do not mix a one-off task and a long-lived knowledge base in the same review.",
+            "Put the file where the task can read it before you write the prompt.",
+            "Record the exact model and route; changing either can change coverage."
+          ]
+        },
+        {
+          "heading": "Split on the document's own structure",
+          "paragraphs": [
+            "Use headings, page numbers, clause numbers or table captions as anchors. Ask for an inventory first: every section, its page or heading, and whether it contains a table, footnote or appendix. That inventory becomes the coverage table you check at the end.",
+            "When the source exceeds a comfortable input, split with overlap and a running outline. Do not cut through a table, or between a heading and its first paragraph. Keep a stable identifier for each chunk, such as section number plus page range, so a later claim can be traced back.",
+            "Scanned files need an OCR pass before analysis. Reflowed HTML may lose page numbers, so anchor on headings instead. Do not let the model silently clean up numbering or merge clauses; those are content decisions, not formatting."
+          ],
+          "bullets": [
+            "Use one chunk per section, or per page range inside a long section.",
+            "Overlap by a paragraph, not by an arbitrary character count.",
+            "Reject an outline that omits an appendix, a footnote or a table."
+          ]
+        },
+        {
+          "heading": "Turn tables into records, not paragraphs",
+          "paragraphs": [
+            "A table is a set of records with types: text, number, date, currency and percentage. Ask for one row per record, a fixed column order, and units in the header. Keep the source row key; do not let the model invent one.",
+            "Treat merged cells, footnotes and totals as separate annotations. A merged header often hides two levels, and a footnote can change what a value means. If the model flattens them, the output looks tidy and is wrong.",
+            "Export to CSV or XLSX only after the column contract is agreed. Then compare row counts, distinct keys and a sample of cells with the source. A formula written by the model is a proposal until a person has tested it."
+          ],
+          "table": {
+            "caption": "Table extraction failures and recovery",
+            "headers": ["Failure", "What it looks like", "Recovery"],
+            "rows": [
+              ["Flattened merged header", "Two meanings collapse into one column name", "Re-extract with the header hierarchy written out"],
+              ["Lost units", "A number appears without a currency or percent sign", "Move units into the column header and recheck"],
+              ["Invented total", "The total does not equal the rows", "Recompute the total outside the model"],
+              ["Truncated rows", "The row count is lower than the source", "Split the table and restart from the last verified key"]
+            ]
+          },
+          "bullets": [
+            "Agree the column contract before extraction.",
+            "Keep a source row number or key for every record.",
+            "Verify row count, key uniqueness and totals."
+          ]
+        },
+        {
+          "heading": "Reconcile numbers and formulas",
+          "paragraphs": [
+            "Every number in the deliverable needs a route back to a cell or a clause. Build a small reconciliation sheet with the source value, output value, difference, unit and checker. It is faster than rereading the whole document and catches the errors that matter.",
+            "Recalculate totals, percentages and currency conversions outside the model. If a spreadsheet is the deliverable, open it in the target application and check formulas, number formats and date locales. A CSV opened under another locale can turn 1,234.56 into text or reinterpret a date.",
+            "Keep formulas visible and versioned. A model may suggest a formula; a person should test it on blank rows, zero, negative values and duplicates before the file is sent."
+          ],
+          "bullets": [
+            "Recompute every total and percentage independently.",
+            "Check date order and decimal separators for the target locale.",
+            "Test formulas on blank, zero, negative and duplicate rows."
+          ]
+        },
+        {
+          "heading": "Failure fallback and stop conditions",
+          "paragraphs": [
+            "Stop when the coverage table has a gap, the row count changes without explanation, a unit disappears, or the model cannot point to the source cell. Do not ask for a longer answer; return to the last verified chunk and narrow the task.",
+            "If the route runs out of context or starts truncating, reduce the chunk, not the acceptance check. If a table cannot be parsed reliably, export it to CSV first and work in row groups. If the source is a scan, fix the OCR before asking for analysis."
+          ],
+          "bullets": [
+            "Stop on a missing section, an unexplained row-count change or an untraceable number.",
+            "Re-run from the last verified anchor instead of patching the conclusion.",
+            "Bring in a person when the document is a contract, a regulated filing or a certified statement."
+          ]
+        },
+        {
+          "heading": "Acceptance checklist and boundary",
+          "paragraphs": [
+            "A deliverable is ready when the coverage table is complete, every row has a source key, every total recomputes, units and dates are explicit, and a second person has checked a sample. Keep the source, the prompt, the output and the check sheet in one folder.",
+            "This workflow is not legal, financial or audit review. It does not prove that a source is authentic, and it does not make a scan searchable by itself. For a regulated filing, a signed statement or a certified translation, the responsible professional remains the reviewer of record."
+          ],
+          "table": {
+            "caption": "Acceptance checks for a document or table deliverable",
+            "headers": ["Check", "Pass criterion", "Evidence to keep"],
+            "rows": [
+              ["Coverage", "Every heading and appendix appears", "Coverage table"],
+              ["Rows", "Row count and keys match the source", "Extracted CSV with the source key column"],
+              ["Numbers", "Totals and percentages recompute", "Reconciliation sheet"],
+              ["Format", "The file opens correctly in the target application", "Exported file and a first-page screenshot"],
+              ["Review", "A named person checked a sample", "Reviewer, date and sample size"]
+            ]
+          },
+          "bullets": [
+            "Q: Can one prompt handle a 300-page report? A: Not reliably; inventory and split first, whatever the advertised context limit.",
+            "Q: Is a knowledge base a substitute for the source file? A: No; it is a retrieval layer, so keep the original.",
+            "Q: Can the model recalculate a spreadsheet? A: Treat its arithmetic as a proposal and recompute outside the model.",
+            "Q: When should I stop? A: At the first untraceable number or unexplained missing section."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "长文档与表格处理：先核对再交付的工作流",
+      "description": "拆分长文档、把表格还原成记录，并在交付前逐个核对数字与单位。",
+      "sections": [
+        {
+          "heading": "先给结论",
+          "paragraphs": [
+            "处理长文档或密集表格时，把一个超大提示词丢给模型是最不可靠的做法。改为五道工序：盘点来源、按原有标题或页码切分、把表格还原成记录、逐个核对数字、再由人签字确认。每道工序都留下可检查的产物，问题会在交付前暴露。",
+            "在项目的普通任务里完成这项工作，只引用该任务有权读取的材料，并把原始文件与成果放在一起。知识库适合围绕一组稳定文档反复提问，但文件必须先完成学习，对话才能检索。下方官方页面核对于 2026-12-09；上下文长度和支持的文件类型仍取决于你的部署和所用模型入口。"
+          ],
+          "bullets": [
+            "先要覆盖表，再要正文。",
+            "把来源、提示词和导出成果放在同一个位置。",
+            "自己重算合计，不要相信模型的算术。"
+          ]
+        },
+        {
+          "heading": "先把文件切对，再谈写得好不好",
+          "paragraphs": [
+            "大多数文档工作落在三条路线上。项目里的一次性任务适合单份报告或单次核对；知识库适合围绕一组稳定文档反复提问；表格导出适合模型提取后仍需筛选、关联或重算的行。",
+            "三条路线保留的东西不同。项目任务只读取工作目录中的文件，@ 引用不会越出该目录；知识库是独立集合，必须先学习才能检索；把表格粘进对话会丢掉单元格结构，除非你要求按固定列顺序输出结构化记录。"
+          ],
+          "table": {
+            "caption": "长文档与表格的三条处理路线",
+            "headers": ["路线", "适合什么", "保留什么", "扩大规模前检查"],
+            "rows": [
+              ["项目任务", "单份报告、演示稿或核对表", "来源文件、工作目录、提示词版本", "任务列出了它读过的每个章节"],
+              ["知识库", "围绕稳定文档集反复提问", "知识库名称、文件清单、学习状态", "测试问题能返回正确段落"],
+              ["表格导出", "需要筛选或重算的行", "CSV 或 XLSX、列顺序、单位", "合计可重算且行数一致"]
+            ]
+          },
+          "bullets": [
+            "不要把一次性任务和长期知识库放在同一轮验收里。",
+            "写提示词前，先把文件放到任务能读取的位置。",
+            "记录准确的模型与入口；换掉任何一个都可能改变覆盖度。"
+          ]
+        },
+        {
+          "heading": "按文档自己的结构切分",
+          "paragraphs": [
+            "用标题、页码、条款编号或表题作为锚点。先要一份清单：每个章节、对应页码或标题，以及其中是否包含表格、脚注或附录。这份清单就是最后用来验收的覆盖表。",
+            "当来源超过舒适的输入长度时，带重叠地切分，并维护滚动大纲。不要从表格中间切开，也不要把标题和它的第一段分开。为每个分块保留稳定标识，例如章节号加页码范围，方便把结论追回原文。",
+            "扫描件要先做 OCR 再分析。网页转出的 HTML 可能没有页码，此时改用标题做锚点。不要让模型悄悄重排编号或合并条款；那属于内容判断，不是格式整理。"
+          ],
+          "bullets": [
+            "一个章节一个分块，长章节按页码范围再切。",
+            "重叠一段文字，而不是按随机字符数截断。",
+            "大纲漏掉附录、脚注或表格时，直接退回。"
+          ]
+        },
+        {
+          "heading": "把表格还原成记录，不要写成散文",
+          "paragraphs": [
+            "表格是一组有类型的记录：文本、数字、日期、金额和百分比。要求每条记录一行、列顺序固定、单位写在表头，并保留来源行号或主键；不要让模型自己编一个主键。",
+            "合并单元格、脚注和合计要单独标注。合并表头常常藏着两级含义，脚注可能改变一个数值的意义；模型把它们压平后，结果看起来整齐，实际已经错了。",
+            "列约定确认后再导出 CSV 或 XLSX。然后对照来源检查行数、主键唯一性和抽样单元格。模型写出的公式只是建议，必须由人测试后才能使用。"
+          ],
+          "table": {
+            "caption": "表格提取的常见失败与补救",
+            "headers": ["失败", "表现", "补救"],
+            "rows": [
+              ["合并表头被压平", "两层含义塌缩成一个列名", "写出表头层级后重新提取"],
+              ["单位丢失", "数字没有货币或百分号", "把单位放进表头并重查"],
+              ["合计是编的", "合计不等于各行之和", "在模型之外重算合计"],
+              ["行被截断", "行数少于来源", "切分表格，从最后验证过的主键继续"]
+            ]
+          },
+          "bullets": [
+            "提取前先定好列约定。",
+            "每条记录都保留来源行号或主键。",
+            "核对行数、主键唯一性和合计。"
+          ]
+        },
+        {
+          "heading": "核对数字与公式",
+          "paragraphs": [
+            "交付物里的每个数字都要能回到某个单元格或条款。做一张小型核对表：来源值、输出值、差值、单位和核对人。它比通读全文更快，也更容易抓住真正重要的错误。",
+            "合计、百分比和汇率换算要在模型之外重算。如果交付物是表格，用目标软件打开，检查公式、数字格式和日期区域设置。CSV 在另一种区域设置下打开，可能把 1,234.56 变成文本，或把日期解释错。",
+            "公式要可见并保留版本。模型可以建议公式，但人要先用空行、零、负数和重复行测试，再发送文件。"
+          ],
+          "bullets": [
+            "每个合计和百分比都独立重算。",
+            "按目标区域检查日期顺序和小数分隔符。",
+            "用空行、零、负数和重复行测试公式。"
+          ]
+        },
+        {
+          "heading": "失败兜底与停止条件",
+          "paragraphs": [
+            "出现以下情况就停下：覆盖表有缺口、行数无解释地变化、单位消失，或模型指不出对应的来源单元格。不要让它再写长一点，而是回到最后验证过的分块，把任务缩小。",
+            "如果入口的上下文不够或开始截断，缩小分块，而不是降低验收标准。表格无法稳定解析时，先导出 CSV，再按行组处理。来源是扫描件时，先修好 OCR 再分析。"
+          ],
+          "bullets": [
+            "缺章节、行数异常或数字无法追溯时立即停止。",
+            "从最后验证过的锚点重跑，不要修补结论。",
+            "文件是合同、监管申报或认证声明时，交给责任人处理。"
+          ]
+        },
+        {
+          "heading": "验收清单与适用边界",
+          "paragraphs": [
+            "交付物满足这些条件才算完成：覆盖表完整、每行都有来源主键、每个合计都能重算、单位和日期明确，并且第二个人抽查过样本。把来源、提示词、成果和核对表放在同一个文件夹。",
+            "这套流程不能替代法律、财务或审计复核。它不能证明来源本身真实，也不能单靠它让扫描件变得可检索。涉及监管申报、签字声明或认证翻译时，责任专业人士仍是最终复核人。"
+          ],
+          "table": {
+            "caption": "文档或表格交付的验收检查",
+            "headers": ["检查", "通过标准", "保留的证据"],
+            "rows": [
+              ["覆盖", "每个标题和附录都出现", "覆盖表"],
+              ["行", "行数和主键与来源一致", "带来源主键列的提取 CSV"],
+              ["数字", "合计和百分比可重算", "核对表"],
+              ["格式", "在目标软件中能正确打开", "导出文件与首页截图"],
+              ["复核", "有具名人员抽查过样本", "复核人、日期和样本量"]
+            ]
+          },
+          "bullets": [
+            "问：一个提示词能处理 300 页报告吗？答：不可靠；无论标称上下文多大，都先盘点再切分。",
+            "问：知识库能代替源文件吗？答：不能；它只是检索层，原始文件必须保留。",
+            "问：模型能重算表格吗？答：把它的算术当作建议，在模型之外重算。",
+            "问：什么时候该停？答：第一个无法追溯的数字，或第一处无解释的缺章。"
+          ]
+        }
+      ]
+    },
+    "es": {
+      "title": "Documentos largos y hojas de cálculo: un flujo con revisión previa",
+      "description": "Divide fuentes largas, convierte tablas en registros y concilia cada cifra antes de firmar la entrega.",
+      "sections": [
+        {
+          "heading": "La respuesta breve",
+          "paragraphs": [
+            "Para un documento largo o una tabla densa, un mensaje gigantesco es la opción menos fiable. Haz cinco pasadas: inventariar la fuente, dividirla por sus propios títulos o páginas, convertir las tablas en registros, conciliar cada cifra y pedir a una persona que firme. Cada pasada deja un artefacto comprobable, así que el hueco aparece antes de enviar la entrega.",
+            "Trabaja en una tarea normal dentro de la carpeta de un proyecto, referencia solo el material que esa tarea puede leer y guarda el archivo original junto al resultado. Una base de conocimiento sirve para preguntas repetidas sobre un conjunto estable, pero sus archivos deben terminar el aprendizaje antes de que el chat los recupere. Las páginas oficiales enlazadas se revisaron el 2026-12-09; el tamaño de contexto y los tipos de archivo admitidos dependen de tu despliegue y de la vía del modelo."
+          ],
+          "bullets": [
+            "Pide una tabla de cobertura antes que el texto.",
+            "Guarda la fuente, el mensaje y el resultado exportado en el mismo lugar.",
+            "Recalcula los totales; no confíes en la aritmética del modelo."
+          ]
+        },
+        {
+          "heading": "Elige la vía antes de dividir el archivo",
+          "paragraphs": [
+            "Tres vías cubren casi todo el trabajo documental. Una tarea puntual en un proyecto encaja con un informe o una conciliación. Una base de conocimiento encaja con preguntas repetidas sobre un conjunto estable. Una exportación de hoja de cálculo encaja con filas que deben filtrarse, cruzarse o recalcularse después de la extracción.",
+            "Cada vía conserva cosas distintas. La tarea de proyecto lee los archivos de su carpeta de trabajo y una referencia con @ no sale de ella. La base de conocimiento es una colección aparte que debe aprenderse antes de recuperar. Una tabla pegada en el chat pierde la estructura de celdas salvo que pidas registros con un orden de columnas fijo."
+          ],
+          "table": {
+            "caption": "Tres vías para documentos largos y tablas",
+            "headers": ["Vía", "Adecuada para", "Qué conservar", "Comprobación antes de escalar"],
+            "rows": [
+              ["Tarea de proyecto", "Un informe, una presentación o una conciliación", "Archivo fuente, carpeta de trabajo, versión del mensaje", "La tarea enumera cada sección que leyó"],
+              ["Base de conocimiento", "Preguntas repetidas sobre un conjunto estable", "Nombre, lista de documentos, estado de aprendizaje", "Una pregunta de prueba devuelve el pasaje correcto"],
+              ["Exportación de tabla", "Filas que deben filtrarse o recalcularse", "CSV o XLSX, orden de columnas, unidades", "Los totales se recalculan y las filas coinciden"]
+            ]
+          },
+          "bullets": [
+            "No mezcles una tarea puntual y una base de conocimiento permanente en la misma revisión.",
+            "Coloca el archivo donde la tarea pueda leerlo antes de escribir el mensaje.",
+            "Anota el modelo y la vía exactos; cambiar cualquiera altera la cobertura."
+          ]
+        },
+        {
+          "heading": "Divide con la estructura del propio documento",
+          "paragraphs": [
+            "Usa títulos, números de página, números de cláusula o pies de tabla como anclas. Pide primero un inventario: cada sección, su página o título y si contiene una tabla, una nota o un apéndice. Ese inventario se convierte en la tabla de cobertura que revisarás al final.",
+            "Cuando la fuente supere una entrada cómoda, divide con solapamiento y un esquema acumulativo. No cortes una tabla ni separes un título de su primer párrafo. Conserva un identificador estable por fragmento, como número de sección más rango de páginas, para poder rastrear una afirmación.",
+            "Los archivos escaneados necesitan OCR antes del análisis. El HTML refluido puede perder los números de página, así que ancla en los títulos. No dejes que el modelo renumere o fusione cláusulas en silencio; son decisiones de contenido, no de formato."
+          ],
+          "bullets": [
+            "Un fragmento por sección, o por rango de páginas dentro de una sección larga.",
+            "Solapa un párrafo, no una cantidad arbitraria de caracteres.",
+            "Rechaza un esquema que omita un apéndice, una nota o una tabla."
+          ]
+        },
+        {
+          "heading": "Convierte tablas en registros, no en párrafos",
+          "paragraphs": [
+            "Una tabla es un conjunto de registros con tipos: texto, número, fecha, moneda y porcentaje. Pide una fila por registro, un orden de columnas fijo y las unidades en el encabezado. Conserva la clave de la fila de origen; no dejes que el modelo invente una.",
+            "Trata las celdas combinadas, las notas y los totales como anotaciones aparte. Un encabezado combinado suele esconder dos niveles y una nota puede cambiar el significado de un valor. Si el modelo los aplana, la salida parece ordenada y es incorrecta.",
+            "Exporta a CSV o XLSX solo cuando el contrato de columnas esté acordado. Después compara el número de filas, las claves distintas y una muestra de celdas con la fuente. Una fórmula escrita por el modelo es una propuesta hasta que una persona la prueba."
+          ],
+          "table": {
+            "caption": "Fallos de extracción de tablas y recuperación",
+            "headers": ["Fallo", "Cómo se ve", "Recuperación"],
+            "rows": [
+              ["Encabezado combinado aplanado", "Dos significados se funden en un nombre de columna", "Vuelve a extraer escribiendo la jerarquía del encabezado"],
+              ["Unidades perdidas", "Una cifra aparece sin símbolo de moneda o porcentaje", "Lleva las unidades al encabezado y revisa de nuevo"],
+              ["Total inventado", "El total no coincide con las filas", "Recalcula el total fuera del modelo"],
+              ["Filas truncadas", "El número de filas es menor que en la fuente", "Divide la tabla y reinicia desde la última clave verificada"]
+            ]
+          },
+          "bullets": [
+            "Acuerda el contrato de columnas antes de extraer.",
+            "Conserva un número de fila o clave de origen por registro.",
+            "Verifica el número de filas, la unicidad de claves y los totales."
+          ]
+        },
+        {
+          "heading": "Concilia cifras y fórmulas",
+          "paragraphs": [
+            "Cada cifra de la entrega necesita un camino de vuelta a una celda o una cláusula. Crea una hoja de conciliación pequeña con el valor de origen, el valor de salida, la diferencia, la unidad y quien comprobó. Es más rápido que releer todo el documento y detecta los errores que importan.",
+            "Recalcula totales, porcentajes y conversiones de moneda fuera del modelo. Si la entrega es una hoja de cálculo, ábrela en la aplicación de destino y comprueba fórmulas, formatos numéricos y configuraciones regionales de fecha. Un CSV abierto en otra configuración puede convertir 1,234.56 en texto o interpretar mal una fecha.",
+            "Mantén las fórmulas visibles y versionadas. El modelo puede sugerir una fórmula; una persona debe probarla con filas vacías, cero, valores negativos y duplicados antes de enviar el archivo."
+          ],
+          "bullets": [
+            "Recalcula cada total y porcentaje de forma independiente.",
+            "Comprueba el orden de fechas y el separador decimal para la configuración de destino.",
+            "Prueba las fórmulas con filas vacías, cero, negativas y duplicadas."
+          ]
+        },
+        {
+          "heading": "Recuperación y condiciones de parada",
+          "paragraphs": [
+            "Detente si la tabla de cobertura tiene un hueco, el número de filas cambia sin explicación, desaparece una unidad o el modelo no puede señalar la celda de origen. No pidas una respuesta más larga; vuelve al último fragmento verificado y reduce la tarea.",
+            "Si la vía se queda sin contexto o empieza a truncar, reduce el fragmento, no el criterio de aceptación. Si una tabla no se analiza de forma fiable, expórtala primero a CSV y trabaja por grupos de filas. Si la fuente es un escaneo, corrige el OCR antes de pedir análisis."
+          ],
+          "bullets": [
+            "Detente ante una sección ausente, un cambio de filas sin explicación o una cifra no rastreable.",
+            "Vuelve a ejecutar desde la última ancla verificada en lugar de parchear la conclusión.",
+            "Llama a una persona cuando el documento sea un contrato, una declaración regulada o una certificación."
+          ]
+        },
+        {
+          "heading": "Lista de aceptación y límites",
+          "paragraphs": [
+            "Una entrega está lista cuando la tabla de cobertura está completa, cada fila tiene una clave de origen, cada total se recalcula, las unidades y fechas son explícitas y una segunda persona ha revisado una muestra. Guarda la fuente, el mensaje, la salida y la hoja de control en la misma carpeta.",
+            "Este flujo no sustituye la revisión legal, financiera ni de auditoría. No demuestra que una fuente sea auténtica y no hace que un escaneo sea buscable por sí solo. Para una declaración regulada, una firma o una traducción certificada, el profesional responsable sigue siendo el revisor de registro."
+          ],
+          "table": {
+            "caption": "Comprobaciones de aceptación para un documento o una tabla",
+            "headers": ["Comprobación", "Criterio de superación", "Evidencia que guardar"],
+            "rows": [
+              ["Cobertura", "Aparecen todos los títulos y apéndices", "Tabla de cobertura"],
+              ["Filas", "El número de filas y las claves coinciden con la fuente", "CSV extraído con la columna de clave de origen"],
+              ["Cifras", "Los totales y porcentajes se recalculan", "Hoja de conciliación"],
+              ["Formato", "El archivo abre correctamente en la aplicación de destino", "Archivo exportado y captura de la primera página"],
+              ["Revisión", "Una persona con nombre revisó una muestra", "Revisor, fecha y tamaño de la muestra"]
+            ]
+          },
+          "bullets": [
+            "P: ¿Un solo mensaje sirve para un informe de 300 páginas? R: No es fiable; inventaría y divide primero, sea cual sea el límite anunciado.",
+            "P: ¿Una base de conocimiento sustituye al archivo fuente? R: No; es una capa de recuperación, así que conserva el original.",
+            "P: ¿Puede el modelo recalcular una hoja? R: Trata su aritmética como propuesta y recalcula fuera del modelo.",
+            "P: ¿Cuándo debo parar? R: En la primera cifra no rastreable o en la primera sección ausente sin explicación."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "team-collaboration-and-audit-trail",
+    "category": "Team operations",
+    "docGroup": "learn",
+    "reviewed": "2026-12-09",
+    "readMinutes": 11,
+    "relatedSlugs": [
+      "workspace-permissions-and-mcp-safety",
+      "rules-and-policy",
+      "account-resource-credits-faq",
+      "projects-tasks-sessions",
+      "self-hosting"
+    ],
+    "sourceUrls": [
+      "https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658",
+      "https://work.docs.baizhi.cloud/node/01a1535e-8e6f-73e0-9d77-f8b4e4ec4ac5",
+      "https://work.docs.baizhi.cloud/node/01a15cb5-b752-7e86-a479-e6252f4a3be4",
+      "https://work.docs.baizhi.cloud/node/01a15361-2b73-7c79-8e64-a533a648648e",
+      "https://work.docs.baizhi.cloud/node/01a1535f-91b0-7585-beb0-c56f268c7997",
+      "https://github.com/chaitin/MonkeyCode/blob/main/README.md"
+    ],
+    "en": {
+      "title": "Team collaboration and a reviewable audit trail",
+      "description": "Use projects, grants, rules and usage records to show who did what, and state what the console cannot prove.",
+      "sections": [
+        {
+          "heading": "The short answer",
+          "paragraphs": [
+            "MonkeyAI records collaboration in several places, but not as one tamper-evident compliance archive. Build the trail from four layers: who was authorized, what policy applied, what the task produced, and what the usage view shows. Keep those four together for each engagement, and state plainly which one is missing.",
+            "The reviewed official pages describe team resources, per-user or per-group authorization, mandatory and ordinary rules, project folders, sessions, and a credits and usage view. This review did not find documentation of an immutable, exportable audit log with a fixed retention period. Treat the console as an operational record and add your own signed review sheet when a client or auditor asks for evidence. Official pages linked below were checked on 2026-12-09."
+          ],
+          "bullets": [
+            "Decide what question the record must answer before collecting evidence.",
+            "Record the version and date of every screenshot or export.",
+            "Never claim more than the source supports."
+          ]
+        },
+        {
+          "heading": "What the product actually records",
+          "paragraphs": [
+            "Each source answers a different question. A grant proves access, not action. A usage figure proves consumption, not content. A connector log proves that a service was called, not what the model did with the response.",
+            "This review did not find a stated retention period for these screens, and this site has not tested an export function. Ask the operator what is retained, for how long, and where. If the answer is unknown, write unknown in the record instead of filling the gap with an assumption."
+          ],
+          "table": {
+            "caption": "Evidence sources and what each one can support",
+            "headers": ["Evidence", "What it can support", "What it cannot prove"],
+            "rows": [
+              ["Team membership and resource grants", "Who could use a model, connector, skill or rule", "Which prompt or file that person used"],
+              ["Project and session", "The working folder and conversation context for a piece of work", "That a central immutable log retains it"],
+              ["Rules and approval mode", "Which standing policy applied and what was approved at the time", "That every approval decision is exported and kept"],
+              ["Credits and usage view", "Balance, usage and refunds visible to the account", "The content of a task or the identity behind every action"],
+              ["Connector provider log", "Calls that reached that external service", "What happened inside the workspace"],
+              ["Output files and checksums", "What was delivered and whether it changed", "Who authored it without an account record"]
+            ]
+          },
+          "bullets": [
+            "Pair every figure with its date, period and source screen.",
+            "Separate access evidence from action evidence.",
+            "Write unknown where the documentation is silent."
+          ]
+        },
+        {
+          "heading": "Set up work so it can be attributed",
+          "paragraphs": [
+            "Use one account per person, one project per engagement, and a folder named with the client and date. Put the engagement identifier in the project name and in the first line of the brief. Avoid generic folders such as misc or shared; they make later reconstruction guesswork.",
+            "Grant team resources to a user or a group, not to everyone by default. The reviewed documentation lists models, skills, experts and connectors as resources with their own authorization, and rules as a separate shared resource. Confirm that each one appears for the member; do not assume that access to one covers the rest. Record the grant date and the approver in your access register.",
+            "Keep approval on for unfamiliar work. The approval prompt is the moment where a person can say what was authorized; if approvals are disabled, the record loses that decision point."
+          ],
+          "bullets": [
+            "One person, one account; do not share a login for convenience.",
+            "Name projects and folders with the engagement ID and date.",
+            "Record each grant, its approver and date in one access register."
+          ]
+        },
+        {
+          "heading": "Make policy enforceable, not just written",
+          "paragraphs": [
+            "A rule that members can switch off is not a control for audit purposes; use a mandatory rule only when it genuinely applies to every task. A rule visible to one group but not another is a scope question, so record the group as well as the rule name.",
+            "Do not rely on a written policy alone. The evidence is the control plus its scope: which model, which connector, which folder, which group. If the console cannot show the scope, say so in the record."
+          ],
+          "table": {
+            "caption": "Turning a policy into a control and an artefact",
+            "headers": ["Policy", "Control in the workspace", "Evidence to keep"],
+            "rows": [
+              ["Which model may be used", "Team model authorization by user or group", "Resource page and grant date"],
+              ["Which tools may act", "Connector authorization and the narrowest credential", "Connector card, enabled tools and credential owner"],
+              ["What must always apply", "A mandatory team rule, scoped centrally", "Rule text, scope and mandatory flag"],
+              ["Who may change files", "Project folder boundary and action approval", "Folder path, approval decisions and output list"]
+            ]
+          },
+          "bullets": [
+            "Use a mandatory rule only for requirements that apply to every task.",
+            "Record the group scope, not just the rule name.",
+            "Pair each policy with the control that enforces it."
+          ]
+        },
+        {
+          "heading": "A weekly review that produces evidence",
+          "paragraphs": [
+            "Once a week, open the credits and usage view and capture the balance, the period and any unexpected change. If your version shows member-level activity, capture the same date range for each member you review. Do not compare screenshots taken on different dates without saying so.",
+            "Sample one completed engagement: the project folder, the final output, the approval decisions and the usage line. Check that the output matches the brief and that the folder contains no material the task should not have read. Write one line per exception.",
+            "Monthly, review who still has access to each team resource. Remove grants that are no longer needed and record the removal. Access that is never reviewed becomes invisible risk."
+          ],
+          "table": {
+            "caption": "A review cadence and the evidence it should leave",
+            "headers": ["Cadence", "What to capture", "Where to keep it"],
+            "rows": [
+              ["Weekly", "Balance, usage period and member activity if shown", "Dated screenshot or export in the engagement folder"],
+              ["Per engagement", "Brief, approvals, output list and reviewer", "Signed review sheet"],
+              ["Monthly", "Resource grants and removals", "Access register with owner and date"],
+              ["On change", "Model, connector or rule version", "Change note linked to the affected work"]
+            ]
+          },
+          "bullets": [
+            "Capture the date and time zone with every usage figure.",
+            "Sample an engagement end to end, not only the summary screen.",
+            "Record removals as carefully as grants."
+          ]
+        },
+        {
+          "heading": "Reconstruct an incident from the evidence",
+          "paragraphs": [
+            "Start with the question: what was used, by whom, on which material, and what changed. Line up the account, project, session, model route, connector, approval decisions and output files on one timeline. Mark each fact with its source and the time it was captured.",
+            "If a record is missing, do not recreate it from memory. State the gap, name who owns the missing system, and add the compensating evidence you do have, such as the provider log, an email approval or the delivered file. A record with a visible gap is more credible than a smooth story with no source.",
+            "For a serious incident, preserve the original files before editing them, compute a checksum, and keep a read-only copy. The checksum proves integrity, not authorship; pair it with the account and approval records."
+          ],
+          "bullets": [
+            "Build a timestamped timeline before drawing conclusions.",
+            "Mark unknown or missing evidence explicitly.",
+            "Preserve originals and checksums before remediation."
+          ]
+        },
+        {
+          "heading": "Checklist, boundaries and FAQ",
+          "paragraphs": [
+            "A usable trail answers four questions: who was authorized, what policy applied, what was produced, and what the usage record shows. If one answer is missing, write it down as missing. Do not turn a screenshot into a certification.",
+            "This guide is not legal advice and does not certify compliance with any standard. Retention, access to logs and data location depend on the deployment and on external providers. Self-hosting keeps team data on your server, but configured external models and tools may still receive task content."
+          ],
+          "table": {
+            "caption": "Minimum checks for a reviewable record",
+            "headers": ["Check", "Pass criterion"],
+            "rows": [
+              ["Identity", "Each participant has a named account"],
+              ["Authorization", "Each resource grant has an owner and date"],
+              ["Policy", "Mandatory rules have a recorded scope"],
+              ["Work product", "Output files trace to a project and a brief"],
+              ["Usage", "Figures carry a date, period and source"],
+              ["Gaps", "Unknowns are written down, not inferred"]
+            ]
+          },
+          "bullets": [
+            "Q: Is the console an audit log? A: It is an operational record; this review found no immutable log or fixed retention period in the documentation.",
+            "Q: Can a screenshot prove who did the work? A: It shows a screen at a time; pair it with the account and approval record.",
+            "Q: Does self-hosting keep everything inside the server? A: No; external models and tools may receive task content.",
+            "Q: What should I hand an auditor? A: The four layers plus a signed review sheet and explicit gaps."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "团队协作与可复核的留痕：谁做了什么，能证明到什么程度",
+      "description": "用项目、资源授权、规则与用量记录还原协作过程，并说清后台记录不能证明什么。",
+      "sections": [
+        {
+          "heading": "先给结论",
+          "paragraphs": [
+            "MonkeyAI 会在多个位置留下协作记录，但它不是一份防篡改的合规审计档案。留痕应由四层拼成：谁获得了授权、当时适用什么策略、任务产出了什么、用量页面显示了什么。每项工作都把四层放在一起，并明确写出缺的是哪一层。",
+            "已复核的官方页面说明了团队资源、按用户或分组授权、强制与普通规则、项目目录、会话，以及积分与用量页面。本次复核没有找到关于不可篡改、可导出且保留期固定的审计日志的说明。把后台当作运营记录；客户或审计要求证据时，再补一份自己签字的复核表。下方官方页面核对于 2026-12-09。"
+          ],
+          "bullets": [
+            "先确定这份记录要回答什么问题，再开始收集证据。",
+            "每张截图或导出都记录版本与日期。",
+            "不要声称来源没有支持的事情。"
+          ]
+        },
+        {
+          "heading": "产品实际记录了哪些内容",
+          "paragraphs": [
+            "每种来源回答不同的问题。授权证明谁能访问，不证明谁做了什么；用量数字证明消耗，不证明任务内容；连接器日志证明外部服务被调用，不证明模型如何使用返回结果。",
+            "本次复核没有找到这些页面的保留期限说明，本站也没有验证导出功能。应向运维确认保留什么、保留多久、存在哪里。答不上来时，在记录里写「未知」，不要用假设填空。"
+          ],
+          "table": {
+            "caption": "证据来源各自能支持什么",
+            "headers": ["证据", "能支持什么", "不能证明什么"],
+            "rows": [
+              ["团队成员与资源授权", "谁可以使用某个模型、连接器、技能或规则", "该人员用了哪段提示词或哪个文件"],
+              ["项目与会话", "某项工作的工作目录与对话上下文", "中心化不可篡改日志会保留它"],
+              ["规则与审批模式", "当时适用哪条固定策略、批准了什么", "每个审批决定都被导出并保留"],
+              ["积分与用量页面", "账号可见的余额、用量与退款", "任务内容，或每个动作背后的身份"],
+              ["连接器提供方日志", "调用到达了该外部服务", "工作区内部发生了什么"],
+              ["输出文件与校验和", "交付了什么、之后是否变化", "没有账号记录时是谁写的"]
+            ]
+          },
+          "bullets": [
+            "每个数字都配上日期、统计周期和来源页面。",
+            "把访问证据与操作证据分开。",
+            "文档没有写的地方，就写未知。"
+          ]
+        },
+        {
+          "heading": "让工作可归因",
+          "paragraphs": [
+            "一人一个账号，一项工作一个项目，目录名带上客户与日期。把工作编号写进项目名和任务说明第一行。避免使用「杂项」「共享」这类通用目录，它们会让事后还原变成猜谜。",
+            "团队资源授权到用户或分组，不要默认全员可用。已复核文档把模型、技能、专家和连接器列为需要分别授权管理的资源，规则则是另一类共享资源。逐项确认成员能看到所需资源，不要假设一项授权覆盖其余各项。在访问登记表里记录授权日期与批准人。",
+            "不熟悉的工作保留审批。审批提示是人明确说出「批准了什么」的时刻；关闭审批，记录里就少了这个决定点。"
+          ],
+          "bullets": [
+            "一人一个账号，不要为了省事共用登录。",
+            "项目与目录名写入工作编号和日期。",
+            "在一张访问登记表里记录每项授权、批准人和日期。"
+          ]
+        },
+        {
+          "heading": "让策略可执行，而不只是写在文档里",
+          "paragraphs": [
+            "成员可以关闭的规则，不能当作审计控制；只有确实适用于每个任务时，才使用强制规则。某条规则只对一个分组可见，属于范围问题，因此记录时要同时写规则名和分组范围。",
+            "不要只依赖书面策略。证据是控制措施加范围：哪个模型、哪个连接器、哪个目录、哪个分组。后台显示不了范围时，就在记录里说明。"
+          ],
+          "table": {
+            "caption": "把策略变成控制措施与证据",
+            "headers": ["策略", "工作区中的控制", "保留的证据"],
+            "rows": [
+              ["可以使用哪个模型", "按用户或分组授权团队模型", "资源页面与授权日期"],
+              ["哪些工具可以执行", "连接器授权与最小凭证", "连接器卡片、已启用工具与凭证所有者"],
+              ["哪些要求必须始终生效", "后台统一设置范围的强制团队规则", "规则文本、范围与强制标记"],
+              ["谁可以改动文件", "项目目录边界与操作审批", "目录路径、审批决定与输出清单"]
+            ]
+          },
+          "bullets": [
+            "只有适用于每个任务的要求，才设为强制规则。",
+            "记录分组范围，而不只是规则名称。",
+            "每条策略都配上真正执行它的控制措施。"
+          ]
+        },
+        {
+          "heading": "每周复核，留下证据",
+          "paragraphs": [
+            "每周打开积分与用量页面，记录余额、统计周期和异常变化。如果当前版本显示成员级活动，就按同一日期范围为每位被复核成员留档。不同日期拍的截图不要直接对比而不加说明。",
+            "抽查一项已完成的工作：项目目录、最终成果、审批决定和用量记录。确认成果符合任务说明，目录里没有任务本不该读取的材料。每个异常写一行。",
+            "每月复核谁仍然拥有各项团队资源。移除不再需要的授权并记录移除动作。从不复核的访问权限会变成看不见的风险。"
+          ],
+          "table": {
+            "caption": "复核节奏与应留下的证据",
+            "headers": ["节奏", "记录什么", "放在哪里"],
+            "rows": [
+              ["每周", "余额、统计周期，以及页面显示的成员活动", "工作目录中的带日期截图或导出"],
+              ["每项工作", "任务说明、审批、输出清单与复核人", "签字的复核表"],
+              ["每月", "资源授权与移除", "带所有者和日期的访问登记表"],
+              ["发生变更时", "模型、连接器或规则版本", "与受影响工作关联的变更记录"]
+            ]
+          },
+          "bullets": [
+            "每个用量数字都带上日期和时区。",
+            "端到端抽查一项工作，不要只看汇总页。",
+            "记录移除授权，和记录新增授权一样认真。"
+          ]
+        },
+        {
+          "heading": "用证据还原一次事件",
+          "paragraphs": [
+            "先问清：用了什么、谁用的、用了哪些材料、发生了什么变化。把账号、项目、会话、模型入口、连接器、审批决定和输出文件排到同一条时间线上。每条事实都标注来源和取证时间。",
+            "记录缺失时，不要凭记忆补写。写明缺口、缺失系统由谁负责，再补上手里有的替代证据，例如提供方日志、邮件批准或已交付文件。带着可见缺口的记录，比一个没有来源的顺滑故事更可信。",
+            "严重事件中，先保留原始文件再处理，计算校验和，并留一份只读副本。校验和证明完整性，不证明作者身份；要和账号与审批记录一起使用。"
+          ],
+          "bullets": [
+            "先建带时间戳的时间线，再下结论。",
+            "把未知或缺失的证据明确标出来。",
+            "修复之前先保留原件与校验和。"
+          ]
+        },
+        {
+          "heading": "清单、边界与常见问题",
+          "paragraphs": [
+            "可用的留痕要回答四个问题：谁获得授权、适用什么策略、产出了什么、用量记录显示什么。缺哪一项就写明缺哪一项。不要把一张截图说成认证。",
+            "本指南不是法律意见，也不证明符合任何标准。保留期、日志访问权和数据位置取决于部署方式与外部提供方。自托管会把团队数据放在你的服务器上，但配置的外部模型与工具仍可能收到任务内容。"
+          ],
+          "table": {
+            "caption": "可复核记录的最低检查项",
+            "headers": ["检查", "通过标准"],
+            "rows": [
+              ["身份", "每位参与者都有具名账号"],
+              ["授权", "每项资源授权都有所有者和日期"],
+              ["策略", "强制规则都有记录在案的范围"],
+              ["工作成果", "输出文件能追溯到项目与任务说明"],
+              ["用量", "数字带有日期、周期和来源"],
+              ["缺口", "未知项被写明，而不是推断"]
+            ]
+          },
+          "bullets": [
+            "问：后台就是审计日志吗？答：它是运营记录；本次复核没有在文档里找到不可篡改日志或固定保留期。",
+            "问：截图能证明是谁做的吗？答：它只显示某一时刻的屏幕；要和账号、审批记录一起看。",
+            "问：自托管能把一切留在服务器内吗？答：不能；外部模型和工具仍可能收到任务内容。",
+            "问：交给审计人员什么？答：四层证据，加一份签字复核表和明确的缺口说明。"
+          ]
+        }
+      ]
+    },
+    "es": {
+      "title": "Colaboración en equipo y un rastro auditable",
+      "description": "Usa proyectos, autorizaciones, reglas y registros de uso para mostrar quién hizo qué y qué no puede probar la consola.",
+      "sections": [
+        {
+          "heading": "La respuesta breve",
+          "paragraphs": [
+            "MonkeyAI deja registros de colaboración en varios lugares, pero no forma un archivo de cumplimiento a prueba de manipulación. Construye el rastro con cuatro capas: quién estaba autorizado, qué política se aplicaba, qué produjo la tarea y qué muestra la vista de uso. Mantén las cuatro juntas para cada encargo y di con claridad cuál falta.",
+            "Las páginas oficiales revisadas describen recursos de equipo, autorización por usuario o grupo, reglas obligatorias y ordinarias, carpetas de proyecto, sesiones y una vista de créditos y uso. Esta revisión no encontró documentación de un registro de auditoría inmutable, exportable y con retención fija. Trata la consola como un registro operativo y añade tu propia hoja de revisión firmada cuando un cliente o un auditor pida evidencia. Las páginas oficiales enlazadas se revisaron el 2026-12-09."
+          ],
+          "bullets": [
+            "Decide qué pregunta debe responder el registro antes de reunir evidencia.",
+            "Anota la versión y la fecha de cada captura o exportación.",
+            "No afirmes más de lo que sostiene la fuente."
+          ]
+        },
+        {
+          "heading": "Qué registra realmente el producto",
+          "paragraphs": [
+            "Cada fuente responde a una pregunta distinta. Una autorización prueba acceso, no acción. Una cifra de uso prueba consumo, no contenido. El registro de un conector prueba que se llamó a un servicio, no qué hizo el modelo con la respuesta.",
+            "Esta revisión no encontró un periodo de retención indicado para estas pantallas y este sitio no ha probado una función de exportación. Pregunta al operador qué se conserva, durante cuánto tiempo y dónde. Si la respuesta es desconocida, escribe desconocido en el registro en lugar de rellenar el hueco con una suposición."
+          ],
+          "table": {
+            "caption": "Fuentes de evidencia y lo que cada una sostiene",
+            "headers": ["Evidencia", "Qué puede sostener", "Qué no puede probar"],
+            "rows": [
+              ["Miembros del equipo y autorizaciones", "Quién podía usar un modelo, conector, skill o regla", "Qué mensaje o archivo usó esa persona"],
+              ["Proyecto y sesión", "La carpeta de trabajo y el contexto de conversación de un trabajo", "Que un registro central inmutable lo conserve"],
+              ["Reglas y modo de aprobación", "Qué política permanente se aplicaba y qué se aprobó entonces", "Que cada decisión de aprobación se exporte y se guarde"],
+              ["Vista de créditos y uso", "Saldo, uso y reembolsos visibles para la cuenta", "El contenido de una tarea o la identidad tras cada acción"],
+              ["Registro del proveedor del conector", "Llamadas que llegaron a ese servicio externo", "Qué ocurrió dentro del espacio de trabajo"],
+              ["Archivos de salida y sumas de control", "Qué se entregó y si cambió", "Quién lo escribió sin un registro de cuenta"]
+            ]
+          },
+          "bullets": [
+            "Acompaña cada cifra con su fecha, periodo y pantalla de origen.",
+            "Separa la evidencia de acceso de la evidencia de acción.",
+            "Escribe desconocido donde la documentación calla."
+          ]
+        },
+        {
+          "heading": "Prepara el trabajo para poder atribuirlo",
+          "paragraphs": [
+            "Una cuenta por persona, un proyecto por encargo y una carpeta con el cliente y la fecha en el nombre. Pon el identificador del encargo en el nombre del proyecto y en la primera línea del encargo. Evita carpetas genéricas como varios o compartido; convierten la reconstrucción posterior en adivinación.",
+            "Concede recursos de equipo a un usuario o a un grupo, no a todos por defecto. La documentación revisada enumera modelos, skills, expertos y conectores como recursos con su propia autorización, y las reglas como un recurso compartido aparte. Confirma que cada uno aparece para el miembro; no supongas que el acceso a uno cubre los demás. Anota la fecha y al aprobador en tu registro de accesos.",
+            "Mantén la aprobación en trabajo desconocido. El aviso de aprobación es el momento en que una persona dice qué se autorizó; si se desactiva, el registro pierde ese punto de decisión."
+          ],
+          "bullets": [
+            "Una persona, una cuenta; no compartas un inicio de sesión por comodidad.",
+            "Nombra proyectos y carpetas con el identificador y la fecha.",
+            "Anota cada concesión, su aprobador y la fecha en un registro de accesos."
+          ]
+        },
+        {
+          "heading": "Haz que la política se pueda aplicar",
+          "paragraphs": [
+            "Una regla que los miembros pueden desactivar no sirve como control de auditoría; usa una regla obligatoria solo cuando se aplique de verdad a toda tarea. Una regla visible para un grupo y no para otro es una cuestión de alcance, así que anota el grupo además del nombre.",
+            "No dependas solo de una política escrita. La evidencia es el control más su alcance: qué modelo, qué conector, qué carpeta, qué grupo. Si la consola no muestra el alcance, dilo en el registro."
+          ],
+          "table": {
+            "caption": "Convertir una política en control y artefacto",
+            "headers": ["Política", "Control en el espacio", "Evidencia que guardar"],
+            "rows": [
+              ["Qué modelo puede usarse", "Autorización de modelo de equipo por usuario o grupo", "Página del recurso y fecha de concesión"],
+              ["Qué herramientas pueden actuar", "Autorización del conector y la credencial más estrecha", "Tarjeta del conector, herramientas activas y titular de la credencial"],
+              ["Qué debe aplicarse siempre", "Una regla de equipo obligatoria, con alcance central", "Texto, alcance y marca de obligatoria"],
+              ["Quién puede cambiar archivos", "Límite de la carpeta del proyecto y aprobación de acciones", "Ruta, decisiones de aprobación y lista de salidas"]
+            ]
+          },
+          "bullets": [
+            "Usa una regla obligatoria solo para requisitos que valgan para toda tarea.",
+            "Anota el alcance del grupo, no solo el nombre de la regla.",
+            "Empareja cada política con el control que la aplica."
+          ]
+        },
+        {
+          "heading": "Una revisión semanal que deja evidencia",
+          "paragraphs": [
+            "Una vez por semana, abre la vista de créditos y uso y captura el saldo, el periodo y cualquier cambio inesperado. Si tu versión muestra actividad por miembro, captura el mismo rango de fechas para cada persona que revises. No compares capturas de fechas distintas sin decirlo.",
+            "Muestrea un encargo terminado: la carpeta del proyecto, la salida final, las decisiones de aprobación y la línea de uso. Comprueba que la salida coincide con el encargo y que la carpeta no contiene material que la tarea no debía leer. Escribe una línea por excepción.",
+            "Cada mes, revisa quién conserva acceso a cada recurso de equipo. Retira las concesiones que ya no hacen falta y anota la retirada. Un acceso que nunca se revisa se convierte en riesgo invisible."
+          ],
+          "table": {
+            "caption": "Ritmo de revisión y evidencia que debe dejar",
+            "headers": ["Ritmo", "Qué capturar", "Dónde guardarlo"],
+            "rows": [
+              ["Semanal", "Saldo, periodo de uso y actividad por miembro si aparece", "Captura o exportación fechada en la carpeta del encargo"],
+              ["Por encargo", "Encargo, aprobaciones, lista de salidas y revisor", "Hoja de revisión firmada"],
+              ["Mensual", "Concesiones y retiradas de recursos", "Registro de accesos con titular y fecha"],
+              ["Al cambiar", "Versión de modelo, conector o regla", "Nota de cambio vinculada al trabajo afectado"]
+            ]
+          },
+          "bullets": [
+            "Captura la fecha y la zona horaria con cada cifra de uso.",
+            "Muestrea un encargo de principio a fin, no solo la pantalla resumen.",
+            "Registra las retiradas con el mismo cuidado que las concesiones."
+          ]
+        },
+        {
+          "heading": "Reconstruye un incidente con la evidencia",
+          "paragraphs": [
+            "Empieza por la pregunta: qué se usó, quién lo usó, con qué material y qué cambió. Alinea la cuenta, el proyecto, la sesión, la vía del modelo, el conector, las aprobaciones y los archivos de salida en una línea temporal. Marca cada hecho con su fuente y la hora de captura.",
+            "Si falta un registro, no lo recrees de memoria. Declara el hueco, indica quién es responsable del sistema que falta y añade la evidencia compensatoria que tengas, como el registro del proveedor, una aprobación por correo o el archivo entregado. Un registro con un hueco visible es más creíble que una historia fluida sin fuente.",
+            "En un incidente grave, conserva los archivos originales antes de editarlos, calcula una suma de control y guarda una copia de solo lectura. La suma prueba integridad, no autoría; úsala junto con los registros de cuenta y aprobación."
+          ],
+          "bullets": [
+            "Construye una línea temporal con horas antes de concluir.",
+            "Marca de forma explícita lo desconocido o ausente.",
+            "Conserva originales y sumas de control antes de remediar."
+          ]
+        },
+        {
+          "heading": "Lista, límites y preguntas frecuentes",
+          "paragraphs": [
+            "Un rastro útil responde a cuatro preguntas: quién estaba autorizado, qué política se aplicaba, qué se produjo y qué muestra el registro de uso. Si falta una respuesta, escríbela como faltante. No conviertas una captura en una certificación.",
+            "Esta guía no es asesoramiento legal ni certifica el cumplimiento de ninguna norma. La retención, el acceso a registros y la ubicación de los datos dependen del despliegue y de proveedores externos. El autoalojamiento mantiene los datos del equipo en tu servidor, pero los modelos y herramientas externos configurados aún pueden recibir contenido de la tarea."
+          ],
+          "table": {
+            "caption": "Comprobaciones mínimas de un registro revisable",
+            "headers": ["Comprobación", "Criterio de superación"],
+            "rows": [
+              ["Identidad", "Cada participante tiene una cuenta con nombre"],
+              ["Autorización", "Cada concesión tiene titular y fecha"],
+              ["Política", "Las reglas obligatorias tienen alcance registrado"],
+              ["Producto", "Las salidas se rastrean a un proyecto y un encargo"],
+              ["Uso", "Las cifras llevan fecha, periodo y fuente"],
+              ["Huecos", "Lo desconocido se escribe, no se deduce"]
+            ]
+          },
+          "bullets": [
+            "P: ¿La consola es un registro de auditoría? R: Es un registro operativo; esta revisión no encontró un registro inmutable ni retención fija en la documentación.",
+            "P: ¿Una captura prueba quién hizo el trabajo? R: Muestra una pantalla en un momento; úsala con la cuenta y la aprobación.",
+            "P: ¿El autoalojamiento lo guarda todo en el servidor? R: No; los modelos y herramientas externos pueden recibir contenido de la tarea.",
+            "P: ¿Qué entrego a un auditor? R: Las cuatro capas, una hoja de revisión firmada y los huecos explícitos."
+          ]
+        }
+      ]
+    }
+  }
+]

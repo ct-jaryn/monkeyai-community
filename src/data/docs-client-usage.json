@@ -336,6 +336,7 @@
       "https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658",
       "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d"
     ],
+    "relatedSlugs": ["team-collaboration-and-audit-trail"],
     "en": {
       "title": "Organise work into projects, tasks and sessions",
       "description": "Create a project with a working folder, start an ordinary or design task, and keep sessions manageable.",

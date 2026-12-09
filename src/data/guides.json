@@ -995,6 +995,7 @@
     "category": "MCP & connectors",
     "docGroup": "mcp",
     "readMinutes": 11,
+    "relatedSlugs": ["team-collaboration-and-audit-trail"],
     "sourceUrls": [
       "https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658",
       "https://work.docs.baizhi.cloud/node/01a1535e-8e6f-73e0-9d77-f8b4e4ec4ac5",
@@ -1357,7 +1358,7 @@
     "readMinutes": 10,
     "relatedModels": ["claude", "gemini", "openai-gpt", "qwen", "llama"],
     "relatedTools": ["cursor", "github-copilot", "notebooklm", "ollama"],
-    "relatedSlugs": ["choosing-an-ai-model", "models-and-mcp", "use-a-knowledge-base", "workspace-permissions-and-mcp-safety"],
+    "relatedSlugs": ["choosing-an-ai-model", "models-and-mcp", "use-a-knowledge-base", "long-documents-and-spreadsheets", "workspace-permissions-and-mcp-safety"],
     "sourceUrls": [
       "https://developers.openai.com/api/docs/models",
       "https://aistudio.google.com/docs/models",

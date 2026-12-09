@@ -20,13 +20,13 @@ export function createDocsPages({guides,models,tools,ui,url,esc,icon,external,bu
     return block(u.models,'models',spec.models||[])+block(u.tools,'tools',spec.tools||[]);
   }
   // The index digest is only a filter key, not a second copy of the guide. Keep
-  // the title, description, headings and a couple of representative bullets so
-  // the page stays under the compressed size budget as the guide library grows.
+  // the title, description, headings and one representative bullet per section
+  // so the 22 KB compressed budget still holds as the guide library grows.
   function digestFor(g,l){
     const tr=g[l],parts=[tr.title,tr.description];
     for(const s of tr.sections||[]){
       parts.push(s.heading);
-      for(const b of (s.bullets||[]).slice(0,2))parts.push(b);
+      for(const b of (s.bullets||[]).slice(0,1))parts.push(b);
       if(s.table)parts.push(s.table.caption);
     }
     return parts.join(' ').toLocaleLowerCase();
