@@ -84,7 +84,11 @@ Headless Chrome refuses to lay out narrower than 500 CSS pixels from the command
 
 ## Maintainer status
 
-### 2026-12-18 local validation (production pending)
+### 2026-12-18 production release
+
+Published `366c9cfcf44878f453124e3281ee4fcb56a91fc6` to `monkeyai-online-static` as Worker version `09e99380-6b9b-41f3-9c7d-d29254f862f5`. Wrangler read 658 files, uploaded 223 new or modified assets and reused 226.
+
+Node fetch with `Cache-Control: no-cache` and redirects disabled returned HTTP 200 for all 32 production URLs checked on https://monkeyai.online/: the two new guides, four related guides and the docs and tools indexes in all three languages, plus the sitemap, both llms files and all five JSON API endpoints. The sitemap, both llms files and `/api/docs.json` contained both new slugs and the 2026-12-18 date. The API reported 37 guides.
 
 On 7a16676 the original Back check passed in isolation but failed five times in six repeated traversals. Search now releases the modal lock before same-tab navigation and returns focus without scrolling. Six traversals passed after the fix; the permanent test repeats the same assertions three times. Build and check passed (204 indexable routes, 37 guides); browser: 639 checks passed. The docs indexes gzip to 17,996 / 19,612 / 18,392 bytes (en / zh / es).
 
