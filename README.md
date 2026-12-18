@@ -84,6 +84,14 @@ Headless Chrome refuses to lay out narrower than 500 CSS pixels from the command
 
 ## Maintainer status
 
+### 2026-12-18 local validation (production pending)
+
+On 7a16676 the original Back check passed in isolation but failed five times in six repeated traversals. Search now releases the modal lock before same-tab navigation and returns focus without scrolling. Six traversals passed after the fix; the permanent test repeats the same assertions three times. Build and check passed (204 indexable routes, 37 guides); browser: 639 checks passed. The docs indexes gzip to 17,996 / 19,612 / 18,392 bytes (en / zh / es).
+
+The prior 198 routes had incoming HTML links and JSON-LD, but only seven English guide pages had column headers. The short project/session guide now links to a resumption decision table; the deck guide links to a file acceptance table. Both new workflows include a visible FAQ and reciprocal links. The operations README was readable, but the official session and deck pages exposed only titles in the review browser. Approval persistence, native export options and default retention remain unknown. November model reviews were not refreshed.
+
+### Previous production snapshot
+
 Checked against `origin/main` on 2026-12-09.
 
 - **Site:** an independent community guide for MonkeyAI (百智办公 in Chinese), plus a reviewed tool directory and sourced model-family profiles. English, simplified Chinese, and Spanish stay in parallel. It is not the product site and not a copy of a sister directory.

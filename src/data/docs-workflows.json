@@ -6,6 +6,7 @@
     "reviewed": "2026-12-09",
     "readMinutes": 12,
     "relatedSlugs": [
+      "export-and-retain-deliverables",
       "choosing-models-for-code-and-documents",
       "use-a-knowledge-base",
       "scenario-report-ppt",
@@ -398,6 +399,7 @@
     "reviewed": "2026-12-09",
     "readMinutes": 11,
     "relatedSlugs": [
+      "resume-and-reapprove",
       "workspace-permissions-and-mcp-safety",
       "rules-and-policy",
       "account-resource-credits-faq",
@@ -822,6 +824,422 @@
             "P: ¿Una captura prueba quién hizo el trabajo? R: Muestra una pantalla en un momento; úsala con la cuenta y la aprobación.",
             "P: ¿El autoalojamiento lo guarda todo en el servidor? R: No; los modelos y herramientas externos pueden recibir contenido de la tarea.",
             "P: ¿Qué entrego a un auditor? R: Las cuatro capas, una hoja de revisión firmada y los huecos explícitos."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "resume-and-reapprove",
+    "category": "Workflows",
+    "docGroup": "learn",
+    "reviewed": "2026-12-18",
+    "readMinutes": 3,
+    "relatedSlugs": [
+      "projects-tasks-sessions",
+      "team-collaboration-and-audit-trail",
+      "export-and-retain-deliverables"
+    ],
+    "sourceUrls": [
+      "https://github.com/chaitin/MonkeyCode/blob/main/monkeyai/README.md",
+      "https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658"
+    ],
+    "en": {
+      "title": "Resuming a session: when to ask for approval again",
+      "description": "Before resuming a paused task, compare the file, action and recipient with the last approval. If any changed, stop and ask again.",
+      "sections": [
+        {
+          "heading": "Reconstruct the last safe step",
+          "paragraphs": [
+            "For a report interrupted after drafting, find the last saved version and the last confirmed action. Write down what remains. A request to prepare a draft does not authorize sending it. Use this community procedure for a handoff, not to override an administrator's rules."
+          ]
+        },
+        {
+          "heading": "Compare the request with the next action",
+          "paragraphs": [
+            "Read the proposed action aloud. If the owner cannot identify the exact file and destination from that sentence, narrow the request before continuing."
+          ],
+          "table": {
+            "caption": "Decision after an interruption",
+            "headers": [
+              "Observed state",
+              "Decision",
+              "Evidence to request"
+            ],
+            "rows": [
+              [
+                "Same draft, same reader",
+                "Resume review only",
+                "File name and revision"
+              ],
+              [
+                "Draft now goes to a client",
+                "Pause before sending",
+                "Named recipient and new approval"
+              ],
+              [
+                "Send interrupted",
+                "Do not retry yet",
+                "Delivery receipt or sent record"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "If delivery is uncertain",
+          "paragraphs": [
+            "Look for a receipt matching the version, destination and time. If none is visible, ask the sender to check the destination. Mark the result unknown until confirmed. Do not interpret an empty chat window as a failed send."
+          ]
+        },
+        {
+          "heading": "Approval checklist",
+          "bullets": [
+            "Name the owner and the exact revision.",
+            "Separate permission to read, edit and send.",
+            "Record the decision, expiry and next permitted step."
+          ]
+        },
+        {
+          "heading": "FAQ: Does reopening renew permission?",
+          "paragraphs": [
+            "Do not assume it does. Ask, for example: “May the editor update only the totals in report-v3, without sharing it?” Record a refusal as a stop, not a reason to switch accounts.",
+            "Source check, 2026-12-18: the operations README describes local consent for remote access. The session page was visible by title only. Automatic approval carryover: unknown."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "恢复会话时，什么时候要重新审批？",
+      "description": "续办暂停的任务前，先对照上次批准的文件、动作和接收人。任一项有变，就停下来重新确认。",
+      "sections": [
+        {
+          "heading": "找出最后一步可靠记录",
+          "paragraphs": [
+            "例如周报写到一半中断，先找最后保存的版本和最后确认完成的动作，再写下剩余工作。批准起草不等于批准发送。这套社区交接方法适用于续办，不能替代管理员的规则。"
+          ]
+        },
+        {
+          "heading": "把授权与下一步对照",
+          "paragraphs": [
+            "用一句话读出准备执行的动作。如果负责人听完还不知道要处理哪个文件、发到哪里，就先缩小范围。"
+          ],
+          "table": {
+            "caption": "中断后的决策表",
+            "headers": [
+              "当前状态",
+              "处理方式",
+              "所需依据"
+            ],
+            "rows": [
+              [
+                "原稿、原审阅人",
+                "仅继续审阅",
+                "文件名和版本"
+              ],
+              [
+                "草稿改发客户",
+                "发送前暂停",
+                "明确的收件人和新批准记录"
+              ],
+              [
+                "发送中断",
+                "暂不重试",
+                "送达回执或已发记录"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "无法确定是否送达怎么办",
+          "paragraphs": [
+            "查找版本、目的地和时间都吻合的回执。没有回执时，请发送人核对接收端，确认前标记为未知。会话窗口空白不能证明发送失败。"
+          ]
+        },
+        {
+          "heading": "审批核查清单",
+          "bullets": [
+            "写明负责人和具体版本。",
+            "分开确认读取、修改和发送权限。",
+            "记录决定、有效期和下一步允许的动作。"
+          ]
+        },
+        {
+          "heading": "常见问题：重新打开会话就能续用权限吗？",
+          "paragraphs": [
+            "不要默认沿用。可以这样问：“能否只修改周报第三版的合计数，不对外分享？”如果被拒绝就停下，不换账号继续。",
+            "官方来源核查于 2026-12-18：运维说明写明远程访问需本机批准；会话文档仅核到标题。审批是否自动沿用：未知（unknown）。"
+          ]
+        }
+      ]
+    },
+    "es": {
+      "title": "Retomar una sesión: cuándo volver a pedir permiso",
+      "description": "Antes de reanudar la tarea, compara archivo, acción y destinatario con la última autorización. Si algo cambió, detente y pide permiso de nuevo.",
+      "sections": [
+        {
+          "heading": "Identifica el último paso confirmado",
+          "paragraphs": [
+            "Si se interrumpió la redacción de un informe, localiza la última versión guardada y la última acción confirmada. Anota lo pendiente. El permiso para redactar no autoriza el envío. Este método comunitario sirve para un relevo, no para sustituir las reglas del administrador."
+          ]
+        },
+        {
+          "heading": "Contrasta el permiso con la próxima acción",
+          "paragraphs": [
+            "Describe la acción en una frase. Si el responsable no puede identificar el archivo y el destino, acota la petición antes de seguir."
+          ],
+          "table": {
+            "caption": "Decisiones tras una interrupción",
+            "headers": [
+              "Situación",
+              "Decisión",
+              "Prueba necesaria"
+            ],
+            "rows": [
+              [
+                "Mismo borrador y lector",
+                "Solo revisar",
+                "Nombre y versión"
+              ],
+              [
+                "Ahora se envía al cliente",
+                "Detener el envío",
+                "Destinatario y nueva autorización"
+              ],
+              [
+                "Envío interrumpido",
+                "No repetir aún",
+                "Acuse o registro de envío"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Si no consta la entrega",
+          "paragraphs": [
+            "Busca un acuse con la versión, el destino y la hora correctos. Si falta, pide al remitente que compruebe la recepción. Marca el resultado como desconocido hasta confirmarlo. Un chat vacío no prueba que el envío fallara."
+          ]
+        },
+        {
+          "heading": "Lista de comprobación",
+          "bullets": [
+            "Identifica al responsable y la versión.",
+            "Separa lectura, edición y envío.",
+            "Registra la decisión, la vigencia y el siguiente paso permitido."
+          ]
+        },
+        {
+          "heading": "Pregunta frecuente: ¿reabrir renueva el permiso?",
+          "paragraphs": [
+            "No lo des por hecho. Pregunta: «¿Se permite corregir solo los totales de informe-v3 sin compartirlo?». Si la respuesta es negativa, detente sin cambiar de cuenta.",
+            "Fuentes consultadas el 2026-12-18: el README de operaciones describe el consentimiento local para el acceso remoto. Solo se vio el título de la página de sesiones. Continuidad automática del permiso: desconocida (unknown)."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "export-and-retain-deliverables",
+    "category": "Workflows",
+    "docGroup": "learn",
+    "reviewed": "2026-12-18",
+    "readMinutes": 3,
+    "relatedSlugs": [
+      "scenario-report-ppt",
+      "long-documents-and-spreadsheets",
+      "resume-and-reapprove"
+    ],
+    "sourceUrls": [
+      "https://github.com/chaitin/MonkeyCode/blob/main/monkeyai/README.md",
+      "https://work.docs.baizhi.cloud/node/01a1538a-9693-781f-b134-97e7625ddbcd"
+    ],
+    "en": {
+      "title": "Export and retain a reviewable handoff",
+      "description": "Keep an editable master separate from the approved reading copy. Reopen the exported file outside the chat and log exactly which version went to whom.",
+      "sections": [
+        {
+          "heading": "Start with the recipient's task",
+          "paragraphs": [
+            "For a quarterly presentation, the editor needs to change charts while the reviewer needs to see the approved figures. Give each person only the copy they need. This is a community handoff procedure, not a backup policy or a legal archive."
+          ]
+        },
+        {
+          "heading": "Choose the handoff format",
+          "paragraphs": [
+            "Use these as target formats if available in your editor. A filename alone does not tell you whether a chart is editable or whether the notes are safe to share."
+          ],
+          "table": {
+            "caption": "Which copy to keep",
+            "headers": [
+              "Purpose",
+              "Example",
+              "Acceptance test"
+            ],
+            "rows": [
+              [
+                "Edit slides",
+                "PPTX master",
+                "Change a chart label in a duplicate"
+              ],
+              [
+                "Review layout",
+                "PDF copy",
+                "Compare page count and final slide"
+              ],
+              [
+                "Reuse figures",
+                "CSV extract",
+                "Check units, row count and leading zeros"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Recover a broken export",
+          "paragraphs": [
+            "If the last slide is missing, hold delivery. Compare the export range with the master and export to a new name. If export is unavailable, request the source from its owner and use an approved editor. Never rename a preview to simulate an editable file."
+          ]
+        },
+        {
+          "heading": "Retention checklist",
+          "bullets": [
+            "Record the file name, revision, owner and recipient.",
+            "Check notes, hidden content and links before sharing.",
+            "Set a review date under local policy and test retrieval from the approved location."
+          ]
+        },
+        {
+          "heading": "FAQ: Is the chat link enough?",
+          "paragraphs": [
+            "A link is useful context, not proof that the file remains accessible. Ask the recipient to reopen the exact copy and confirm a distinctive detail, such as the closing total. Store the receipt beside the release record.",
+            "Source check, 2026-12-18: the operations README covers deployment storage; only the title of the deck guide was visible. Native export options and default retention: unknown."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "title": "导出后如何验收和留存交付物？",
+      "description": "可编辑母版与批准阅览的副本分开保存。离开会话重新打开导出文件，再登记发给谁、发的是哪一版。",
+      "sections": [
+        {
+          "heading": "先看接收人要做什么",
+          "paragraphs": [
+            "季度汇报中，编辑要改图表，审阅人只需核对获批数字。每人只拿所需副本。这是社区建议的日常交接办法，不代替系统备份或法定归档。"
+          ]
+        },
+        {
+          "heading": "选择交付格式",
+          "paragraphs": [
+            "以下是编辑器支持时可选的目标格式。只看扩展名，无法判断图表能否编辑，也不能判断备注能否对外公开。"
+          ],
+          "table": {
+            "caption": "不同用途的留存副本",
+            "headers": [
+              "用途",
+              "示例",
+              "验收动作"
+            ],
+            "rows": [
+              [
+                "继续改稿",
+                "PPTX 母版",
+                "在复制件中改动一个图表标签"
+              ],
+              [
+                "核对版式",
+                "PDF 阅览件",
+                "比对页数与末页"
+              ],
+              [
+                "复用数据",
+                "CSV 摘录",
+                "核对单位、行数和前导零"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "导出不完整时如何补救",
+          "paragraphs": [
+            "如果末页丢失，先暂停交付。对照母版核查导出范围，换新文件名重新导出。没有导出入口时，向负责人索取源文件，用获准的编辑器处理。不要靠改扩展名把预览图当成可编辑文件。"
+          ]
+        },
+        {
+          "heading": "留存核查清单",
+          "bullets": [
+            "登记文件名、版本、负责人和接收人。",
+            "分享前检查备注、隐藏内容和链接。",
+            "按内部制度设置复查日，从指定位置试取文件。"
+          ]
+        },
+        {
+          "heading": "常见问题：只存会话链接够吗？",
+          "paragraphs": [
+            "链接能补充上下文，但不能证明文件仍可取回。请接收人重新打开指定副本，确认末页合计数等细节，把回执与交付记录放在一起。",
+            "官方来源核查于 2026-12-18：运维说明涉及部署存储；汇报文档仅核到标题。原生导出选项和默认留存期限：未知（unknown）。"
+          ]
+        }
+      ]
+    },
+    "es": {
+      "title": "Cómo exportar y conservar una entrega verificable",
+      "description": "Separa el original editable de la copia aprobada para lectura. Abre el archivo exportado fuera del chat y registra qué versión recibió cada persona.",
+      "sections": [
+        {
+          "heading": "Parte de la tarea del destinatario",
+          "paragraphs": [
+            "En una presentación trimestral, quien edita necesita cambiar gráficos y quien revisa solo necesita comprobar cifras. Entrega a cada persona únicamente su copia. Este procedimiento comunitario no sustituye una copia de seguridad ni un archivo legal."
+          ]
+        },
+        {
+          "heading": "Elige el formato de entrega",
+          "paragraphs": [
+            "Usa estos formatos si el editor los admite. La extensión no indica si se puede editar un gráfico ni si se pueden divulgar las notas."
+          ],
+          "table": {
+            "caption": "Copias según el uso",
+            "headers": [
+              "Objetivo",
+              "Ejemplo",
+              "Prueba de aceptación"
+            ],
+            "rows": [
+              [
+                "Editar diapositivas",
+                "Original PPTX",
+                "Cambiar una etiqueta en un duplicado"
+              ],
+              [
+                "Revisar el diseño",
+                "Copia PDF",
+                "Comparar número de páginas y última diapositiva"
+              ],
+              [
+                "Reutilizar cifras",
+                "Extracto CSV",
+                "Verificar unidades, filas y ceros iniciales"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Si falla la exportación",
+          "paragraphs": [
+            "Si falta la última diapositiva, suspende la entrega. Compara el intervalo de exportación con el original y guarda otra copia con un nombre nuevo. Si no se puede exportar, pide el original al responsable y usa un editor autorizado. Cambiar la extensión no convierte una vista previa en un archivo editable."
+          ]
+        },
+        {
+          "heading": "Lista de conservación",
+          "bullets": [
+            "Anota nombre, versión, responsable y destinatario.",
+            "Revisa notas, contenido oculto y enlaces.",
+            "Fija una fecha de revisión según la política interna y recupera la copia desde la ubicación autorizada."
+          ]
+        },
+        {
+          "heading": "Pregunta frecuente: ¿basta el enlace al chat?",
+          "paragraphs": [
+            "El enlace aporta contexto, pero no garantiza el acceso al archivo. Pide que se abra la copia exacta y se confirme un detalle como el total final. Guarda el acuse con el registro de entrega.",
+            "Fuentes consultadas el 2026-12-18: el README de operaciones trata el almacenamiento del despliegue. Solo se vio el título de la guía de presentaciones. Opciones de exportación nativas y plazo de conservación: desconocidos (unknown)."
           ]
         }
       ]

@@ -1,6 +1,7 @@
 [
   {
     "slug": "scenario-report-ppt",
+    "relatedSlugs": ["export-and-retain-deliverables"],
     "category": "Scenarios",
     "docGroup": "scenarios",
     "reviewed": "2026-11-10",
