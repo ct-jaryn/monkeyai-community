@@ -105,6 +105,10 @@ Checked against `origin/main` on 2026-12-09.
 - **Checks:** `npm run build` produced 198 localized pages plus the 404, sitemap and robots files. `npm run check` passed with 0 issues: 199 HTML files, 198 indexable routes, 35 guides, 14,765 internal links and a 61 KB search index. The three `/docs/` index pages gzip to 17,520, 19,025 and 17,901 bytes, under the 22,528-byte budget. `npm run check:browser` ran 623 checks with one failure, `search: Back returns to y=0 instead of 600`, on Chrome 158.0.8127.108. `public/app.js`, the styles and `/tools/` were unchanged in this commit, so the new guides do not explain that failure; it remains an open browser-check issue for a separate fix.
 - **Left untouched:** pull request #2 (`pranshuchittora:add-agent-qa-20261110`) and the zone Redirect Rules. Redirects for http to https and www to the apex stay in Cloudflare (Rules > Redirect Rules). This repository does not contain that rule; `worker.js` only keeps a fallback.
 
+### Repository cleanup (2026-12-23)
+
+All 17 remote branches other than `main` were deleted on 2026-12-23 and the pull requests open against them were closed. Pull request #2 (`pranshuchittora:add-agent-qa-20261110`) comes from a fork and remains open. `main` is the only branch; no site content changed.
+
 ## Deployment
 
 Preview locally with `npm run dev` and open `http://127.0.0.1:4173/`. The live site is Cloudflare Workers static assets. The Worker files are in `deploy/cloudflare-workers/`. Zone credentials, tokens, and account data are not stored in this repository. Staging, recorded there as `monkeyai-online-static-staging.jaryn1557.workers.dev`, is noindex. This repository does not document a second staging command.
