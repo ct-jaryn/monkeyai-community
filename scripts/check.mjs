@@ -8,6 +8,8 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 // Parse the delivered HTML independently of the generator. No browser or package
 // installation is required; Python's standard library handles entities and tags.
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+// Windows may only expose `python` (or a Store stub for `python3`), so probe once and reuse the working command.
+const pythonCmd=(()=>{for(const cmd of ['python3','python']){const probe=spawnSync(cmd,['--version'],{encoding:'utf8'});if(!probe.error&&probe.status===0)return cmd;}return 'python3';})();
 const issues=[];
 const metrics={htmlFiles:0,indexableRoutes:0,languageGroups:0,internalLinks:0,assetReferences:0,jsonLdBlocks:0,sitemapUrls:0,tools:0,guides:0,models:0,logoMappings:0,uniqueLogoAssets:0,brandInstances:0,svgAssetsChecked:0,localizedDataEntries:0,contrastPairsChecked:0};
 const error=(where,message)=>issues.push(`${where}: ${message}`);
@@ -118,7 +120,7 @@ ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'
 entries=[{'loc':u.findtext(ns+'loc'),'lastmod':u.findtext(ns+'lastmod')} for u in sitemap.findall(ns+'url')]
 print(json.dumps({'documents':docs,'sitemap':[e['loc'] for e in entries],'sitemapEntries':entries},ensure_ascii=False))
 `;
-const parsed=spawnSync('python3',['-c',parser,path.join(root,'dist')],{encoding:'utf8',maxBuffer:32*1024*1024});
+const parsed=spawnSync(pythonCmd,['-c',parser,path.join(root,'dist')],{encoding:'utf8',maxBuffer:32*1024*1024});
 if(parsed.error||parsed.status!==0){console.error(`HTML/XML parser failed: ${parsed.error?.message||parsed.stderr}`);process.exit(1);}
 const {documents,sitemap,sitemapEntries}=JSON.parse(parsed.stdout);
 metrics.htmlFiles=Object.keys(documents).length;
@@ -911,7 +913,7 @@ for(const src of logoAssets){
   if(ext==='.png')expect(bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))&&bytes.length>=24&&bytes.readUInt32BE(16)>1&&bytes.readUInt32BE(20)>1,src,'not a usable PNG image');
   else if(ext==='.svg'){
     metrics.svgAssetsChecked++;
-    const svgCheck=spawnSync('python3',['-c',String.raw`import sys,re,xml.etree.ElementTree as E
+    const svgCheck=spawnSync(pythonCmd,['-c',String.raw`import sys,re,xml.etree.ElementTree as E
 s=open(sys.argv[1]).read()
 assert not re.search(r'<!DOCTYPE|<!ENTITY',s,re.I),'DTD/entity declarations are forbidden'
 r=E.fromstring(s)

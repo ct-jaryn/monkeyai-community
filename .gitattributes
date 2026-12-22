@@ -1,0 +1,2 @@
+# Logo SVGs are hashed byte-for-byte in docs/logo-sources.json, so keep LF line endings on every platform.
+*.svg text eol=lf

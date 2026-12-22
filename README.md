@@ -1,5 +1,10 @@
 # MonkeyAI Community
 
+## Maintenance record (2026-12-23)
+
+- Fixed `scripts/check.mjs` to fall back from `python3` to `python` on Windows (the `python3` alias exits 9009), and added `.gitattributes` (`*.svg text eol=lf`) so the 7 tracked logo SVGs keep their reviewed hashes when checked out with autocrlf.
+- Verification: `node scripts/build.mjs` plus `node scripts/check.mjs` report 0 issues; the community, languages, search, worker, deploy and ai-robots checks all exit 0.
+
 [![Build and check](https://github.com/ct-jaryn/monkeyai-community/actions/workflows/check.yml/badge.svg)](https://github.com/ct-jaryn/monkeyai-community/actions/workflows/check.yml)
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
