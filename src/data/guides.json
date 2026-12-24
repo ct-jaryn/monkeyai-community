@@ -4,12 +4,12 @@
     "category": "Start here",
     "readMinutes": 5,
     "sourceUrls": [
-      "https://github.com/chaitin/MonkeyCode",
+      "https://github.com/chaitin/MonkeyAI",
       "https://work.baizhi.cloud/",
       "https://work.docs.baizhi.cloud/",
-      "https://github.com/chaitin/MonkeyCode/blob/ad169c9b946ea04a1fc19a7abff9815d38116a73/README.md",
+      "https://github.com/chaitin/MonkeyAI/blob/ad169c9b946ea04a1fc19a7abff9815d38116a73/README.md",
       "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d",
-      "https://github.com/chaitin/MonkeyCode/blob/main/README.md",
+      "https://github.com/chaitin/MonkeyAI/blob/main/README.md",
       "https://apps.apple.com/cn/app/id6829699295"
     ],
     "en": {
@@ -19,7 +19,7 @@
         {
           "heading": "Understand the workspace",
           "paragraphs": [
-            "MonkeyAI, called 百智办公 in Chinese, is an open-source AI workspace for teams maintained in the chaitin/MonkeyCode repository. It brings office work, coding, and creative tasks into a shared environment. Instead of only asking a question, you can provide materials, describe an outcome, and continue refining the result in the same conversation.",
+            "MonkeyAI, called 百智办公 in Chinese, is an open-source AI workspace for teams maintained by Chaitin in the chaitin/MonkeyAI repository (renamed from chaitin/MonkeyCode; old GitHub links redirect and chaitin/MonkeyAI links were verified on 2026-12-24). The upstream README describes it as “An open-source AI workspace for teams, with enterprise-grade administration,” covering office work (slides, documents, spreadsheets and files), coding, and design (posters, interactions and microdramas), with shared models, knowledge bases, skills, experts, MCP connectors and rules administered at team level.",
             "This is an independent community guide. Product behavior, available models, and access depend on the server and resources your team configures. For the authoritative product instructions, follow the upstream documentation linked below."
           ],
           "bullets": [
@@ -30,9 +30,9 @@
         {
           "heading": "Choose how to connect",
           "paragraphs": [
-            "The official homepage download section checked on 2026-11-26 offers a browser demo plus Android, an iOS listing on the China App Store named 百智办公平台, Windows x64, a separate Windows 7-compatible x64 build, macOS Apple Silicon, macOS Intel, Linux x64, Linux ARM64, and UnionTech UOS. Linux x64 and Linux ARM each offer an AppImage and a deb package. UnionTech UOS uses the Linux x64 AppImage. Kylin is labeled as the Kylin app market and has no direct file on the page. HarmonyOS phone and HarmonyOS desktop stay disabled and labeled coming soon. An earlier review on 2026-11-10 found the v20261108 changelog saying Office file preview was fixed on UnionTech UOS and other Linux systems. That changelog line was not re-tested on 2026-11-26. The guide Choose a MonkeyAI client records the labels and the limits.",
+            "The official homepage download section checked on 2026-12-24 lists 13 client cards: Web (demo), Android, iOS, Windows, Win7 compatibility build, macOS ARM, macOS Intel, Linux x64, Linux ARM, Kylin, UnionTech UOS, HarmonyOS phone and HarmonyOS desktop. Range probes (Range: bytes=0-0) of 9 binary package URLs all returned HTTP 206 partial content: Android APK is 46,414,083 bytes (Last-Modified Fri, 18 Dec 2026 20:06:18 GMT), Windows x64 is 341,386,408 bytes and Windows 7 x64 is 274,891,912 bytes (desktop packages carry Last-Modified Wed, 23 Dec 2026 GMT). Linux x64 offers an AppImage (x86_64 in filename) and a deb (amd64); Linux ARM64 offers an AppImage and a deb. UnionTech UOS links the Linux x64 AppImage, Kylin is labeled with the Kylin app market and has an empty link target, and HarmonyOS phone and desktop stay labeled coming soon (敬请期待) with empty link targets. An earlier v20261108 changelog mentioned Office preview fixes on UnionTech UOS and other Linux systems; this site did not re-test Office preview rendering on 2026-12-24. The guide Choose a MonkeyAI client records per-package details and limits.",
             "To try the desktop client, the upstream README instructs users to enter https://demo.work.baizhi.cloud/ as the server address and sign in using an email verification code. For an existing team, use the server address and access method supplied by your administrator.",
-            "The upstream README checked on 2026-11-26 still lists only the browser demo, Windows x64, macOS Apple Silicon, macOS Intel, and Linux x64, and marks Android, iOS, Linux ARM64, and HarmonyOS desktop as coming soon. It does not list the Windows 7 build, UnionTech UOS, Kylin, or HarmonyOS phone. The homepage and the README disagree, so check the current download section before sending a link."
+            "The Download the client section of the upstream README on chaitin/MonkeyAI checked on 2026-12-24 no longer embeds an operating-system table and no longer labels Android, iOS, Linux ARM64 or HarmonyOS desktop as coming soon; it contains a single link to the official site's download section (https://work.baizhi.cloud/en/#clients). There is therefore no longer a separate README OS list to contradict the homepage download section. For iPhone users, the iOS button on the English homepage (pointing to a US App Store URL for id 6829699295) redirected during this check to https://apps.apple.com/cn/iphone/today rather than an app detail page, whereas https://apps.apple.com/cn/app/id6829699295 returned HTTP 200 for 百智办公平台 (version 26.1219.1, 43.9 MB, free, ages 13+, developer 北京长亭科技有限公司, iOS 16.6 or later, 简体中文和另外7种 — 8 languages in all). Its Mac compatibility note lists macOS 13.5 or later on an Apple M1 or later chip while also stating it is designed for iPhone and not verified for macOS."
           ],
           "bullets": [
             "Get installers through upstream links.",
@@ -70,7 +70,7 @@
         {
           "heading": "先了解工作空间",
           "paragraphs": [
-            "MonkeyAI 的中文产品名是百智办公，上游由 chaitin/MonkeyCode 仓库维护，是面向团队的开源 AI 办公工作台。它把办公、编程和创作任务放在同一个协作环境中。你可以提供资料、说明希望得到的成果，并在同一会话里继续修改。",
+            "MonkeyAI（中文名百智办公）是长亭科技维护的开源团队 AI 工作台，官方仓库现位于 chaitin/MonkeyAI（由 chaitin/MonkeyCode 改名而来，旧 GitHub 链接仍会跳转，chaitin/MonkeyAI 链接已于 2026-12-24 实测可访问）。上游 README 将其描述为“面向团队、具备企业级管理能力的开源 AI 工作台”，覆盖办公（演示文稿、文档、表格与文件）、编程以及设计（海报、交互与微短剧），并在团队层面统一管理共享模型、知识库、技能、专家、MCP 连接器与规则。",
             "本篇由独立爱好者社区编写。具体界面、可用模型和访问方式取决于团队服务器与管理员配置。权威产品说明请查阅文末的上游文档；本指南提供经过整理的入门路径，不代表官方完整文档的逐字翻译。"
           ],
           "bullets": [
@@ -81,9 +81,9 @@
         {
           "heading": "选择连接方式",
           "paragraphs": [
-            "2026-11-26 核对的官网首页下载区提供浏览器演示，以及 Android、中国区 App Store 上名为百智办公平台的 iOS 页面、Windows x64、单独的 Win7 兼容 x64、macOS Apple Silicon、macOS Intel、Linux x64、Linux ARM64 和统信 UOS。Linux x64 与 Linux ARM 各自提供 AppImage 和 deb。统信 UOS 使用 Linux x64 的 AppImage。银河麒麟只标注为麒麟应用市场，页面上没有直接文件。鸿蒙手机和鸿蒙桌面仍被禁用并标为敬请期待。2026-11-10 的较早复核看到 v20261108 更新日志写明已修复统信 UOS 等 Linux 系统的 Office 文件预览；这一条在 2026-11-26 没有重新测试。指南《选择 MonkeyAI 客户端》记录了这些标注和限制。",
+            "2026-12-24 核对的官网下载区共有 13 张客户端卡片：Web（浏览器演示）、Android、iOS、Windows、Win7 兼容版、macOS ARM、macOS Intel、Linux x64、Linux ARM、银河麒麟、统信 UOS、鸿蒙手机与鸿蒙桌面。对其中 9 个二进制安装包地址做 Range 探测（Range: bytes=0-0）全部返回 HTTP 206 部分内容响应：Android APK 为 46,414,083 字节（Last-Modified 为 Fri, 18 Dec 2026 20:06:18 GMT），Windows x64 为 341,386,408 字节、Win7 x64 为 274,891,912 字节（桌面安装包的 Last-Modified 均为 Wed, 23 Dec 2026 GMT 时段）。Linux x64 提供 AppImage（文件名含 x86_64）和 deb（amd64），Linux ARM64 提供 AppImage 和 deb。统信 UOS 指向 Linux x64 AppImage；银河麒麟标注“麒麟应用市场”且链接地址为空；鸿蒙手机与鸿蒙桌面仍标注“敬请期待”且链接地址为空。较早的 v20261108 更新日志曾提到修复统信 UOS 等 Linux 系统的 Office 预览问题；本站未在 2026-12-24 重测 Office 预览渲染效果。各安装包的具体数值与限制见“客户端选择”指南。",
             "根据上游 README，体验桌面客户端时可填写 https://demo.work.baizhi.cloud/ 作为演示服务器地址，再通过邮箱验证码登录。如果加入现有团队，请向管理员获取服务器地址和团队采用的登录方式，不要把演示空间当成自己的正式团队环境。",
-            "2026-11-26 核对的上游 README 仍只列出浏览器演示、Windows x64、macOS Apple Silicon、macOS Intel 和 Linux x64，并把 Android、iOS、Linux ARM64 与鸿蒙桌面标为敬请期待。它没有列出 Windows 7 兼容版、统信 UOS、银河麒麟或鸿蒙手机。首页和 README 不一致，转发链接前应查看当前下载区。"
+            "2026-12-24 核对的 chaitin/MonkeyAI 上游 README 中，“Download the client”部分已不再自带操作系统表格，也不再标注 Android、iOS、Linux ARM64 或鸿蒙桌面为即将推出（coming soon），而是只放了一个指向官网下载区（https://work.baizhi.cloud/en/#clients）的链接。因此，README 不再有一张独立的系统清单与首页下载区冲突。对 iPhone 用户，英文首页上的 iOS 按钮（指向 id 为 6829699295 的美区 App Store 链接）在本次核对时跳转到了 https://apps.apple.com/cn/iphone/today，而不是应用详情页；中国区链接 https://apps.apple.com/cn/app/id6829699295 则正常返回 HTTP 200，对应应用“百智办公平台”（版本 26.1219.1，大小 43.9 MB，免费，年龄 13+，开发者北京长亭科技有限公司，要求 iOS 16.6 或更高版本，语言为“简体中文和另外7种”即共 8 种语言）。其 Mac 兼容性标注为 macOS 13.5 或更高版本并配有 Apple M1 或更高芯片，但同时注明“专为 iPhone 设计。未针对 macOS 验证”。"
           ],
           "bullets": [
             "从上游页面进入下载安装链接。",
@@ -121,7 +121,7 @@
         {
           "heading": "Conoce el espacio de trabajo",
           "paragraphs": [
-            "MonkeyAI, llamado 百智办公 en chino, es un espacio de trabajo de IA de código abierto para equipos. Su repositorio de referencia es chaitin/MonkeyCode. Reúne tareas de oficina, programación y creación: puedes aportar materiales, describir el resultado deseado y seguir ajustándolo dentro de la misma conversación.",
+            "MonkeyAI, llamado 百智办公 en chino, es un espacio de trabajo de IA abierto para equipos mantenido por Chaitin en el repositorio chaitin/MonkeyAI (renombrado desde chaitin/MonkeyCode; los enlaces antiguos de GitHub redirigen y los de chaitin/MonkeyAI se verificaron el 2026-12-24). El README oficial lo describe como «un espacio de trabajo de IA abierto para equipos, con administración de nivel empresarial», que abarca ofimática (presentaciones, documentos, hojas de cálculo y archivos), programación y diseño (carteles, interacciones y microdramas), con administración compartida de modelos, bases de conocimiento, habilidades, expertos, conectores MCP y reglas.",
             "Esta es una guía de una comunidad independiente. La interfaz, los modelos disponibles y el acceso dependen del servidor y de los recursos que configure cada equipo. Consulta la documentación del proyecto para las instrucciones oficiales. Empieza con una tarea pequeña cuyo resultado puedas comprobar."
           ],
           "bullets": [
@@ -132,9 +132,9 @@
         {
           "heading": "Elige cómo conectarte",
           "paragraphs": [
-            "La sección de descargas de la página oficial comprobada el 2026-11-26 ofrece una demostración web más Android, una ficha de iOS en el App Store de China llamada 百智办公平台, Windows x64, una versión x64 compatible con Windows 7, macOS Apple Silicon, macOS Intel, Linux x64, Linux ARM64 y UnionTech UOS. Linux x64 y Linux ARM ofrecen cada uno un AppImage y un paquete deb. UnionTech UOS usa el AppImage de Linux x64. Kylin aparece como mercado de aplicaciones Kylin y no tiene un archivo directo en la página. El teléfono HarmonyOS y el escritorio HarmonyOS siguen desactivados y etiquetados como próximos. Una revisión anterior del 2026-11-10 encontró el registro v20261108, que decía que la vista previa de archivos Office se había corregido en UnionTech UOS y otros sistemas Linux. Esa línea no se volvió a probar el 2026-11-26. La guía Elige un cliente de MonkeyAI recoge las etiquetas y los límites.",
+            "La sección oficial de descargas consultada el 2026-12-24 muestra 13 tarjetas de cliente: Web (demostración), Android, iOS, Windows, versión de compatibilidad con Win7, macOS ARM, macOS Intel, Linux x64, Linux ARM, Kylin, UnionTech UOS, teléfono HarmonyOS y escritorio HarmonyOS. Las sondas Range (Range: bytes=0-0) sobre 9 URL de paquetes binarios devolvieron todas HTTP 206 (contenido parcial): el APK de Android mide 46,414,083 bytes (Last-Modified Fri, 18 Dec 2026 20:06:18 GMT), Windows x64 mide 341,386,408 bytes y Windows 7 x64 mide 274,891,912 bytes (los paquetes de escritorio tienen Last-Modified del miércoles 23 de diciembre de 2026 GMT). Linux x64 ofrece AppImage (x86_64 en el nombre) y deb (amd64); Linux ARM64 ofrece AppImage y deb. UnionTech UOS enlaza al AppImage de Linux x64, Kylin aparece con la tienda de aplicaciones Kylin y tiene enlace vacío, y HarmonyOS para teléfono y escritorio siguen etiquetados como 敬请期待 (próximamente) con enlaces vacíos. Un registro anterior v20261108 mencionó arreglos de vista previa de Office en UnionTech UOS y otros Linux; este sitio no volvió a probar esa vista previa el 2026-12-24. La guía Elegir un cliente de MonkeyAI detalla cada paquete.",
             "Para probar el cliente de escritorio, el README indica introducir https://demo.work.baizhi.cloud/ como dirección del servidor y acceder mediante un código de verificación enviado por correo electrónico. Si te incorporas a un equipo existente, utiliza la dirección y el método de acceso proporcionados por su administrador.",
-            "El README revisado el 2026-11-26 todavía incluye solo la demostración web, Windows x64, macOS Apple Silicon, macOS Intel y Linux x64, y marca Android, iOS, Linux ARM64 y el escritorio de HarmonyOS como próximos. No incluye la versión para Windows 7, UnionTech UOS, Kylin ni el teléfono HarmonyOS. La página oficial y el README no coinciden, así que comprueba la sección de descargas actual antes de enviar un enlace."
+            "La sección «Download the client» del README en chaitin/MonkeyAI consultada el 2026-12-24 ya no incluye una tabla por sistema operativo ni marca Android, iOS, Linux ARM64 o el escritorio HarmonyOS como próximamente (coming soon): contiene un único enlace a la sección de descargas del sitio oficial (https://work.baizhi.cloud/en/#clients). Por tanto, ya no hay una lista de sistemas del README que contradiga la de la página de inicio. Para usuarios de iPhone, el botón de iOS de la portada en inglés (que apunta a una URL del App Store de EE. UU. para el id 6829699295) redirigió durante esta revisión a https://apps.apple.com/cn/iphone/today en lugar de a la ficha de la app, mientras que https://apps.apple.com/cn/app/id6829699295 devolvió HTTP 200 para 百智办公平台 (versión 26.1219.1, 43,9 MB, gratis, para mayores de 13 años, desarrollador 北京长亭科技有限公司, iOS 16.6 o posterior, y 简体中文和另外7种: 8 idiomas en total). Su nota de compatibilidad con Mac indica macOS 13.5 o posterior con chip Apple M1 o superior, aunque añade que está diseñada para iPhone y no se ha verificado para macOS."
           ],
           "bullets": [
             "Descarga los instaladores mediante los enlaces del proyecto.",
@@ -165,7 +165,7 @@
         }
       ]
     },
-    "reviewed": "2026-11-26"
+    "reviewed": "2026-12-24"
   },
   {
     "slug": "ai-workflows",
@@ -173,9 +173,9 @@
     "readMinutes": 6,
     "sourceUrls": [
       "https://work.baizhi.cloud/",
-      "https://github.com/chaitin/MonkeyCode",
-      "https://github.com/chaitin/MonkeyCode/blob/ad169c9b946ea04a1fc19a7abff9815d38116a73/README.md",
-      "https://github.com/chaitin/MonkeyCode/pull/1507"
+      "https://github.com/chaitin/MonkeyAI",
+      "https://github.com/chaitin/MonkeyAI/blob/ad169c9b946ea04a1fc19a7abff9815d38116a73/README.md",
+      "https://github.com/chaitin/MonkeyAI/pull/1507"
     ],
     "en": {
       "title": "Build an AI workflow that you can verify",
@@ -334,11 +334,11 @@
     "category": "Connect & extend",
     "readMinutes": 6,
     "sourceUrls": [
-      "https://github.com/chaitin/MonkeyCode",
+      "https://github.com/chaitin/MonkeyAI",
       "https://work.docs.baizhi.cloud/",
-      "https://github.com/chaitin/MonkeyCode/blob/ad169c9b946ea04a1fc19a7abff9815d38116a73/monkeyai/README.md",
-      "https://github.com/chaitin/MonkeyCode/blob/ad169c9b946ea04a1fc19a7abff9815d38116a73/README.md",
-      "https://github.com/chaitin/MonkeyCode/pull/1507"
+      "https://github.com/chaitin/MonkeyAI/blob/ad169c9b946ea04a1fc19a7abff9815d38116a73/monkeyai/README.md",
+      "https://github.com/chaitin/MonkeyAI/blob/ad169c9b946ea04a1fc19a7abff9815d38116a73/README.md",
+      "https://github.com/chaitin/MonkeyAI/pull/1507"
     ],
     "en": {
       "title": "Understand models, MCP, and shared resources",
@@ -502,14 +502,15 @@
     "category": "Self-hosting",
     "readMinutes": 8,
     "sourceUrls": [
-      "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/README.md",
-      "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/README.md",
-      "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/docker-compose.yml",
-      "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/.env.example",
+      "https://github.com/chaitin/MonkeyAI/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/README.md",
+      "https://github.com/chaitin/MonkeyAI/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/README.md",
+      "https://github.com/chaitin/MonkeyAI/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/docker-compose.yml",
+      "https://github.com/chaitin/MonkeyAI/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/.env.example",
       "https://work.docs.baizhi.cloud/node/01a14442-25b2-7c57-80f6-9436f2f5387d",
       "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d",
       "https://work.docs.baizhi.cloud/node/01a216b9-eec1-7d42-a924-410c28f56aaf",
-      "https://work.docs.baizhi.cloud/node/01a21729-cb65-74f1-b5d5-4618fd87cabf"
+      "https://work.docs.baizhi.cloud/node/01a21729-cb65-74f1-b5d5-4618fd87cabf",
+      "https://github.com/chaitin/MonkeyAI/blob/main/README.md"
     ],
     "en": {
       "title": "Plan a self-hosted MonkeyAI workspace",
@@ -518,7 +519,7 @@
         {
           "heading": "Decide what your server will own",
           "paragraphs": [
-            "Self-hosting lets your team manage the server, stored team data, access, backups, and upgrades. The upstream README describes a lightweight starting configuration of one CPU core and 1 GB of memory. Treat that line as the README's lightweight start, not as a measured capacity. The installation tutorial checked on 2026-11-26 still lists at least 1 core, 1 GB of memory and 15 GB of free disk, and a separate page the same day gives a headcount table. Neither line sizes a machine that runs a local model. The section below keeps those sources apart. The v20261026 changelog says MonkeyAI was publicly released as open source and supports private deployment and enterprise team administration. Open source and private deployment do not mean external models, tools, or hosted services are free; check current prices, quotas, and licenses with the provider and in the product.",
+            "Self-hosting lets your team manage the server, stored team data, access, backups and upgrades. Checked on 2026-12-24, the upstream README (now in chaitin/MonkeyAI, renamed from chaitin/MonkeyCode) and the official installation tutorial now agree on disk space: both recommend or require at least 15 GB of free disk, alongside a lightweight minimum of 1 CPU core and 1 GB of memory on Linux amd64 or arm64. The tutorial also requires running as root and Docker Compose 2.20 or newer, and states that HTTPS port 443 is used by default with HTTP port 80 redirecting to the configured access URL (an intranet deployment needs no public entry point, while an online install must reach the release site and image registry). Today's FAQ adds that new installations default to ports 80 and 443 while 8080 and 8443 are Compose fallback ports. The headcount table later in this guide is a separate office-server reference, and sections 2 to 4 below deliberately preserve the pinned source-Compose walkthrough (revision 0d525d063d54efe2788c2b7e4c29980d0b82c17e, including localhost:8080 for initial source-based startup) rather than mixing it with the packaged installer. Open source and private deployment do not mean external models, tools or hosted services are free; check current prices, quotas and licenses with each provider.",
             "Before installation, choose an administrator, a server address, and a plan for backups and maintenance. Review the current official deployment documentation. This community guide explains the decisions and checks around deployment; it does not replace the upstream operating instructions or claim that an installation has been tested on your infrastructure."
           ],
           "bullets": [
@@ -563,15 +564,15 @@
         {
           "heading": "Separate the server floor from a local-model machine",
           "paragraphs": [
-            "The machine-sizing page checked on 2026-11-26 says it estimates whether capacity fits, not how fast a task runs. It says the server minimum still follows the installation tutorial: Linux on amd64 or arm64, at least 1 core, 1 GB of memory, and 15 GB of free disk. When models are reached through an external API, that page says you usually should not size the server by its video-memory rules. It also says the count is how many tasks run at once on that machine, not how many people are on the team. This site did not run those workloads.",
-            "The server-requirements page, published on 2026-11-26, is a different table. It describes one centralized Linux server for the company. It says the minimum column fits a stable headcount that has not turned on a knowledge base, and the recommended column leaves room for growth, a knowledge base, or long-term audit logs. Its storage note is an office estimate, not a measurement by this community: about 50 MB of session and log data per person per month, about 600 GB a year at 1,000 people, plus about 1 GB of raw knowledge-base files per person. It says 2 TB at that headcount covers more than two years, and it suggests mounting the data disk at /data. The first row is labeled as the free edition on that page. This site did not check what that edition includes."
+            "The machine-sizing page checked on 2026-12-24 says it estimates whether capacity fits, not how fast a task runs, and explicitly warns it is a first-pass capacity screen rather than a performance ranking or a substitute for deployment testing. It says the server minimum still follows installation: Linux amd64 or arm64 with at least 1 core, 1 GB memory and 15 GB free disk. When models are reached through an external API, you usually should not size the server by its video-memory rules, and scale means tasks running at once on that machine, not total team headcount. For local models, the page gives video memory budget = weights + KV cache + runtime budget, with KV cache growing linearly with context length and concurrent task count, and advises budgeting 90 percent of nominal video memory as usable. It distinguishes discrete graphics cards (video memory and system RAM counted separately) from unified-memory devices (both share one pool), budgets local retrieval indexes at roughly twice the raw vector size for disk and resident memory, and illustrates video-generation sizing with Wan2.2 TI2V-5B (24 GB video memory floor when run serially, 72 GB memory sample) and Wan2.1 T2V-1.3B (about 20.65 GB video memory / 42.02 GB memory serial estimates). This site did not run those workloads.",
+            "The server-requirements page, checked on 2026-12-24, is a different table for one centralized Linux server serving a company (managing model access, skills and MCP settings, accounts and permissions, knowledge bases and audit centrally). It says the minimum column fits a stable headcount that has not enabled a knowledge base, and the recommended column leaves room for growth, a knowledge base or long-term audit logs. Its storage note is an office estimate, not a measurement by this community: about 50 MB of session and log data per person per month, about 600 GB a year at 1,000 people, plus about 1 GB of raw knowledge-base files per person. It says 2 TB at that headcount covers more than two years, notes that enabling a session archiving policy can further reduce usage, and suggests mounting the data disk separately at /data. The first row is labeled as the free edition on that page; the upstream README plan table checked on the same day lists the Free plan as $0 with up to 10 seats (paid plans and enterprise features are described on the vendor's pricing and sales pages, not benchmarked here)."
           ],
           "bullets": [
             "Use the headcount table for the MonkeyAI server when models stay on an external API.",
             "Use the machine-sizing page, not this table, when the same computer must hold a local model, a retrieval index, or video generation."
           ],
           "table": {
-            "caption": "Server suggestions on the official page checked on 2026-11-26. The page writes C for cores. Not a benchmark by this site.",
+            "caption": "Server suggestions on the official page checked on 2026-12-24. The page writes C for cores. Not a benchmark by this site.",
             "headers": [
               "Headcount on that page",
               "Minimum",
@@ -620,7 +621,7 @@
         {
           "heading": "确定自己负责的运行范围",
           "paragraphs": [
-            "自托管让团队自行管理服务器、团队数据、访问权限、备份和升级。上游 README 给出的轻量起步配置是 1 核 CPU、1 GB 内存。这是 README 里的轻量起步，不是实测容量。2026-11-26 核对的安装教程仍写明不少于 1 核、1 GB 内存和 15 GB 可用磁盘，同一天的另一页给出按人数的服务器表。这两处都不是本机运行语言模型的整机规格。下一节把这些来源分开。v20261026 更新日志说明，百智办公正式对外开源发布，并支持私有化部署与企业级团队管控。开源和私有化部署不等于外部模型、工具或托管服务没有费用，当前价格、额度和授权仍需在服务商与产品中核对。正式使用前应按实际情况评估。",
+            "自托管让团队自行管理服务器、团队数据、访问权限、备份和升级。2026-12-24 核对时，上游 README（现位于由 chaitin/MonkeyCode 改名而来的 chaitin/MonkeyAI 仓库）与官方安装教程在磁盘空间上口径一致：两者都建议或要求至少 15 GB 可用磁盘，同时给出 Linux（amd64 或 arm64）下 1 核 CPU、1 GB 内存的轻量最低起步配置。教程还要求以 root 运行、Docker Compose 不低于 2.20，并写明默认使用 HTTPS 443、HTTP 80 跳转到配置的访问地址（内网部署无需开放公网入口，在线安装需能访问发布站和镜像仓库）。当日 FAQ 补充说明新安装默认占用 80 和 443 端口，8080 与 8443 是 Compose 回退端口。后文按人数列出的服务器表是另一份办公服务器参考；本指南第 2 至第 4 节有意保留固定源码版本（提交 0d525d063d54efe2788c2b7e4c29980d0b82c17e）下的源码 Compose 步骤（含源码首次启动使用 localhost:8080 的说明），避免与安装器默认路径混用。开源和私有化部署不等于外部模型、工具或托管服务免费，仍须向各服务商核对当前价格、额度与许可。",
             "安装前先确定管理员、服务器访问地址，以及备份和维护安排。请阅读当前官方部署文档。本社区指南解释部署前后的决策与检查，不替代上游运维说明，也不表示已经在你的基础设施上完成安装验证。第一次部署适合先放在测试环境，熟悉流程后再接入团队资料。"
           ],
           "bullets": [
@@ -665,15 +666,15 @@
         {
           "heading": "分开服务器下限和本机模型",
           "paragraphs": [
-            "2026-11-26 核对的整机选型页写明，它评估的是容量够不够放下，不是实测能跑多快。服务端最低配置仍以安装教程为准：Linux（amd64 或 arm64），不少于 1 核、1 GB 内存和 15 GB 可用磁盘。模型走外部 API 时，该页说明通常不必按显存规则来选服务器。它还写明，规模指的是同一台机器上同时运行的任务数，不是团队总人数。本站没有运行这些负载。",
-            "2026-11-26 发布的服务器资源需求页是另一张表。它描述一台集中式 Linux 服务器供全公司使用，并说明最低配置适用于人员规模稳定、尚未启用知识库的场景；推荐配置留出增长余量，适用于人员持续增加、启用知识库或需长期保存审计记录。存储说明是办公场景的估算，不是本社区的测量：人均每月约 50 MB 会话与日志，1000 人规模一年约 600 GB，知识库另按人均约 1 GB 原始文件预留。该页认为这一规模配置 2 TB 可覆盖两年以上，并建议把数据盘独立挂载到 /data。第一行在该页标为免费版。本站没有核对该版本包含什么。"
+            "2026-12-24 核对的本机部署整机选型页说明，它估算的是容量能否放下，而不是任务运行有多快，并明确声明这只是容量初筛，不是性能排名，也不能替代部署验证。页面写明服务端最低配置仍按安装要求执行：Linux（amd64 或 arm64）、至少 1 核、1 GB 内存和 15 GB 可用磁盘。模型走外部 API 时，通常不必按显存规则选服务器；这里的规模指同一台机器上同时运行的任务数，而不是团队总人数。针对本地模型，页面给出显存预算 = 权重 + KV 缓存 + 运行时预算，其中 KV 缓存随上下文长度和同时运行任务数线性增长，并建议按标称显存的九成作为可用预算；独立显卡把显存与内存分开计算，而统一内存设备共享同一个内存池。本地检索索引按向量原始大小约 2 倍计入磁盘与驻留内存；视频生成部分以 Wan2.2 TI2V-5B（串行 24 GB 显存门槛、内存 72 GB 样例）和 Wan2.1 T2V-1.3B（串行约 20.65 GB 显存、42.02 GB 内存估算）为例。本站未运行这些负载。",
+            "2026-12-24 核对的服务器资源需求页是另一张表，描述一台集中式 Linux 服务器供全公司使用（集中管理模型接入、技能与 MCP 配置、账号权限、知识库与审计）。它说明最低配置适用于人员规模稳定且暂未启用知识库的场景，推荐配置则预留增长、知识库或长期审计日志余量。存储估算是办公场景的估算，不是本社区的测量：人均每月约 50 MB 会话与日志，1000 人规模一年约 600 GB，知识库另按人均约 1 GB 原始文件预留。该页认为这一规模配置 2 TB 可覆盖两年以上，新增说明启用会话归档策略后占用可进一步降低，并建议把数据盘独立挂载到 /data。第一行在该页标为免费版；同日核对的上游 README 套餐表把 Free 套餐标为 $0、最多 10 个席位（付费套餐与企业功能说明见官方定价与销售页面，本站未实测）。"
           ],
           "bullets": [
             "外部 API 时按人数看服务器。",
             "本机跑模型或视频时看整机选型。"
           ],
           "table": {
-            "caption": "2026-11-26 的官方服务器建议，不是本站跑分。",
+            "caption": "2026-12-24 核对的官方服务器建议表，页面用 C 表示核心数，不是本站的性能测试。",
             "headers": [
               "人数",
               "最低",
@@ -722,7 +723,7 @@
         {
           "heading": "Define qué administrará tu equipo",
           "paragraphs": [
-            "El alojamiento propio permite gestionar el servidor, los datos del equipo, el acceso, las copias y las actualizaciones. El README describe una configuración inicial ligera de un núcleo de CPU y 1 GB de memoria. Es el inicio ligero del README, no una capacidad medida. El tutorial de instalación revisado el 2026-11-26 sigue pidiendo al menos 1 núcleo, 1 GB de memoria y 15 GB de disco libre, y otra página del mismo día da una tabla por número de personas. Ninguna de las dos cifra el tamaño de una máquina que ejecuta un modelo local. La sección siguiente separa esas fuentes. El registro v20261026 indica que MonkeyAI se publicó como código abierto y admite despliegue privado y administración de equipo empresarial. El código abierto y el despliegue privado no significan que los modelos externos, las herramientas o los servicios alojados sean gratuitos; confirma precios, cuotas y licencias actuales con el proveedor y en el producto.",
+            "El alojamiento propio permite al equipo gestionar el servidor, los datos, el acceso, las copias y las actualizaciones. Según la revisión del 2026-12-24, el README oficial (ahora en chaitin/MonkeyAI, renombrado desde chaitin/MonkeyCode) y el tutorial oficial de instalación coinciden en el disco: ambos recomiendan o exigen al menos 15 GB de espacio libre, además de un mínimo ligero de 1 núcleo de CPU y 1 GB de memoria en Linux amd64 o arm64. El tutorial también exige ejecutar como root y Docker Compose 2.20 o superior, e indica que por defecto se usa HTTPS en el puerto 443 y HTTP en el puerto 80 redirige a la URL de acceso configurada (un despliegue en intranet no necesita entrada pública, mientras que una instalación en línea debe acceder al sitio de publicaciones y al registro de imágenes). El FAQ de hoy añade que las instalaciones nuevas usan por defecto los puertos 80 y 443, mientras 8080 y 8443 son puertos de respaldo de Compose. La tabla por número de personas más abajo es otra referencia de servidor de oficina, y las secciones 2 a 4 conservan deliberadamente el recorrido Compose desde código en la revisión fijada 0d525d063d54efe2788c2b7e4c29980d0b82c17e (incluido localhost:8080 para el arranque inicial desde código) en lugar de mezclarlo con el instalador empaquetado. Código abierto y despliegue privado no significan que los modelos, herramientas o servicios externos sean gratis: confirma precios, cuotas y licencias actuales con cada proveedor.",
             "Antes de instalar, asigna un administrador, elige una dirección y prepara un plan de mantenimiento y copias. Lee la documentación de despliegue vigente. Esta guía explica decisiones y comprobaciones; no sustituye las instrucciones operativas ni afirma que la instalación se haya validado en tu infraestructura."
           ],
           "bullets": [
@@ -767,15 +768,15 @@
         {
           "heading": "Separa el mínimo del servidor de una máquina con modelo local",
           "paragraphs": [
-            "La página de dimensionado de la máquina revisada el 2026-11-26 dice que estima si la capacidad cabe, no lo rápido que corre una tarea. Dice que el mínimo del servidor sigue el tutorial de instalación: Linux amd64 o arm64, al menos 1 núcleo, 1 GB de memoria y 15 GB de disco libre. Cuando los modelos se alcanzan por una API externa, esa página dice que normalmente no hay que dimensionar el servidor por las reglas de memoria de vídeo. También dice que la cifra es cuántas tareas corren a la vez en esa máquina, no cuántas personas hay en el equipo. Este sitio no ejecutó esas cargas.",
-            "La página de requisitos del servidor, publicada el 2026-11-26, es otra tabla. Describe un servidor Linux centralizado para toda la empresa. Dice que la columna mínima encaja con una plantilla estable que no ha activado una base de conocimiento, y que la columna recomendada deja margen para el crecimiento, una base de conocimiento o registros de auditoría a largo plazo. Su nota de almacenamiento es una estimación de oficina, no una medición de esta comunidad: unos 50 MB de sesiones y registros por persona y mes, unos 600 GB al año con 1.000 personas, más cerca de 1 GB de archivos originales de la base de conocimiento por persona. Dice que 2 TB con esa plantilla cubre más de dos años, y sugiere montar el disco de datos en /data. La primera fila está etiquetada como edición gratuita en esa página. Este sitio no comprobó qué incluye esa edición."
+            "La página de dimensionado de máquina consultada el 2026-12-24 dice que estima si la capacidad cabe, no a qué velocidad corre una tarea, y advierte expresamente que es una primera criba de capacidad, no una clasificación de rendimiento ni un sustituto de las pruebas de despliegue. Indica que el mínimo del servidor sigue la instalación: Linux amd64 o arm64 con al menos 1 núcleo, 1 GB de memoria y 15 GB de disco libre. Si los modelos se usan por API externa, normalmente no conviene dimensionar el servidor por la memoria de vídeo, y la escala significa tareas corriendo a la vez en esa máquina, no el total de personas del equipo. Para modelos locales, la página da presupuesto de VRAM = pesos + caché KV + presupuesto de ejecución, donde la caché KV crece de forma lineal con la longitud del contexto y el número de tareas simultáneas, y aconseja presupuestar el 90 por ciento de la VRAM nominal como utilizable. Distingue tarjetas dedicadas (VRAM y RAM contadas por separado) de dispositivos de memoria unificada (comparten un único pool), reserva para el índice de recuperación local unas 2 veces el tamaño bruto de los vectores y ejemplifica generación de vídeo con Wan2.2 TI2V-5B (mínimo serial de 24 GB de VRAM y ejemplo de 72 GB de RAM) y Wan2.1 T2V-1.3B (estimaciones seriales de unos 20,65 GB de VRAM y 42,02 GB de RAM). Este sitio no ejecutó esas cargas.",
+            "La página de requisitos del servidor, consultada el 2026-12-24, es otra tabla para un único servidor Linux centralizado para toda la empresa (gestionando de forma centralizada acceso a modelos, habilidades y configuración MCP, cuentas y permisos, bases de conocimiento y auditoría). Dice que la columna mínima encaja con una plantilla estable sin base de conocimiento activada, y la recomendada deja margen para crecimiento, base de conocimiento o registros de auditoría a largo plazo. Su nota de almacenamiento es una estimación de oficina, no una medición de esta comunidad: unos 50 MB de sesiones y registros por persona y mes, unos 600 GB al año con 1.000 personas, más cerca de 1 GB de archivos originales de base de conocimiento por persona. Estima que 2 TB cubre más de dos años a esa plantilla, añade que activar una política de archivo de sesiones puede reducir aún más el consumo, y sugiere montar el disco de datos por separado en /data. La primera fila está etiquetada como edición gratuita; la tabla de planes del README revisada ese mismo día indica el plan Free a 0 USD con hasta 10 puestos (los planes de pago y funciones empresariales figuran en las páginas oficiales de precios y ventas; este sitio no los probó)."
           ],
           "bullets": [
             "Usa la tabla por personas para el servidor MonkeyAI cuando los modelos siguen en una API externa.",
             "Usa la página de dimensionado, no esta tabla, cuando el mismo equipo debe alojar un modelo local, un índice de recuperación o generación de vídeo."
           ],
           "table": {
-            "caption": "Sugerencias de servidor en la página oficial revisada el 2026-11-26. La página escribe C para núcleos. No es una prueba de este sitio.",
+            "caption": "Sugerencias de servidor en la página oficial consultada el 2026-12-24. La página usa C para núcleos. No es una prueba de este sitio.",
             "headers": [
               "Plantilla en esa página",
               "Mínimo",
@@ -817,7 +818,7 @@
         }
       ]
     },
-    "reviewed": "2026-11-26",
+    "reviewed": "2026-12-24",
     "relatedSlugs": [
       "install-with-official-installer",
       "use-a-knowledge-base",
@@ -831,8 +832,8 @@
     "sourceUrls": [
       "https://github.com/ct-jaryn/monkeyai-community",
       "https://github.com/ct-jaryn/monkeyai-community/blob/main/CONTRIBUTING.md",
-      "https://github.com/chaitin/MonkeyCode",
-      "https://github.com/chaitin/MonkeyCode/blob/main/LICENSE",
+      "https://github.com/chaitin/MonkeyAI",
+      "https://github.com/chaitin/MonkeyAI/blob/main/LICENSE",
       "https://work.docs.baizhi.cloud/"
     ],
     "en": {
@@ -843,7 +844,7 @@
           "heading": "Know which project you are contributing to",
           "paragraphs": [
             "Public tool suggestions, other contact, and corrections for this independent community website go to contact@monkeyai.online. Opening the address only prepares a draft; nothing is delivered until you send it. Include an official project link, a useful description, and sources. The maintainers review suggestions; sending a message does not guarantee inclusion. Free review is for AI tools from small companies, startups and independent developers, in queue order, with no fixed date and no guarantee of approval. Products from large or well-known companies, and non-AI tools, need a paid listing starting at Express for $7. A labelled home-page feature is $15 for 30 days. An approved listing may also be listed on our related sister directories. Listing pages describe purpose and limits honestly. Code changes still use a pull request.",
-            "MonkeyAI Community is not the official product or its support team. Report problems with the MonkeyAI product itself to the upstream chaitin/MonkeyCode project. Corrections to this website and its directory use the public email above."
+            "MonkeyAI Community is not the official product or its support team. Report problems with the MonkeyAI product itself to the upstream chaitin/MonkeyAI project. Corrections to this website and its directory use the public email above."
           ],
           "bullets": [
             "Link to the exact page or repository involved.",
@@ -876,7 +877,7 @@
         {
           "heading": "Respect licenses and keep claims verifiable",
           "paragraphs": [
-            "The upstream MonkeyCode repository identifies its license as AGPL-3.0. Read the actual license and the repository's current instructions before reusing or distributing its code. Product names, third-party tools, images, and contributed materials may have their own terms; do not assume one repository license covers everything linked by a community directory.",
+            "The upstream MonkeyAI repository identifies its license as AGPL-3.0. Read the actual license and the repository's current instructions before reusing or distributing its code. Product names, third-party tools, images, and contributed materials may have their own terms; do not assume one repository license covers everything linked by a community directory.",
             "Prefer contributions with a clear source, a concrete benefit, and a realistic limit. Avoid invented usage statistics, unsupported compatibility claims, and promises about AI accuracy or search rankings. Keep version-sensitive instructions tied to their sources so that another contributor can update them when the project changes."
           ],
           "bullets": [
@@ -894,7 +895,7 @@
           "heading": "先分清贡献对象",
           "paragraphs": [
             "本站的工具投稿、其他联系和内容勘误都发到 contact@monkeyai.online。打开这个地址只准备一封草稿，在你发送之前不会送达。推荐时请提供项目官方链接、用途说明和可靠来源；发送并不保证收录，维护者会审核。小公司、初创团队和独立开发者的 AI 工具可以申请免费审核，按队列顺序，没有固定日期，也不保证通过。大型或知名公司的产品以及非 AI 工具必须付费收录，最低 Express 7 美元；带标注的首页推荐为 15 美元 / 30 天。通过的收录可能会被列入我们的相关姐妹目录。收录页会如实说明用途和限制。代码修改仍请使用 Pull Request。",
-            "MonkeyAI Community 不是官方产品或支持团队。MonkeyAI 产品本身的问题请提交至上游 chaitin/MonkeyCode。本网站和工具导航的勘误请使用上面的公开邮箱。"
+            "MonkeyAI Community 不是官方产品或支持团队。MonkeyAI 产品本身的问题请提交至上游 chaitin/MonkeyAI。本网站和工具导航的勘误请使用上面的公开邮箱。"
           ],
           "bullets": [
             "提供涉及的具体页面或仓库链接。",
@@ -927,7 +928,7 @@
         {
           "heading": "尊重许可证，保留可验证依据",
           "paragraphs": [
-            "上游 MonkeyCode 仓库标明采用 AGPL-3.0 许可证。复用或分发代码前，应阅读实际许可证及仓库当前说明。产品名称、第三方工具、图片和投稿材料可能有各自条款，不要认为一个仓库许可证自动覆盖导航站链接到的所有内容。",
+            "上游 MonkeyAI 仓库标明采用 AGPL-3.0 许可证。复用或分发代码前，应阅读实际许可证及仓库当前说明。产品名称、第三方工具、图片和投稿材料可能有各自条款，不要认为一个仓库许可证自动覆盖导航站链接到的所有内容。",
             "好的贡献应有明确来源、具体用途和真实限制。不要虚构用户数量、未经核实的兼容性，也不要承诺 AI 一定正确或搜索排名一定提升。容易随版本变化的步骤应保留来源，便于下一位贡献者在上游更新后重新核对。未经测试的建议需要明确标注。"
           ],
           "bullets": [
@@ -945,7 +946,7 @@
           "heading": "Identifica el proyecto al que contribuyes",
           "paragraphs": [
             "Las sugerencias de herramientas, el resto de contacto y las correcciones de este sitio comunitario independiente van a contact@monkeyai.online. Abrir la dirección solo prepara un borrador; no se entrega hasta que lo envías. Incluye el enlace oficial, una descripción útil y fuentes; el equipo revisará cada propuesta y enviarla no garantiza la inclusión. La revisión gratuita es para herramientas de IA de empresas pequeñas, startups y desarrolladores independientes, por orden de cola, sin fecha fija y sin garantía de aprobación. Los productos de empresas grandes o conocidas, y las herramientas que no son de IA, necesitan una ficha de pago desde Express a 7 USD. Una recomendación etiquetada en la portada cuesta 15 USD por 30 días. Una ficha aprobada puede figurar también en nuestros directorios hermanos relacionados. Cada ficha describe con honestidad el uso y los límites. Los cambios de código siguen en pull requests.",
-            "MonkeyAI Community no es el producto oficial ni su equipo de soporte. Comunica los problemas del producto MonkeyAI al proyecto original chaitin/MonkeyCode. Las correcciones de este sitio y de su directorio usan el correo público de arriba."
+            "MonkeyAI Community no es el producto oficial ni su equipo de soporte. Comunica los problemas del producto MonkeyAI al proyecto original chaitin/MonkeyAI. Las correcciones de este sitio y de su directorio usan el correo público de arriba."
           ],
           "bullets": [
             "Enlaza la página o el repositorio concreto.",
@@ -978,7 +979,7 @@
         {
           "heading": "Respeta las licencias y las evidencias",
           "paragraphs": [
-            "El repositorio MonkeyCode indica la licencia AGPL-3.0. Lee su texto y las instrucciones actuales antes de reutilizar o distribuir código. Los nombres, herramientas externas, imágenes y aportaciones pueden tener condiciones propias; una licencia de repositorio no cubre automáticamente todo el contenido enlazado por un directorio.",
+            "El repositorio MonkeyAI indica la licencia AGPL-3.0. Lee su texto y las instrucciones actuales antes de reutilizar o distribuir código. Los nombres, herramientas externas, imágenes y aportaciones pueden tener condiciones propias; una licencia de repositorio no cubre automáticamente todo el contenido enlazado por un directorio.",
             "Una buena contribución tiene una fuente clara, una utilidad concreta y límites realistas. Evita estadísticas inventadas, compatibilidades sin verificar y promesas de precisión de IA o de posiciones en buscadores. Vincula las instrucciones sensibles a versiones con sus fuentes para facilitar su actualización cuando cambie el proyecto."
           ],
           "bullets": [
@@ -1000,9 +1001,9 @@
       "https://work.docs.baizhi.cloud/node/01a1535d-b62c-7059-a3c8-d02f6419e658",
       "https://work.docs.baizhi.cloud/node/01a1535e-8e6f-73e0-9d77-f8b4e4ec4ac5",
       "https://work.docs.baizhi.cloud/node/01a15360-fa4c-72b0-9a71-21b6e407f552",
-      "https://github.com/chaitin/MonkeyCode/pull/1507",
-      "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/backend/internal/mcp/transport.go",
-      "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/backend/internal/mcp/credential.go"
+      "https://github.com/chaitin/MonkeyAI/pull/1507",
+      "https://github.com/chaitin/MonkeyAI/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/backend/internal/mcp/transport.go",
+      "https://github.com/chaitin/MonkeyAI/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/backend/internal/mcp/credential.go"
     ],
     "en": {
       "title": "Workspace boundaries, permission modes, and MCP tool safety",
@@ -1363,7 +1364,7 @@
       "https://developers.openai.com/api/docs/models",
       "https://aistudio.google.com/docs/models",
       "https://work.docs.baizhi.cloud/",
-      "https://github.com/chaitin/MonkeyCode/pull/1507"
+      "https://github.com/chaitin/MonkeyAI/pull/1507"
     ],
     "en": {
       "title": "Choosing model families for code, long documents, and multi-step workflows",

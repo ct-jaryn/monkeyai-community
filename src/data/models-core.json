@@ -6,7 +6,7 @@
     "officialUrl": "https://developers.openai.com/api/docs/models",
     "apiDocsUrl": "https://developers.openai.com/api/docs/guides/latest-model",
     "access": "hosted",
-    "reviewed": "2026-12-23",
+    "reviewed": "2026-12-24",
     "relatedTools": [
       "chatgpt"
     ],
@@ -25,7 +25,7 @@
       "overview": [
         "OpenAI GPT is a model family, rather than another name for the ChatGPT interface. The current API catalog offers different model choices for demanding reasoning, everyday work, visual tasks, and high-volume processing. Supported inputs and tools belong to the particular model and API configuration. For a useful first experiment, supply a small document or coding problem, define the expected output, and keep a checked reference answer so that a fluent response is not mistaken for a correct one.",
         "For an application, the Responses API can combine model responses with configured tools. Structured Outputs can constrain the response to a supported JSON schema, which helps when another program consumes the result. Your workflow still needs to validate the values and decide what actions are allowed. Start with one repeatable task, record the exact model identifier, and compare answer quality, total task time, and actual usage on your examples. This is a practical selection method, not a ranking of models.",
-        "[2026-12-23] OpenAI’s model catalog lists four main Responses API text/code models, each with a 1.05M-token context window, up to 128K output tokens, reasoning effort controls and text/image input with text output: GPT-6.3 Astra (gpt-6.3-astra) at $8 per million input and $40 per million output tokens, GPT-6.2 Sol (gpt-6.2-sol) at $2 and $10, GPT-6.1 Terra (gpt-6.1-terra) at $1 and $5, and GPT-6 Luna (gpt-6-luna) at $0.1 and $0.5. The same catalog now lists GPT-Image-2.6 Sunburst and Flare for image work and gpt-transcribe or gpt-live-transcribe for transcription. On the API deprecations page read the same day, gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro already shut down on 2026-12-11, while whisper-1 and gpt-4o-transcribe are scheduled to shut down on 2027-02-26."
+        "[2026-12-24] OpenAI’s model catalog lists four main Responses API text/code models, each with a 1.05M-token context window, up to 128K output tokens, reasoning effort controls and text/image input with text output: GPT-6.3 Astra (gpt-6.3-astra) at $8 per million input and $40 per million output tokens, GPT-6.2 Sol (gpt-6.2-sol) at $2 and $10, GPT-6.1 Terra (gpt-6.1-terra) at $1 and $5, and GPT-6 Luna (gpt-6-luna) at $0.1 and $0.5. The same catalog now lists GPT-Image-2.6 Sunburst and Flare for image work and gpt-transcribe or gpt-live-transcribe for transcription. On the API deprecations page read the same day, gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro already shut down on 2026-12-11, while whisper-1 and gpt-4o-transcribe are scheduled to shut down on 2027-02-26."
       ],
       "strengths": [
         "Draft and revise a document against an explicit brief",
@@ -36,7 +36,7 @@
         "A schema-valid response can still contain incorrect facts or values.",
         "Web access and external actions depend on the tools you configure; model output alone does not prove a source was checked."
       ],
-      "accessNote": "Access the hosted models through OpenAI’s API and SDKs; ChatGPT features and API model capabilities are separate. The API Models catalog checked on 2026-12-23 recommends GPT-6.3 Astra for the hardest projects, GPT-6.2 Sol to balance intelligence and cost, and GPT-6 Luna for cost-sensitive, high-volume workloads. Model names can change, so confirm the current documentation before use.",
+      "accessNote": "Access the hosted models through OpenAI’s API and SDKs; ChatGPT features and API model capabilities are separate. The API Models catalog checked on 2026-12-24 recommends GPT-6.3 Astra for the hardest projects, GPT-6.2 Sol to balance intelligence and cost, and GPT-6 Luna for cost-sensitive, high-volume workloads. Model names can change, so confirm the current documentation before use.",
       "selectionTip": "Test a difficult example and a routine example with the same acceptance criteria. Pick the model that completes your task reliably within your constraints."
     },
     "zh": {
@@ -45,7 +45,7 @@
       "overview": [
         "OpenAI GPT 是模型家族，并不等同于 ChatGPT 界面。当前 API 目录提供面向复杂推理、日常任务、视觉工作和大批量处理的不同选择。可接收哪些输入、能够调用哪些工具，要以具体型号和 API 配置为准。首次试用可以选一小段文档或一道代码问题，写明预期成果，并准备人工核对过的参考答案，避免把流畅表达误当作正确结果。",
         "开发应用时，可以通过 Responses API 组合模型回答与已配置工具。Structured Outputs 能让输出符合受支持的 JSON Schema，方便后续程序处理，但业务仍须验证字段内容，并规定哪些操作允许执行。先建立一个可重复的小任务，记录确切模型标识，再用相同样例比较成果质量、完成整个任务所需的时间和实际用量。这是实践性的选型方法，而不是模型排行榜。",
-        "[2026-12-23] OpenAI 模型目录列出四款主要的 Responses API 文本/代码模型，上下文窗口均为 1.05M token、最大输出 128K，支持推理强度调节与图文输入/文本输出：GPT-6.3 Astra（gpt-6.3-astra）每百万输入/输出 token 为 8 / 40 美元，GPT-6.2 Sol（gpt-6.2-sol）为 2 / 10 美元，GPT-6.1 Terra（gpt-6.1-terra）为 1 / 5 美元，GPT-6 Luna（gpt-6-luna）为 0.1 / 0.5 美元。同一目录现还列出图像模型 GPT-Image-2.6 Sunburst 与 Flare，以及转写模型 gpt-transcribe、gpt-live-transcribe。同日读取的 API 弃用页显示，gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro、o3 与 o3-pro 已于 2026-12-11 关闭，而 whisper-1 与 gpt-4o-transcribe 计划于 2027-02-26 关闭。"
+        "[2026-12-24] OpenAI 模型目录列出四款主要的 Responses API 文本/代码模型，上下文窗口均为 1.05M token、最大输出 128K，支持推理强度调节与图文输入/文本输出：GPT-6.3 Astra（gpt-6.3-astra）每百万输入/输出 token 为 8 / 40 美元，GPT-6.2 Sol（gpt-6.2-sol）为 2 / 10 美元，GPT-6.1 Terra（gpt-6.1-terra）为 1 / 5 美元，GPT-6 Luna（gpt-6-luna）为 0.1 / 0.5 美元。同一目录现还列出图像模型 GPT-Image-2.6 Sunburst 与 Flare，以及转写模型 gpt-transcribe、gpt-live-transcribe。同日读取的 API 弃用页显示，gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro、o3 与 o3-pro 已于 2026-12-11 关闭，而 whisper-1 与 gpt-4o-transcribe 计划于 2027-02-26 关闭。"
       ],
       "strengths": [
         "根据明确要求起草和修改文档",
@@ -56,7 +56,7 @@
         "符合结构约束的结果，也可能包含错误的事实或字段值。",
         "联网和外部操作取决于所配置的工具；仅有模型回答不能证明已经核对来源。"
       ],
-      "accessNote": "通过 OpenAI API 和 SDK 使用托管模型；ChatGPT 的功能与 API 型号能力相互独立。2026-12-23 核查的 API 模型目录建议最复杂的项目从 GPT-6.3 Astra 起步，日常智能与成本平衡选 GPT-6.2 Sol，成本敏感的大批量任务选 GPT-6 Luna。型号名称可能变化，使用前请以当前文档为准。",
+      "accessNote": "通过 OpenAI API 和 SDK 使用托管模型；ChatGPT 的功能与 API 型号能力相互独立。2026-12-24 核查的 API 模型目录建议最复杂的项目从 GPT-6.3 Astra 起步，日常智能与成本平衡选 GPT-6.2 Sol，成本敏感的大批量任务选 GPT-6 Luna。型号名称可能变化，使用前请以当前文档为准。",
       "selectionTip": "用同一验收标准测试一项复杂任务和一项日常任务，选择能在约束内可靠完成工作的型号。"
     },
     "es": {
@@ -67,7 +67,7 @@
       "overview": [
         "OpenAI GPT es una familia de modelos, no otro nombre de la interfaz de ChatGPT. El catálogo actual de la API ofrece opciones para razonamiento exigente, tareas cotidianas, trabajo visual y procesamiento de gran volumen. Las entradas y herramientas admitidas dependen del modelo y de su configuración. Para una primera prueba útil, proporciona un documento breve o un problema de código, define la entrega y conserva una respuesta de referencia revisada: una explicación fluida no demuestra que el resultado sea correcto.",
         "En una aplicación, la Responses API permite combinar respuestas con herramientas configuradas. Structured Outputs puede ajustar la respuesta a un esquema JSON compatible, útil cuando otro programa consume los datos. El flujo todavía debe validar los valores y decidir qué acciones permite. Empieza con una tarea repetible, registra el identificador exacto y compara calidad, tiempo total de trabajo y consumo real con tus ejemplos. Es una forma práctica de elegir, no una clasificación de modelos.",
-        "[2026-12-23] El catálogo de OpenAI enumera cuatro modelos principales de texto/código para la Responses API, con contexto de 1,05M tokens, hasta 128K tokens de salida, niveles de razonamiento y entrada de texto/imagen con salida de texto: GPT-6.3 Astra (gpt-6.3-astra) a 8 y 40 USD por millón de tokens de entrada/salida, GPT-6.2 Sol (gpt-6.2-sol) a 2 y 10, GPT-6.1 Terra (gpt-6.1-terra) a 1 y 5, y GPT-6 Luna (gpt-6-luna) a 0,1 y 0,5. El catálogo también incluye GPT-Image-2.6 Sunburst y Flare para imagen y gpt-transcribe o gpt-live-transcribe para transcripción. En la página de deprecaciones de la API leída ese día, gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 y o3-pro ya cerraron el 2026-12-11, mientras que whisper-1 y gpt-4o-transcribe tienen cierre previsto el 2027-02-26."
+        "[2026-12-24] El catálogo de OpenAI enumera cuatro modelos principales de texto/código para la Responses API, con contexto de 1,05M tokens, hasta 128K tokens de salida, niveles de razonamiento y entrada de texto/imagen con salida de texto: GPT-6.3 Astra (gpt-6.3-astra) a 8 y 40 USD por millón de tokens de entrada/salida, GPT-6.2 Sol (gpt-6.2-sol) a 2 y 10, GPT-6.1 Terra (gpt-6.1-terra) a 1 y 5, y GPT-6 Luna (gpt-6-luna) a 0,1 y 0,5. El catálogo también incluye GPT-Image-2.6 Sunburst y Flare para imagen y gpt-transcribe o gpt-live-transcribe para transcripción. En la página de deprecaciones de la API leída ese día, gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 y o3-pro ya cerraron el 2026-12-11, mientras que whisper-1 y gpt-4o-transcribe tienen cierre previsto el 2027-02-26."
       ],
       "strengths": [
         "Redactar y revisar documentos con requisitos claros",
@@ -78,7 +78,7 @@
         "Una respuesta válida según el esquema puede contener datos incorrectos.",
         "El acceso web y las acciones externas dependen de las herramientas configuradas; una respuesta no demuestra que se haya comprobado una fuente."
       ],
-      "accessNote": "Accede a los modelos alojados mediante la API y los SDK de OpenAI; las funciones de ChatGPT y las capacidades de la API son distintas. El catálogo de modelos de API revisado el 2026-12-23 recomienda GPT-6.3 Astra para los proyectos más difíciles, GPT-6.2 Sol para equilibrar inteligencia y coste, y GPT-6 Luna para cargas grandes sensibles al coste. Los nombres cambian, así que confirma la documentación vigente.",
+      "accessNote": "Accede a los modelos alojados mediante la API y los SDK de OpenAI; las funciones de ChatGPT y las capacidades de la API son distintas. El catálogo de modelos de API revisado el 2026-12-24 recomienda GPT-6.3 Astra para los proyectos más difíciles, GPT-6.2 Sol para equilibrar inteligencia y coste, y GPT-6 Luna para cargas grandes sensibles al coste. Los nombres cambian, así que confirma la documentación vigente.",
       "selectionTip": "Prueba un caso difícil y otro habitual con los mismos criterios. Elige el modelo que complete tu tarea de forma fiable dentro de tus límites."
     }
   },
@@ -89,7 +89,7 @@
     "officialUrl": "https://claude.com/product/overview",
     "apiDocsUrl": "https://platform.claude.com/docs/en/models/overview",
     "access": "hosted",
-    "reviewed": "2026-12-23",
+    "reviewed": "2026-12-24",
     "relatedTools": [
       "claude"
     ],
@@ -98,7 +98,8 @@
       "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works",
       "https://platform.claude.com/docs/en/build-with-claude/vision",
       "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
-      "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model"
     ],
     "en": {
       "tagline": "A model family for writing, coding, and multi-step knowledge work",
@@ -108,7 +109,7 @@
       "overview": [
         "Claude names both a model family and a user-facing assistant, so choose the level you actually need. A writer may start in the app, while a developer needs a specific API model and its supported features. The current model catalog documents text and image input, text output, multilingual work, and tool use. This makes a document explanation, a code review, or a question about a supplied screenshot useful trial tasks. Provide the source material and ask for uncertainties rather than filling gaps with guesses.",
         "Tool use is an explicit contract between your application and the model. With client-executed tools, Claude requests a structured operation and your code runs it; server-executed tools have a different execution path. Structured outputs are also available for supported models and schemas. Treat these as building blocks, not permission to act without review. For a serious evaluation, use your own documents or repository examples, include incomplete inputs, and check whether the result respects constraints as well as producing a readable answer.",
-        "[2026-12-23] The model overview lists four current Claude models with 1M context and 128K max output, priced per million input/output tokens: Fable 5.2 (claude-fable-5-2) at $8/$40, Opus 5.6 (claude-opus-5-6) at $4/$20, Sonnet 5.6 (claude-sonnet-5-6) at $2/$10, and Haiku 5.5 (claude-haiku-5-5) from $0.10/$0.50. Earliest listed retirement dates are 2027-11-09 for Fable 5.2, 2027-12-21 for Opus 5.6 and Sonnet 5.6, and 2027-10-07 for Haiku 5.5. The deprecations page read on the same day marks claude-opus-4-5 deprecated on 2026-11-23 (tentative retirement 2027-01-22, replaced by Opus 5.6) and records claude-sonnet-4-5 retired on Anthropic-operated platforms on 2026-11-30 (replaced by Sonnet 5.6)."
+        "[2026-12-24] The model overview lists four current Claude models with 1M context and 128K max output, priced per million input/output tokens: Fable 5.2 (claude-fable-5-2) at $8/$40, Opus 5.6 (claude-opus-5-6) at $4/$20, Sonnet 5.6 (claude-sonnet-5-6) at $2/$10, and Haiku 5.5 (claude-haiku-5-5) from $0.10/$0.50. Earliest listed retirement dates are 2027-11-09 for Fable 5.2, 2027-12-21 for Opus 5.6 and Sonnet 5.6, and 2027-10-07 for Haiku 5.5. The deprecations page read on the same day marks claude-opus-4-5 deprecated on 2026-11-23 (tentative retirement 2027-01-22, replaced by Opus 5.6) and records claude-sonnet-4-5 retired on Anthropic-operated platforms on 2026-11-30 (replaced by Sonnet 5.6)."
       ],
       "strengths": [
         "Turn supplied notes into a clearly structured document",
@@ -119,7 +120,7 @@
         "Image interpretation can be imperfect; verify small text, counts, and important visual details.",
         "Tool execution and structured-output support depend on the selected model, platform, and integration."
       ],
-      "accessNote": "Use the Claude app for an end-user workflow or choose a hosted model through the Claude API and supported provider platforms. The model overview checked on 2026-12-23 recommends starting most workloads with Claude Opus 5.6 and reserving Claude Fable 5.2 for demanding reasoning or long-running agent work. Model names can change, so confirm the current documentation before use.",
+      "accessNote": "Use the Claude app for an end-user workflow or choose a hosted model through the Claude API and supported provider platforms. The model overview checked on 2026-12-24 recommends starting most workloads with Claude Opus 5.6 and reserving Claude Fable 5.2 for demanding reasoning or long-running agent work. Model names can change, so confirm the current documentation before use. The choosing-a-model guide checked on 2026-12-24 adds two practical starting points: start with Claude Haiku 5.5 when efficiency is the priority and with Claude Opus 5.6 when capability is the priority, moving up to Claude Fable 5.2 only when evaluations show a need. Fable 5.2 is available to all customers, while Mythos 5.2 has equivalent capabilities but is open only to organizations approved through Anthropic's verification programs such as the Cyber Verification Program.",
       "selectionTip": "Compare a reasoning-heavy document task with a short extraction task. Evaluate completeness and constraint following using your own examples."
     },
     "zh": {
@@ -128,7 +129,7 @@
       "overview": [
         "Claude 同时用于命名模型家族和面向用户的助手，因此选型时先确定自己需要哪一层：写作者可以从应用开始，开发者则需要具体的 API 型号及其功能说明。当前模型目录列明了文字和图像输入、文字输出、多语言及工具使用能力。可以用文档解释、代码审阅，或针对提供的截图提问作为试用任务。请给出原始材料，让模型说明不确定之处，而不是靠猜测补齐缺失信息。",
         "工具使用是应用与模型之间的明确约定。对于由客户端执行的工具，Claude 返回结构化操作请求，再由你的代码执行；服务器执行的工具则走不同流程。受支持型号也提供符合限定 Schema 的结构化输出。它们是工作流组件，不代表自动获得操作权限。评估时使用自己的文档或代码库样例，加入输入不完整的情况，检查成果是否遵守约束、覆盖要求，而不只看表达是否顺畅。",
-        "[2026-12-23] 模型总览列出四款当前 Claude 模型，上下文均为 1M、最大输出 128K，每百万输入/输出 token 价格为：Fable 5.2（claude-fable-5-2）8 / 40 美元，Opus 5.6（claude-opus-5-6）4 / 20 美元，Sonnet 5.6（claude-sonnet-5-6）2 / 10 美元，Haiku 5.5（claude-haiku-5-5）起价 0.10 / 0.50 美元。列出的最早退役日期分别为 Fable 5.2 的 2027-11-09、Opus 5.6 与 Sonnet 5.6 的 2027-12-21，以及 Haiku 5.5 的 2027-10-07。同日读取的弃用页把 claude-opus-4-5 标为 2026-11-23 起 deprecated（暂定退役 2027-01-22，替代为 Opus 5.6），并记录 claude-sonnet-4-5 已于 2026-11-30 在 Anthropic 自营平台退役（替代为 Sonnet 5.6）。"
+        "[2026-12-24] 模型总览列出四款当前 Claude 模型，上下文均为 1M、最大输出 128K，每百万输入/输出 token 价格为：Fable 5.2（claude-fable-5-2）8 / 40 美元，Opus 5.6（claude-opus-5-6）4 / 20 美元，Sonnet 5.6（claude-sonnet-5-6）2 / 10 美元，Haiku 5.5（claude-haiku-5-5）起价 0.10 / 0.50 美元。列出的最早退役日期分别为 Fable 5.2 的 2027-11-09、Opus 5.6 与 Sonnet 5.6 的 2027-12-21，以及 Haiku 5.5 的 2027-10-07。同日读取的弃用页把 claude-opus-4-5 标为 2026-11-23 起 deprecated（暂定退役 2027-01-22，替代为 Opus 5.6），并记录 claude-sonnet-4-5 已于 2026-11-30 在 Anthropic 自营平台退役（替代为 Sonnet 5.6）。"
       ],
       "strengths": [
         "把提供的笔记整理成结构清晰的文档",
@@ -139,7 +140,7 @@
         "图像理解可能出错，小字、数量和关键视觉细节需要核对。",
         "工具执行与结构化输出支持情况取决于所选型号、平台及接入方式。"
       ],
-      "accessNote": "面向终端用户的工作流使用 Claude 应用；开发集成通过 Claude API 及支持的云厂商平台选择托管模型。2026-12-23 核查的模型总览建议多数负载从 Claude Opus 5.6 起步，把 Claude Fable 5.2 留给高要求推理或长周期智能体任务。型号名称可能变化，使用前请以当前文档为准。",
+      "accessNote": "面向终端用户的工作流使用 Claude 应用；开发集成通过 Claude API 及支持的云厂商平台选择托管模型。2026-12-24 核查的模型总览建议多数负载从 Claude Opus 5.6 起步，把 Claude Fable 5.2 留给高要求推理或长周期智能体任务。型号名称可能变化，使用前请以当前文档为准。 Anthropic 模型选型指南（2026-12-24 核对）补充了两条起点建议：效率优先时从 Claude Haiku 5.5 起步，能力优先时从 Claude Opus 5.6 起步，仅在评测表明有需要时再上探 Claude Fable 5.2。Fable 5.2 面向所有客户开放，而能力相当的 Mythos 5.2 仅向通过 Anthropic 认证计划（例如 Cyber Verification Program）审核的组织开放。",
       "selectionTip": "用一项推理较多的文档任务和一项简短提取任务进行对照，以自己的样例检查完整性和遵守要求的情况。"
     },
     "es": {
@@ -150,7 +151,7 @@
       "overview": [
         "Claude da nombre tanto a una familia de modelos como a un asistente para usuarios. Por eso conviene elegir primero el nivel que necesitas: una persona que escribe puede empezar en la aplicación, mientras un desarrollador necesita un modelo de API y sus funciones concretas. El catálogo actual documenta entrada de texto e imágenes, salida de texto, trabajo multilingüe y herramientas. Explicar un documento, revisar código o responder sobre una captura son pruebas útiles. Aporta los materiales y pide que señale incertidumbres sin inventar lo que falta.",
         "El uso de herramientas establece un contrato explícito con tu aplicación. En las herramientas ejecutadas por el cliente, Claude solicita una operación estructurada y tu código la realiza; las ejecutadas en el servidor siguen otra ruta. También existen salidas estructuradas para modelos y esquemas compatibles. Son componentes de un flujo, no permisos automáticos para actuar. Evalúa con documentos o repositorios propios, incluye entradas incompletas y comprueba que el resultado respete las restricciones además de ser legible.",
-        "[2026-12-23] La vista general de modelos lista cuatro modelos actuales con contexto de 1M y salida máxima de 128K, con precio por millón de tokens de entrada/salida: Fable 5.2 (claude-fable-5-2) a 8/40 USD, Opus 5.6 (claude-opus-5-6) a 4/20 USD, Sonnet 5.6 (claude-sonnet-5-6) a 2/10 USD y Haiku 5.5 (claude-haiku-5-5) desde 0,10/0,50 USD. Las retiradas más tempranas indicadas son 2027-11-09 para Fable 5.2, 2027-12-21 para Opus 5.6 y Sonnet 5.6, y 2027-10-07 para Haiku 5.5. La página de deprecaciones leída ese día marca claude-opus-4-5 como deprecated el 2026-11-23 (retirada tentativa 2027-01-22, sustituido por Opus 5.6) y registra claude-sonnet-4-5 retirado en plataformas de Anthropic el 2026-11-30 (sustituido por Sonnet 5.6)."
+        "[2026-12-24] La vista general de modelos lista cuatro modelos actuales con contexto de 1M y salida máxima de 128K, con precio por millón de tokens de entrada/salida: Fable 5.2 (claude-fable-5-2) a 8/40 USD, Opus 5.6 (claude-opus-5-6) a 4/20 USD, Sonnet 5.6 (claude-sonnet-5-6) a 2/10 USD y Haiku 5.5 (claude-haiku-5-5) desde 0,10/0,50 USD. Las retiradas más tempranas indicadas son 2027-11-09 para Fable 5.2, 2027-12-21 para Opus 5.6 y Sonnet 5.6, y 2027-10-07 para Haiku 5.5. La página de deprecaciones leída ese día marca claude-opus-4-5 como deprecated el 2026-11-23 (retirada tentativa 2027-01-22, sustituido por Opus 5.6) y registra claude-sonnet-4-5 retirado en plataformas de Anthropic el 2026-11-30 (sustituido por Sonnet 5.6)."
       ],
       "strengths": [
         "Transformar notas aportadas en un documento organizado",
@@ -161,7 +162,7 @@
         "La interpretación de imágenes puede fallar; comprueba texto pequeño, cantidades y detalles importantes.",
         "Las herramientas y salidas estructuradas dependen del modelo, la plataforma y la integración seleccionados."
       ],
-      "accessNote": "Usa la app de Claude para flujos de usuario final o elige un modelo alojado mediante la API de Claude y plataformas compatibles. La vista general de modelos revisada el 2026-12-23 recomienda empezar la mayoría de cargas con Claude Opus 5.6 y reservar Claude Fable 5.2 para razonamiento exigente o trabajo agéntico prolongado. Los nombres cambian, así que confirma la documentación vigente.",
+      "accessNote": "Usa la app de Claude para flujos de usuario final o elige un modelo alojado mediante la API de Claude y plataformas compatibles. La vista general de modelos revisada el 2026-12-24 recomienda empezar la mayoría de cargas con Claude Opus 5.6 y reservar Claude Fable 5.2 para razonamiento exigente o trabajo agéntico prolongado. Los nombres cambian, así que confirma la documentación vigente. La guía de elección de modelo consultada el 2026-12-24 añade dos puntos de partida prácticos: empezar con Claude Haiku 5.5 cuando la prioridad es la eficiencia y con Claude Opus 5.6 cuando la prioridad es la capacidad, subiendo a Claude Fable 5.2 solo cuando las evaluaciones muestran que hace falta. Fable 5.2 está disponible para todos los clientes, mientras que Mythos 5.2, con capacidades equivalentes, solo se abre a organizaciones aprobadas mediante los programas de verificación de Anthropic, como el Cyber Verification Program.",
       "selectionTip": "Compara una tarea documental exigente con una extracción breve. Evalúa integridad y cumplimiento de requisitos con ejemplos propios."
     }
   },
@@ -172,7 +173,7 @@
     "officialUrl": "https://deepmind.google/models/gemini/",
     "apiDocsUrl": "https://aistudio.google.com/docs/models",
     "access": "hosted",
-    "reviewed": "2026-12-23",
+    "reviewed": "2026-12-24",
     "relatedTools": [
       "gemini",
       "notebooklm"
@@ -182,7 +183,11 @@
       "https://aistudio.google.com/docs/tools",
       "https://aistudio.google.com/docs/image-understanding",
       "https://aistudio.google.com/docs/structured-output",
-      "https://ai.google.dev/gemini-api/docs/models"
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://aistudio.google.com/docs/deprecations",
+      "https://aistudio.google.com/docs/pricing",
+      "https://aistudio.google.com/docs/models/gemini-4-carbon",
+      "https://aistudio.google.com/docs/models/gemini-4-neon"
     ],
     "en": {
       "tagline": "Multimodal models for understanding information and building connected workflows",
@@ -192,7 +197,7 @@
       "overview": [
         "Gemini covers a range of models, so a family name alone does not specify the interface or the output you will receive. The Gemini API catalog separates models and release states, including stable and preview offerings. Its image-understanding documentation describes tasks such as interpreting images and answering visual questions. A practical trial is to combine a short written brief with a supplied image and ask for an explanation that identifies which details come from the material and which are assumptions.",
         "The API offers managed tools such as Google Search grounding and code execution, alongside custom function calling. These execution paths are different: a custom function requires your application to perform the operation. Structured outputs can produce data matching a supported JSON schema, but the values still need checking. Choose an endpoint whose documented modalities and tools fit your task, and test the same examples before and after a model update. Do not assume that a feature shown in the consumer Gemini app is exposed identically by every API model.",
-        "[2026-12-23] The Gemini API models page read on this date positions Gemini 3.8 Flash for long-horizon software engineering, autonomous agents and enterprise workflows; Gemini 3.8 Live is the default Live API model for low-latency voice agents, with Gemini 3.8 Live Extended Thinking, Gemini 3.8 Flash TTS and Flash-Lite TTS alongside it. Media entries list Nano Banana 2.1 (gemini-nano-banana-2.1) for efficient image generation/editing, Gemini Omni Flash for video with native audio, and Lyria 3.5 for music. Lifecycle notes on that page matter for planning: Imagen 4 is marked “Shut down”, access to Gemini 2.5 Flash, Flash-Lite and Pro is restricted to users who have actively used them in the past (not deprecated; new projects are directed to 3.5 Flash-Lite or 3.8 Flash), and Gemini 3.1 Flash Live and 3.1 Flash TTS previews are labelled legacy with 3.8 replacements recommended."
+        "[2026-12-24] On the Gemini API models and deprecations pages read on this date, Gemini 4 Carbon is the current flagship reasoning model with a 1M-token context window (64K default max output, up to 1M with long decode enabled), with Gemini 4 Neon and Gemini 4 Helium in the current 4-series lineup; Gemini 4 Argon was shut down on 2026-12-15 and its requests now route automatically to Carbon and are billed at Carbon rates. Gemini Helium (gemini-helium, released 2026-12-18) on the paid tier is priced at USD 1.50 per million input, USD 7.50 per million output and USD 0.075 per million cached input tokens (Carbon USD 4 / USD 20 / USD 0.20 and Neon USD 3 / USD 15 / USD 0.15; free-tier text input is not available for these three, and grounding shares 5,000 free prompts per month then USD 14 per 1,000). Lifecycle entries now mark Gemini 3.8 Flash and 3.8 Live as previous-generation, mark Gemini 2.5 Flash and 2.5 Pro as deprecated and not selectable in AI Studio (automatically routing to gemini-3.5-flash-lite and gemini-3.8-flash respectively), and label Gemini 3.1 Flash Live a legacy preview recommending Gemini Live 1. Newer catalog entries include Nano Banana 3 (transparent alpha, layer decomposition and segmentation, up to 8K), Gemini Omni Flash, Genie 4 and Lyria 4; Imagen 4 remains marked Shut down, and the current TTS models are Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS."
       ],
       "strengths": [
         "Explain supplied visual material together with a written brief",
@@ -203,7 +208,7 @@
         "Input types, tools, and release stability vary across model endpoints.",
         "Grounding and schema compliance do not remove the need to check sources and factual values."
       ],
-      "accessNote": "Prototype with Google AI Studio and integrate through the Gemini API; check the selected endpoint rather than inferring API access from an app feature. The Gemini API models page checked on 2026-12-23 labels Gemini 4 Argon as the New Stable flagship reasoning model (unified 1M context and decodes up to 1M tokens), with new Stable releases including Gemini 3.8 Flash, Gemini 3.8 Live and Nano Banana 2.1. Model names can change, so confirm the current documentation before use.",
+      "accessNote": "Prototype with Google AI Studio and integrate through the Gemini API; check the selected endpoint rather than inferring API access from an app feature. Checked on 2026-12-24, the current stable flagship reasoning choice is Gemini 4 Carbon (replacing the retired Gemini 4 Argon, whose traffic automatically routes to Carbon), with Gemini 4 Neon and Gemini 4 Helium also in the current lineup; confirm the exact model ID and lifecycle label in the model list before configuring a client. Model names can change, so confirm the current documentation before use.",
       "selectionTip": "Create a small test set with text-only and visual examples. Check source fidelity and output format before comparing task time or usage."
     },
     "zh": {
@@ -212,7 +217,7 @@
       "overview": [
         "Gemini 包含多种模型，只有家族名称不足以确定实际接口与输出能力。Gemini API 目录区分具体型号及发布状态，包括稳定版与预览版。图像理解文档介绍了分析图像、回答视觉问题等任务。试用时，可以把简短文字要求与一张图片一起提供，让模型解释材料，并区分哪些细节来自输入、哪些属于假设，这比只看一段流畅回答更容易检查实际价值。",
         "API 提供 Google Search grounding、代码执行等托管工具，也支持自定义函数调用。这些执行路径不同：自定义函数需要由应用执行操作。结构化输出可以符合受支持的 JSON Schema，但字段值仍须校验。请按文档中的输入模态、工具与发布状态选择端点，并在型号更新前后用相同样例复测。不能因为 Gemini 消费者应用展示了某项功能，就认为每个 API 模型都以相同方式提供该功能。",
-        "[2026-12-23] 同日读取的 Gemini API 模型页将 Gemini 3.8 Flash 定位为面向长周期软件工程、自主智能体与企业工作流的模型；Gemini 3.8 Live 是低延迟语音智能体的默认 Live API 模型，同页还有 Gemini 3.8 Live Extended Thinking、Gemini 3.8 Flash TTS 与 Flash-Lite TTS。媒体类模型列出用于高效图像生成与编辑的 Nano Banana 2.1（gemini-nano-banana-2.1）、支持原生音频的视频模型 Gemini Omni Flash，以及音乐模型 Lyria 3.5。页面上的生命周期提示同样重要：Imagen 4 已标为“Shut down”（已关闭）；Gemini 2.5 Flash、Flash-Lite 和 Pro 仅限过去主动使用过的用户调用（尚未 deprecated，官方建议新项目改用 3.5 Flash-Lite 或 3.8 Flash）；Gemini 3.1 Flash Live 和 3.1 Flash TTS 预览版已标为 legacy，并建议升级到 3.8 替代型号。"
+        "[2026-12-24] 本日查阅 Gemini API 模型页与弃用页：Gemini 4 Carbon 为当前旗舰推理模型，上下文窗口 100 万 token（默认最大输出 64K，开启长解码后最高可达 100 万），同代主力还包括 Gemini 4 Neon 与 Gemini 4 Helium；Gemini 4 Argon 已于 2026-12-15 关停，请求现自动路由到 Carbon 并按 Carbon 费率计费。Gemini Helium（gemini-helium，2026-12-18 发布）付费档价格为每百万 token 输入 1.50 美元、输出 7.50 美元、缓存输入 0.075 美元（Carbon 为 4/20/0.20 美元，Neon 为 3/15/0.15 美元；这三款免费档文本输入均不可用，Google Search grounding 共享每月 5,000 次免费额度，超出后每 1,000 次 14 美元）。当日生命周期条目将 Gemini 3.8 Flash 与 3.8 Live 标为上一代，将 Gemini 2.5 Flash 与 2.5 Pro 标为已弃用且在 AI Studio 中不可再选（分别自动路由到 gemini-3.5-flash-lite 与 gemini-3.8-flash），并将 Gemini 3.1 Flash Live 标为 legacy 预览版、建议使用 Gemini Live 1。目录新增条目包括支持透明通道、图层分解与分割（最高 8K）的 Nano Banana 3，以及 Gemini Omni Flash、Genie 4 与 Lyria 4；Imagen 4 仍标注已关停（Shut down），当前语音合成模型为 Gemini 3.8 Flash TTS 与 Gemini 3.8 Flash-Lite TTS。"
       ],
       "strengths": [
         "结合文字要求解释用户提供的视觉材料",
@@ -223,7 +228,7 @@
         "不同模型端点的输入类型、工具和发布稳定性存在差异。",
         "Grounding 或符合结构约束的输出，不能替代来源核对和事实校验。"
       ],
-      "accessNote": "先用 Google AI Studio 做原型，再通过 Gemini API 集成；以所选端点为准，不要从应用内功能反推 API 是否开放。2026-12-23 核查的 Gemini API 模型页把 Gemini 4 Argon 标为 New Stable 旗舰推理模型（统一 1M 上下文、最长可达 1M token 的解码输出），同页新增的 Stable 模型包括 Gemini 3.8 Flash、Gemini 3.8 Live 和 Nano Banana 2.1。型号名称可能变化，使用前请以当前文档为准。",
+      "accessNote": "可通过 Google AI Studio 原型验证，并通过 Gemini API 集成；请核对所选端点，不要凭应用端功能推断 API 可用性。2026-12-24 核对时，当前稳定旗舰推理模型为 Gemini 4 Carbon（取代已关停的 Gemini 4 Argon，后者请求会自动路由至 Carbon），当前主力阵容还包括 Gemini 4 Neon 与 Gemini 4 Helium；配置客户端前请在模型列表确认具体模型 ID 与生命周期标签。模型名称可能变化，使用前请核对当前文档。",
       "selectionTip": "准备包含纯文本与视觉样例的小型测试集，先检查是否忠实于材料和输出格式，再比较任务时间与用量。"
     },
     "es": {
@@ -234,7 +239,7 @@
       "overview": [
         "Gemini reúne varios modelos, por lo que el nombre de la familia no define una interfaz o una salida concreta. El catálogo de la API distingue modelos y estados de publicación, incluidas versiones estables y preliminares. La documentación de comprensión de imágenes describe interpretación visual y preguntas sobre material gráfico. Una prueba práctica consiste en combinar un encargo breve con una imagen y pedir una explicación que distinga los detalles observados de los supuestos. Así resulta más fácil comprobar qué aporta realmente la respuesta.",
         "La API ofrece herramientas gestionadas, como fundamentación con Google Search y ejecución de código, además de funciones personalizadas. Sus rutas de ejecución son distintas: tu aplicación debe ejecutar las funciones que define. Las salidas estructuradas pueden respetar un esquema JSON compatible, pero todavía debes comprobar los valores. Elige un endpoint con las modalidades y herramientas adecuadas, y repite los mismos ejemplos cuando cambie el modelo. Una función de la aplicación de consumo Gemini no está necesariamente disponible de la misma forma en todos los modelos de API.",
-        "[2026-12-23] La página de modelos de Gemini API leída ese día sitúa Gemini 3.8 Flash para ingeniería de software de larga duración, agentes autónomos y flujos empresariales; Gemini 3.8 Live es el modelo Live API predeterminado para agentes de voz de baja latencia, junto a Gemini 3.8 Live Extended Thinking y Gemini 3.8 Flash TTS / Flash-Lite TTS. Entre los modelos multimedia figuran Nano Banana 2.1 (gemini-nano-banana-2.1) para imagen eficiente, Gemini Omni Flash para vídeo con audio nativo y Lyria 3.5 para música. Las notas de ciclo de vida importan: Imagen 4 figura como “Shut down”; el acceso a Gemini 2.5 Flash, Flash-Lite y Pro se limita a usuarios que ya los usaron activamente (no están deprecados y se recomienda 3.5 Flash-Lite o 3.8 Flash para proyectos nuevos); y las vistas previas Gemini 3.1 Flash Live y 3.1 Flash TTS se marcan como legacy recomendando las versiones 3.8."
+        "[2026-12-24] Según las páginas de modelos y deprecaciones de la API de Gemini consultadas en esta fecha, Gemini 4 Carbon es el modelo insignia actual de razonamiento con ventana de contexto de 1 M de tokens (salida máxima predeterminada de 64K, hasta 1 M con decodificación larga activada), junto a Gemini 4 Neon y Gemini 4 Helium en la línea actual; Gemini 4 Argon se cerró el 2026-12-15 y sus solicitudes se enrutan automáticamente a Carbon con la tarifa de Carbon. Gemini Helium (gemini-helium, publicado el 2026-12-18) cuesta en el nivel de pago 1,50 USD por millón de tokens de entrada, 7,50 USD de salida y 0,075 USD de entrada en caché (Carbon 4/20/0,20 USD y Neon 3/15/0,15 USD; el nivel gratuito de texto no está disponible para estos tres, y grounding comparte 5.000 consultas gratis al mes y luego 14 USD por 1.000). El ciclo de vida de esa página marca ahora Gemini 3.8 Flash y 3.8 Live como generación anterior, Gemini 2.5 Flash y 2.5 Pro como deprecated y no seleccionables en AI Studio (con enrutado automático a gemini-3.5-flash-lite y gemini-3.8-flash respectivamente), y Gemini 3.1 Flash Live como vista previa legacy recomendando Gemini Live 1. Las novedades del catálogo incluyen Nano Banana 3 (alfa transparente, descomposición de capas y segmentación, hasta 8K), Gemini Omni Flash, Genie 4 y Lyria 4; Imagen 4 sigue como Shut down y los TTS actuales son Gemini 3.8 Flash TTS y Gemini 3.8 Flash-Lite TTS."
       ],
       "strengths": [
         "Explicar material visual aportado junto con un encargo escrito",
@@ -245,7 +250,7 @@
         "Las entradas, herramientas y estabilidad de publicación varían entre endpoints.",
         "La fundamentación y el cumplimiento del esquema no sustituyen la verificación de fuentes y valores."
       ],
-      "accessNote": "Haz prototipos en Google AI Studio e integra mediante la Gemini API; comprueba el endpoint concreto en lugar de deducir el acceso API desde una función de la app. La página de modelos de Gemini API revisada el 2026-12-23 marca Gemini 4 Argon como modelo de razonamiento insignia New Stable (contexto unificado de 1M y decodificaciones de hasta 1M de tokens), con nuevas versiones Stable como Gemini 3.8 Flash, Gemini 3.8 Live y Nano Banana 2.1. Los nombres cambian, así que confirma la documentación vigente.",
+      "accessNote": "Crea prototipos con Google AI Studio e integra mediante la API de Gemini; comprueba el endpoint elegido en lugar de deducir el acceso a la API a partir de una función de la app. Según la revisión del 2026-12-24, la opción insignia estable actual para razonamiento es Gemini 4 Carbon (sustituye al retirado Gemini 4 Argon, cuyo tráfico se enruta automáticamente a Carbon), y la alineación actual incluye también Gemini 4 Neon y Gemini 4 Helium; confirma el identificador exacto del modelo y su etiqueta de ciclo de vida en la lista antes de configurar un cliente. Los nombres de modelo pueden cambiar, así que verifica la documentación vigente antes de usarlos.",
       "selectionTip": "Prepara un conjunto pequeño con ejemplos de texto e imágenes. Comprueba fidelidad al material y formato antes de comparar tiempo o consumo."
     }
   },
@@ -256,7 +261,7 @@
     "officialUrl": "https://www.deepseek.com/",
     "apiDocsUrl": "https://api-docs.deepseek.com/",
     "access": "hybrid",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-24",
     "relatedTools": [
       "ollama",
       "hugging-face"
@@ -274,7 +279,7 @@
       "description": "DeepSeek offers hosted models through its API and has also released downloadable model checkpoints. Evaluate the API endpoint or the exact released checkpoint you intend to use; these delivery options are not interchangeable.",
       "seoDescription": "DeepSeek offers hosted API models and separately released checkpoints. Evaluate the endpoint or the exact checkpoint you will use.",
       "overview": [
-        "DeepSeek is a model family with more than one delivery path. Its hosted API documents chat, thinking controls, and tool calling. Separately, checkpoint releases such as DeepSeek-V3.2-Exp provide model weights and self-hosting information. The documentation currently names the hosted endpoints deepseek-flash and deepseek-v4-pro; confirm the current list before configuring a client. The page checked on 2026-11-10 says deepseek-flash is now served by DeepSeek-V4.1-Flash-1017 without changing the calling method. deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but those models are retired; requests are served by DeepSeek-V4.1-Flash-1017 and billed at the Flash price. A checkpoint release does not mean that every current hosted endpoint has identical downloadable weights, features, or behavior. Keep the API model name or checkpoint identifier in your test notes. For a first comparison, use a coding explanation or a multi-step problem whose final result you can check independently.",
+        "DeepSeek is a model family with more than one delivery path. Its hosted API documents chat, thinking controls, and tool calling. Separately, checkpoint releases such as DeepSeek-V3.2-Exp provide model weights and self-hosting information. The documentation currently names the hosted endpoints deepseek-flash and deepseek-v4-pro; confirm the current list before configuring a client. The page checked on 2026-12-24 says deepseek-flash is now served by DeepSeek-V4.1-Flash-1214 without changing the calling method. deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but those models are retired; requests are served by DeepSeek-V4.1-Flash-1214 and billed at the Flash price. A checkpoint release does not mean that every current hosted endpoint has identical downloadable weights, features, or behavior. Keep the API model name or checkpoint identifier in your test notes. For a first comparison, use a coding explanation or a multi-step problem whose final result you can check independently.",
         "The API supports documented compatibility formats, but compatibility does not remove provider-specific parameters or conversation requirements. Thinking-mode tool workflows, for example, require the client to preserve the relevant reasoning content as instructed by the documentation. For local deployment, check the exact checkpoint license, inference setup, and available hardware before choosing it. Compare the effort of operating the model with the needs of your task, not only the appeal of local control. Whether hosted or self-managed, validate answers and put explicit limits on external actions."
       ],
       "strengths": [
@@ -286,14 +291,14 @@
         "Hosted API endpoints and downloadable checkpoints can differ in features and behavior.",
         "Local inference needs a suitable runtime and hardware; tool conversations must follow provider-specific requirements."
       ],
-      "accessNote": "Choose the hosted API or a specific released checkpoint. Verify its own documentation and license; the DeepSeek chat app is a separate user interface. The pricing page checked on 2026-11-10 says Search and Fetch are separate APIs billed per successful request, not part of the model token price. Prices can change, so check the current pricing page before use.",
+      "accessNote": "Choose the hosted API or a specific released checkpoint. Verify its own documentation and license; the DeepSeek chat app is a separate user interface. The pricing page checked on 2026-12-24 says deepseek-flash (served by DeepSeek-V4.1-Flash-1214, with 1M context and 384K maximum output; deepseek-v4-pro is DeepSeek-V4-Pro-0813) is billed per million tokens with off-peak/peak cache-hit input at USD 0.003 / USD 0.006, cache-miss input at USD 0.15 / USD 0.3 and output at USD 0.6 / USD 1.2 (V4-Pro: USD 0.022 / USD 0.044, USD 0.66 / USD 1.32 and USD 1.98 / USD 3.96), with peak hours Monday to Friday excluding Chinese public holidays at 01:00–04:00 and 06:00–10:00 UTC. Since 2026-11-18 12:00 (UTC+8), model-side server search and web fetch inside chat responses no longer charge a separate per-call fee (results enter context and are billed as tokens), while the standalone Search and Fetch APIs still bill USD 0.75 per thousand successful requests. Prices can change, so check the current pricing page before use.",
       "selectionTip": "First decide whether you need an API service or to operate inference yourself. Then test the exact endpoint or checkpoint on your own workload."
     },
     "zh": {
       "tagline": "提供推理型 API，也有独立发布的模型权重",
       "description": "DeepSeek 通过 API 提供托管模型，同时也发布过可下载的模型检查点。应评估真正准备使用的 API 端点或具体权重，两种交付方式不能直接等同。",
       "overview": [
-        "DeepSeek 模型家族有不止一种交付方式。托管 API 文档介绍了对话、思考控制和工具调用；DeepSeek-V3.2-Exp 等权重发布则提供模型检查点与自行部署资料。目前文档列出的托管模型名为 deepseek-flash 与 deepseek-v4-pro，配置前请核对最新列表。2026-11-10 核查的文档说明，deepseek-flash 现由 DeepSeek-V4.1-Flash-1017 提供，调用方式不变；deepseek-v4-flash 和 deepseek-v4-flash-vision-exp 仍可接受，但对应模型已停用，请求由 DeepSeek-V4.1-Flash-1017 处理并按 Flash 价格计费。发布过权重，并不意味着所有当前 API 端点都存在功能、行为完全相同的可下载版本。测试时应记录 API 模型名称或具体检查点标识。首次比较可使用代码解释，或最终答案能够独立核对的多步骤问题。",
+        "DeepSeek 模型家族有不止一种交付方式。托管 API 文档介绍了对话、思考控制和工具调用；DeepSeek-V3.2-Exp 等权重发布则提供模型检查点与自行部署资料。目前文档列出的托管模型名为 deepseek-flash 与 deepseek-v4-pro，配置前请核对最新列表。2026-12-24 核查的文档说明，deepseek-flash 现由 DeepSeek-V4.1-Flash-1214 提供，调用方式不变；deepseek-v4-flash 和 deepseek-v4-flash-vision-exp 仍可接受，但对应模型已停用，请求由 DeepSeek-V4.1-Flash-1214 处理并按 Flash 价格计费。发布过权重，并不意味着所有当前 API 端点都存在功能、行为完全相同的可下载版本。测试时应记录 API 模型名称或具体检查点标识。首次比较可使用代码解释，或最终答案能够独立核对的多步骤问题。",
         "API 提供文档列出的兼容格式，但兼容并不代表可以忽略厂商特有的参数与会话要求。例如，思考模式下的工具工作流，需要客户端按说明保留相关推理内容。自行部署前，请核对具体检查点的许可证、推理配置和可用硬件，再评估运维投入是否符合任务需求，不能只看本地控制的吸引力。无论使用托管服务还是自管推理，都应验证结果，并对外部操作规定明确边界。"
       ],
       "strengths": [
@@ -305,7 +310,7 @@
         "托管 API 端点与可下载检查点的功能和行为可能不同。",
         "本地推理需要合适的运行环境和硬件，工具会话也必须符合厂商的具体要求。"
       ],
-      "accessNote": "选择托管 API 或具体已发布检查点，并分别核对文档与许可证；DeepSeek 对话应用是另一层用户界面。2026-11-10 核查的价格页说明，Search 和 Fetch 是独立 API，按成功请求计费，不是模型 Token 价格的一部分；具体价格可能调整，使用前以当前价格页为准。",
+      "accessNote": "可选择托管 API 或特定发布的权重版本；请分别核对文档与许可，DeepSeek 聊天应用是独立的用户界面。2026-12-24 核对的价格页显示，deepseek-flash（由 DeepSeek-V4.1-Flash-1214 提供，100 万 token 上下文、最大输出 384K；deepseek-v4-pro 为 DeepSeek-V4-Pro-0813）按每百万 token 计费，非高峰/高峰缓存命中输入分别为 0.003 / 0.006 美元、未命中输入为 0.15 / 0.3 美元、输出为 0.6 / 1.2 美元（V4-Pro 分别为 0.022 / 0.044、0.66 / 1.32、1.98 / 3.96 美元）；高峰时段为中国公共假日以外的周一至周五 01:00–04:00 与 06:00–10:00（UTC）。自 2026-11-18 12:00（UTC+8）起，模型内服务端 search 与 web fetch 不再单独按次收费（结果进入上下文按 token 计费），而独立的 Search 与 Fetch API 仍按每千次成功请求 0.75 美元计费。价格可能变化，使用前请核对当前价格页。",
       "selectionTip": "先决定需要现成 API 服务还是自行运维推理，再用自己的任务测试确切端点或检查点。"
     },
     "es": {
@@ -314,7 +319,7 @@
       "description": "DeepSeek ofrece modelos alojados mediante API y también ha publicado checkpoints descargables. Evalúa el endpoint o el checkpoint exacto que vas a utilizar: las dos formas de entrega no son intercambiables.",
       "seoDescription": "DeepSeek ofrece modelos alojados por API y checkpoints publicados aparte. Evalúa el endpoint o el checkpoint exacto que vas a usar.",
       "overview": [
-        "DeepSeek es una familia con varias formas de distribución. Su API alojada documenta conversación, controles de razonamiento y llamadas a herramientas. Por separado, publicaciones de pesos como DeepSeek-V3.2-Exp ofrecen checkpoints e información para alojamiento propio. La documentación actual nombra los endpoints alojados deepseek-flash y deepseek-v4-pro; confirma la lista vigente antes de configurar un cliente. La página revisada el 2026-11-10 indica que deepseek-flash ahora lo sirve DeepSeek-V4.1-Flash-1017 sin cambiar la forma de llamada. deepseek-v4-flash y deepseek-v4-flash-vision-exp siguen aceptándose, pero esos modelos se retiraron; las solicitudes las atiende DeepSeek-V4.1-Flash-1017 y se cobran al precio de Flash. La existencia de un checkpoint no implica que todos los endpoints actuales tengan pesos descargables, funciones o comportamiento idénticos. Registra el nombre de API o identificador del checkpoint utilizado. Para una primera comparación, elige una explicación de código o un problema de varios pasos con una respuesta final comprobable de forma independiente.",
+        "DeepSeek es una familia con varias formas de distribución. Su API alojada documenta conversación, controles de razonamiento y llamadas a herramientas. Por separado, publicaciones de pesos como DeepSeek-V3.2-Exp ofrecen checkpoints e información para alojamiento propio. La documentación actual nombra los endpoints alojados deepseek-flash y deepseek-v4-pro; confirma la lista vigente antes de configurar un cliente. La página revisada el 2026-12-24 indica que deepseek-flash ahora lo sirve DeepSeek-V4.1-Flash-1214 sin cambiar la forma de llamada. deepseek-v4-flash y deepseek-v4-flash-vision-exp siguen aceptándose, pero esos modelos se retiraron; las solicitudes las atiende DeepSeek-V4.1-Flash-1214 y se cobran al precio de Flash. La existencia de un checkpoint no implica que todos los endpoints actuales tengan pesos descargables, funciones o comportamiento idénticos. Registra el nombre de API o identificador del checkpoint utilizado. Para una primera comparación, elige una explicación de código o un problema de varios pasos con una respuesta final comprobable de forma independiente.",
         "La API admite los formatos de compatibilidad documentados, pero siguen existiendo parámetros y requisitos propios del proveedor. Los flujos con razonamiento y herramientas, por ejemplo, exigen conservar el contenido de razonamiento indicado en la documentación. Para despliegue local, comprueba licencia, configuración de inferencia y hardware del checkpoint concreto. Compara el esfuerzo operativo con las necesidades reales de la tarea, además del atractivo del control local. En ambos casos, valida las respuestas y establece límites explícitos para las acciones externas."
       ],
       "strengths": [
@@ -326,7 +331,7 @@
         "Los endpoints alojados y los checkpoints descargables pueden diferir en funciones y comportamiento.",
         "La inferencia local necesita entorno y hardware adecuados; las conversaciones con herramientas tienen requisitos específicos."
       ],
-      "accessNote": "Elige la API alojada o un checkpoint publicado concreto. Revisa su documentación y licencia; la aplicación de chat es una interfaz de usuario distinta. La página de precios revisada el 2026-11-10 indica que Search y Fetch son API independientes que se cobran por solicitud correcta, no forman parte del precio por token del modelo. Los precios pueden cambiar, así que consulta la página vigente antes de usarlas.",
+      "accessNote": "Elige la API alojada o un checkpoint publicado concreto; verifica su documentación y licencia, ya que la app DeepSeek Chat es una interfaz de usuario aparte. La página de precios consultada el 2026-12-24 indica que deepseek-flash (servido por DeepSeek-V4.1-Flash-1214, contexto de 1 M y salida máxima de 384K; deepseek-v4-pro es DeepSeek-V4-Pro-0813) se factura por millón de tokens, con entrada en caché fuera de punta / en punta a 0,003 / 0,006 USD, entrada sin caché a 0,15 / 0,3 USD y salida a 0,6 / 1,2 USD (V4-Pro: 0,022 / 0,044, 0,66 / 1,32 y 1,98 / 3,96 USD), con horario punta de lunes a viernes salvo festivos públicos de China de 01:00 a 04:00 y de 06:00 a 10:00 UTC. Desde el 2026-11-18 a las 12:00 (UTC+8), la búsqueda web (search) y la obtención de páginas (web fetch) del lado del servidor dentro del modelo ya no cobran una tarifa aparte por llamada (los resultados entran en el contexto y se facturan como tokens), mientras que las APIs independientes Search y Fetch siguen cobrando 0,75 USD por cada mil solicitudes exitosas. Los precios pueden cambiar; consulta la página vigente antes de usarlo.",
       "selectionTip": "Decide primero si necesitas un servicio de API o gestionar la inferencia. Después prueba el endpoint o checkpoint concreto con tu propia carga de trabajo."
     }
   }

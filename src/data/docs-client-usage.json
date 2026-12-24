@@ -3,27 +3,27 @@
     "slug": "choose-a-monkeyai-client",
     "category": "Start here",
     "docGroup": "start",
-    "reviewed": "2026-11-26",
+    "reviewed": "2026-12-24",
     "readMinutes": 8,
     "sourceUrls": [
       "https://work.baizhi.cloud/#clients",
-      "https://github.com/chaitin/MonkeyCode/blob/main/README.md",
+      "https://work.baizhi.cloud/en/#clients",
+      "https://github.com/chaitin/MonkeyAI/blob/main/README.md",
       "https://demo.work.baizhi.cloud/",
       "https://apps.apple.com/cn/app/id6829699295",
-      "https://release.monkeycode-ai.com/public/monkeyai/mobile/apk/MonkeyAI-latest.apk",
-      "https://release.monkeycode-ai.com/public/monkeyai/desktop/win7/x64/MonkeyAI-latest-win7-x64.exe",
-      "https://release.monkeycode-ai.com/public/monkeyai/desktop/linux/x64/MonkeyAI-latest-linux-amd64.deb",
-      "https://release.monkeycode-ai.com/public/monkeyai/desktop/linux/arm64/MonkeyAI-latest-linux-arm64.AppImage",
-      "https://release.monkeycode-ai.com/public/monkeyai/desktop/linux/arm64/MonkeyAI-latest-linux-arm64.deb"
+      "https://work.docs.baizhi.cloud/node/01a14442-25b2-7c57-80f6-9436f2f5387d",
+      "https://work.docs.baizhi.cloud/node/01a16771-ca0b-7c85-b168-649eb1fea408",
+      "https://work.docs.baizhi.cloud/node/01a15cb5-daf3-7259-a20c-401453d2667b",
+      "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d"
     ],
     "en": {
       "title": "Choose a MonkeyAI client",
-      "description": "Pick a browser demo, desktop package, phone client, or your own server from the labels checked on 2026-11-26.",
+      "description": "Pick a browser demo, desktop package, phone client, or your own server from official labels and package sizes verified on 2026-12-24.",
       "sections": [
         {
           "heading": "Choose by the job, not by a stale list",
           "paragraphs": [
-            "Open the browser demo when you want to try MonkeyAI, called 百智办公 in Chinese, without installing anything. Install a desktop client when the work stays on a computer you control. Use a phone client only where the official download section currently offers one. Host the server yourself when the team must administer the machine. The official homepage checked on 2026-11-26 and the GitHub README checked the same day do not list the same platforms.",
+            "On 2026-12-24 the upstream README's Download the client section no longer contains its own operating-system table or coming-soon list — it links only to the official download section (https://work.baizhi.cloud/en/#clients) — so downloads now come from the official download cards and the app store listing rather than a conflicting README list. The official homepage download section lists 13 cards covering the browser demo, Android, China App Store iOS, Windows x64 and a separate Windows 7 x64 build, macOS Apple Silicon and Intel, Linux x64, Linux ARM64, UnionTech UOS and Kylin, plus HarmonyOS phone and desktop marked coming soon. The table below records the labels, package sizes measured with HTTP Range 206 probes, and store metadata observed on 2026-12-24. The deep-client facts below were not measured by running an installation here.",
             "This page is for someone deciding how to open the product. It is not a price list, a seat limit, or a ranking against other products. The homepage also shows a free and paid plan table and a comparison with other products. Those figures and comparisons are not copied here. This site did not negotiate or test them, and plan terms stay on the official site."
           ],
           "bullets": [
@@ -32,63 +32,63 @@
           ]
         },
         {
-          "heading": "What the download section offered on 2026-11-26",
+          "heading": "What the download section offered on 2026-12-24",
           "paragraphs": [
-            "The table follows the client controls on the official homepage, in the section marked clients, as saved on 2026-11-26. A control with an empty address and the label 敬请期待 does not download anything. Linux x64 and Linux ARM are menus labeled 选择下载格式, and each menu links an AppImage and a deb package. UnionTech UOS links the Linux x64 AppImage. Kylin has no file on the page; the label is the Kylin app market.",
-            "The README in chaitin/MonkeyCode on the same date still lists only the browser demo, Windows x64, macOS Apple Silicon, macOS Intel, and Linux x64. It marks Android, iOS, Linux ARM64, and HarmonyOS desktop as coming soon, and it does not mention the Windows 7 build, UnionTech UOS, Kylin, or HarmonyOS phone. When the two pages disagree, use the download section you can open that day, and look again before you forward a link.",
-            "Requests on 2026-11-26 for the Android package, the Windows 7 installer, the Linux x64 deb, and the Linux ARM AppImage and deb each returned HTTP 200. The Android response was an Android package of 42,786,493 bytes, last modified 2026-11-23 06:04:11 GMT. Those files were not installed, so a successful response does not establish what the app can do."
+            "Each package size below comes from a real HTTP request with header Range: bytes=0-0 to the download URL behind the official download card: all nine binary targets responded with HTTP 206 Partial Content and a Content-Range total byte count on 2026-12-24. The Android APK reported Last-Modified Fri, 18 Dec 2026 20:06:18 GMT, while all eight desktop packages (Windows, Win7, macOS, Linux x64 and Linux ARM64 AppImage and deb) reported Last-Modified around Wed, 23 Dec 2026 09:05 GMT. Receiving 206 and a byte length proves the file is hosted at that address at the time of probing, not that we installed it or tested its features. Package labels and platform groupings on the official cards can change between visits.",
+            "App Store and English-page findings on 2026-12-24: the China App Store link https://apps.apple.com/cn/app/id6829699295 returns HTTP 200 for 百智办公平台 with version 26.1219.1, listed size 43.9 MB, free price (免费), age rating 13+, developer 北京长亭科技有限公司 and iOS 16.6 or later. Its language list reads 简体中文和另外7种 (Simplified Chinese plus seven more: Russian, Japanese, French, Thai, Traditional Chinese, English and Korean — eight languages total, up from the two languages noted in an older review). Its Mac compatibility line says macOS 13.5 or later on a Mac with Apple M1 or later chip, alongside the label that it is designed for iPhone and not verified for macOS. Separately, the iOS button on the English homepage https://work.baizhi.cloud/en/ points to a US App Store URL for the same id 6829699295, which redirected during this check to https://apps.apple.com/cn/iphone/today (the China store Today page) instead of the app detail page.",
+            "For servers, the README checked on 2026-12-24 and the official installation tutorial both state 1 CPU core and 1 GB of memory as the lightweight minimum and both mention at least 15 GB of free disk space. The README's one-line online command still uses curl -kfsSL (with -k) while the tutorial writes curl -fsSL without -k — see the installation guide for that difference. Self-hosting lets your administrator configure which models, members and connectors your team uses, and it does not require each team member to run a server."
           ],
           "bullets": [
-            "Send people to the current download section, not to a copied installer address.",
-            "Record the date you looked. These labels were different on 2026-11-10."
+            "Start from the official download cards on work.baizhi.cloud (or /en/) instead of guessing a versioned installer filename; on 2026-12-24 HarmonyOS and Kylin cards still had no direct package URL.",
+            "These package labels, byte sizes and store fields were re-checked on 2026-12-24 and can change with new builds; check the page and store listing again before rolling out to a team."
           ],
           "table": {
-            "caption": "Official homepage client controls checked on 2026-11-26. The packages were not installed.",
+            "caption": "Official download labels, HTTP Range 206 package sizes and App Store metadata checked on 2026-12-24. This site did not install any of these packages.",
             "headers": [
               "Entry",
-              "Open it when",
+              "Package size or link verified on 2026-12-24",
               "Do not assume"
             ],
             "rows": [
               [
                 "Web demo",
-                "You want to try a task in the browser. The control opens demo.work.baizhi.cloud.",
-                "It is a shared demo, not your team's server."
+                "Open the browser demo at https://demo.work.baizhi.cloud/ (HTTP 200 on 2026-12-24) without installing anything. The upstream README lists it as the online demo server and says to use email verification to sign in.",
+                "A public demo operated by upstream, not your own private server; README demo admin console credentials are for the demo only and must not be copied to a production deployment."
               ],
               [
                 "Windows x64 and Win7 x64",
-                "The computer is 64-bit Windows, or it needs the separate Windows 7 installer.",
-                "The two installers are different files. The README lists only Windows x64."
+                "Windows x64 card downloads an .exe of 341,386,408 bytes; Win7 compatibility x64 card downloads a different .exe of 274,891,912 bytes (both HTTP 206 on 2026-12-24, Last-Modified 2026-12-23 GMT).",
+                "They are two distinct files of different sizes. The README no longer says it lists only Windows x64 — it no longer embeds any OS list — and this site did not run either installer on Windows 7 or Windows 10/11."
               ],
               [
                 "macOS Apple Silicon and Intel",
-                "The Mac uses Apple Silicon or Intel. The homepage links a disk image for each.",
-                "The iPhone store listing is not a Mac download."
+                "Two separate .dmg files are offered: macOS ARM (Apple Silicon) at 369,340,955 bytes and macOS Intel (x64) at 380,649,543 bytes (HTTP 206 on 2026-12-24, Last-Modified 2026-12-23 GMT).",
+                "The China App Store iOS listing's Mac note (macOS 13.5+ on Apple M1+) refers to the iPhone app on Apple-silicon Macs and says it is not verified for macOS — it is not a substitute for choosing the right native .dmg for your chip."
               ],
               [
                 "Linux x64, Linux ARM, UOS, Kylin",
-                "You need Linux x64, Linux ARM64, or UnionTech UOS. UOS uses the x64 AppImage.",
-                "Kylin has no direct file on this page. HarmonyOS is not in this row."
+                "Linux x64 offers AppImage (x86_64 filename, 375,137,721 bytes) and deb (amd64, 352,114,664 bytes). Linux ARM64 offers AppImage (373,012,442 bytes) and deb (arm64, 341,796,172 bytes). UOS card links the Linux x64 AppImage.",
+                "Kylin card has an empty href and points users to 麒麟应用市场 (Kylin app market) rather than a direct download. UOS link on the page is x64, so check your UOS machine's CPU architecture before using it."
               ],
               [
                 "Android",
-                "You intend to use the Android control on the homepage.",
-                "HTTP 200 and a package type do not prove the same features as the desktop client."
+                "The Android card links a direct APK (MonkeyAI-latest.apk) of 46,414,083 bytes (HTTP 206 on 2026-12-24, Last-Modified Fri, 18 Dec 2026 20:06:18 GMT), so Android now has a downloadable package rather than a coming-soon label.",
+                "APK timestamp (18 Dec 2026) differs from the desktop packages (23 Dec 2026), and an HTTP 206 response does not prove Android has every desktop feature. This site did not install the APK."
               ],
               [
                 "iOS on the China App Store",
-                "The iPhone can open the China listing 百智办公平台, id 6829699295.",
-                "The listing checked the same day says iPhone, iOS 16.6 or later, Simplified and Traditional Chinese, developer 北京长亭科技有限公司, and a free label on that store page. It also says the app was not verified for macOS, and lists macOS 13.5 or later on Apple silicon if a Mac runs it. Other countries' stores were not checked. A store free label is not the team's plan."
+                "China App Store page id6829699295 (HTTP 200) lists version 26.1219.1, 43.9 MB, free, 13+, developer 北京长亭科技有限公司, iOS 16.6+, 8 languages, Mac macOS 13.5+ on M1+, and store text claiming the phone app can connect to a computer and take over its running tasks (store claim, untested here).",
+                "English homepage US App Store link redirected to apps.apple.com/cn/iphone/today on 2026-12-24 rather than the product page; store also says designed for iPhone and not verified for macOS. Regional availability depends on your Apple storefront."
               ],
               [
                 "HarmonyOS phone and desktop",
-                "You need a native HarmonyOS client.",
-                "Both controls are disabled and labeled coming soon. There is no file on the page."
+                "Both HarmonyOS phone and HarmonyOS desktop cards on the official homepage on 2026-12-24 display 敬请期待 (coming soon) and have an empty link target (href is an empty string).",
+                "Neither HarmonyOS card provides a downloadable installer today. Unlike Android and iOS, no official package link can be probed or verified from that section."
               ],
               [
                 "Your own server",
-                "The team must administer the server. The homepage and the README both call 1 CPU core and 1 GB of RAM a lightweight start, and both show a one-line installer that passes curl -k.",
-                "That memory line is not a capacity guarantee. Use Install MonkeyAI on Linux with the official installer, which keeps TLS verification on and asks you to read the script first."
+                "Run the official installer or Compose stack on a Linux amd64/arm64 server; README and tutorial both give a 1-core / 1 GB minimum with at least 15 GB disk recommended or required, and admin console paths manage models and members.",
+                "The README online command includes curl -k (disables TLS certificate verification) whereas the tutorial omits -k. Minimum host specs are not local-model inference sizing and do not include external model/API costs."
               ]
             ]
           }
@@ -96,8 +96,8 @@
         {
           "heading": "Keep phone apps and remote control apart",
           "paragraphs": [
-            "Settings, then Device, can let another signed-in computer drive a desktop session that is already running. An account guide reviewed on 2026-11-10 said a phone using that path only reaches the desktop client. That sentence is about the remote-control setting, not about whether a store listing exists.",
-            "The China App Store description checked on 2026-11-26 says the iPhone app can connect to the computer and take over a task that is already running there. This page did not install the app, so that sentence is the store's claim, not a result from this community. A remote desktop session does not prove that every desktop feature exists on the phone."
+            "Remote control of a running desktop session and a mobile client are related but not the same thing. The official remote-control and standalone-runtime guide (远程控制与独立运行（Runtime）, checked on 2026-12-24) says: on another device signed in to the same account you click Open device (打开设备) next to an online host and enter a remote window directly without signing in again or transferring files; offline hosts are greyed out and cannot be opened. Remote windows can run ordinary tasks, but the page states explicitly that creating design tasks is not yet supported in a remote window (普通任务可正常使用). The host desktop app must stay running and connected to the network; per the device settings page, closing the window keeps it running in the system tray, while quitting the app stops the execution service and disconnects it.",
+            "Separately, the China App Store description for 百智办公平台 (checked 2026-12-24 on id6829699295) states that the phone app can remotely connect to the computer client and take over tasks the computer client is currently executing (手机 App 可远程连接电脑端，并接管电脑端正在执行的任务). That is the store listing's own claim: this community has not paired a phone with a desktop or verified the takeover flow. Treat screenshots or descriptions of cross-device task handoff as upstream documentation until tested on your own setup, and remember that in the remote guide's device list you still open devices from Settings/Device lists of signed-in clients with an active account."
           ],
           "bullets": [
             "Leave the desktop awake if someone will drive that session from elsewhere.",
@@ -107,7 +107,7 @@
         {
           "heading": "What to do next",
           "paragraphs": [
-            "Open the official homepage and read the download control for your system before you copy a link into a chat. If the label is coming soon, stop. If you only need to judge the product, follow Try the hosted demo before installing anything and use sample files. If you need a server the team controls, follow Install MonkeyAI on Linux with the official installer. If you are sizing that server, read the self-hosting guide: the 1 core and 1 GB line is not the size of a machine that runs a local model, and the installation tutorial checked on 2026-11-26 also lists 15 GB of free disk.",
+            "Before choosing a self-hosted server, re-check the official installation tutorial (checked on 2026-12-24): both it and the current README recommend or require at least 15 GB of free disk alongside the 1-core / 1 GB RAM starting point. A server install is a different decision from picking a desktop or phone client: you also choose ports, TLS certificates, member accounts and model API keys. Use the installation guide and its sources for the installer script and prompts rather than treating a desktop download page as server documentation.",
             "This community site does not operate the demo, the store listing, or the release files. Ask the administrator which models and tools receive task content before you upload anything confidential."
           ],
           "bullets": [
@@ -119,12 +119,12 @@
     },
     "zh": {
       "title": "选择 MonkeyAI 客户端",
-      "description": "按 2026-11-26 核对的标注，在浏览器演示、桌面安装包、手机客户端和自建服务器之间选择。",
+      "description": "按 2026-12-24 核对的官网标注与安装包大小，在浏览器演示、桌面安装包、手机客户端和自建服务器之间做选择。",
       "sections": [
         {
           "heading": "按要完成的事选择，不要沿用过期名单",
           "paragraphs": [
-            "只想先试用 MonkeyAI（中文产品名百智办公）、暂时不安装时，打开浏览器演示。工作留在自己控制的电脑上时，安装桌面客户端。只有官网下载区当前提供手机客户端时，才使用手机端。团队必须自己管理服务器时，再自行部署。2026-11-26 核对的官网首页和同一天核对的 GitHub README，列出的平台并不相同。",
+            "2026-12-24 核对的上游 README “Download the client”部分已不再自带操作系统表格或即将推出清单，只保留了指向官网下载区（https://work.baizhi.cloud/en/#clients）的链接。因此，下载入口以官网下载卡片和应用商店页面为准，不存在 README 清单与官网冲突的情况。官网首页下载区共有 13 张卡片，涵盖浏览器演示、Android、中国区 App Store 的 iOS、Windows x64 与单独的 Windows 7 x64 兼容版、macOS Apple Silicon 与 Intel、Linux x64、Linux ARM64、统信 UOS 与银河麒麟，以及标注“敬请期待”的鸿蒙手机与鸿蒙桌面。下表记录的是 2026-12-24 实测到的下载标注、用 HTTP Range 206 探测到的安装包大小以及商店页面元数据。本站未在本机安装这些客户端实测。",
             "本页帮助决定从哪里进入产品。它不是价格表，不写席位上限，也不给其他产品排名。官网首页另有免费版与付费版对照，以及和其他产品的比较。那些数字和比较没有抄到这里。本站没有洽谈或测试那些方案，方案条款以官网当前页面为准。"
           ],
           "bullets": [
@@ -133,63 +133,63 @@
           ]
         },
         {
-          "heading": "2026-11-26 下载区实际提供什么",
+          "heading": "下载区在 2026-12-24 提供的入口与实测标注",
           "paragraphs": [
-            "下表对应官网首页 clients 区块在 2026-11-26 保存下来的客户端控件。地址为空且标注「敬请期待」的控件不会下载文件。Linux x64 和 Linux ARM 是标注为「选择下载格式」的菜单，每个菜单都链到 AppImage 和 deb。统信 UOS 指向 Linux x64 的 AppImage。银河麒麟在该页没有文件，标注是麒麟应用市场。",
-            "同一天的 chaitin/MonkeyCode README 仍只列出浏览器演示、Windows x64、macOS Apple Silicon、macOS Intel 和 Linux x64。它把 Android、iOS、Linux ARM64 和鸿蒙桌面标为敬请期待，并且没有提到 Windows 7 兼容版、统信 UOS、银河麒麟或鸿蒙手机。两页不一致时，以你当天能打开的下载区为准，转发链接前再看一次。",
-            "2026-11-26 请求 Android 安装包、Windows 7 安装包、Linux x64 的 deb，以及 Linux ARM 的 AppImage 和 deb，均返回 HTTP 200。Android 的响应是一个 Android 安装包，大小为 42,786,493 字节，Last-Modified 为 2026-11-23 06:04:11 GMT。这些文件都没有安装，因此响应成功并不能说明应用能做什么。"
+            "下表中的每个安装包大小都来自对官网下载卡片背后真实下载地址发送 HTTP Range: bytes=0-0 请求：2026-12-24 全部 9 个二进制安装包目标均返回 HTTP 206 部分内容（Partial Content），并在 Content-Range 中给出总字节数。Android APK 的 Last-Modified 为 Fri, 18 Dec 2026 20:06:18 GMT，而 8 个桌面安装包（Windows、Win7、macOS，以及 Linux x64 和 Linux ARM64 的 AppImage 与 deb）的 Last-Modified 都在 Wed, 23 Dec 2026 09:05 GMT 左右。返回 206 和字节数只能证明文件在该时点确实托管于该地址，不代表本站安装过它或测试过功能。官网卡片上的下载标注和平台归类可能随时间变化。",
+            "2026-12-24 在 App Store 与英文首页的核对结果：中国区 App Store 链接 https://apps.apple.com/cn/app/id6829699295 返回 HTTP 200，应用名为“百智办公平台”，版本 26.1219.1，标注大小 43.9 MB，价格“免费”，年龄分级 13+，开发者“北京长亭科技有限公司”，系统要求 iOS 16.6 或更高版本。语言栏写“简体中文和另外7种”（即简体中文、俄语、日语、法语、泰语、繁体中文、英语、韩语共 8 种，比旧文写的 2 种多）。Mac 兼容性一栏写明 macOS 13.5 或更高版本且需装有 Apple M1 或更高芯片的 Mac，同时标注“专为 iPhone 设计。未针对 macOS 验证”。另外，英文首页 https://work.baizhi.cloud/en/ 的 iOS 按钮指向同一 id 6829699295 的美区 App Store 链接，本次核对时跳到了 https://apps.apple.com/cn/iphone/today（中国区商店 Today 页面），而不是应用详情页。",
+            "服务器自托管方面，2026-12-24 核对的 README 与官方安装教程都以 1 核 CPU、1 GB 内存作为轻量最低配置，并且两者都提到至少 15 GB 可用磁盘空间。README 的一行在线安装命令仍写 curl -kfsSL（带 -k），教程则写不带 -k 的 curl -fsSL，这一区别详见安装指南。自托管后由管理员统一配置团队使用的模型、成员和连接器，并不要求每位团队成员都自己搭一台服务器。"
           ],
           "bullets": [
-            "把人指到当前下载区，不要转发复制下来的安装包地址。",
-            "记下查看日期。2026-11-10 的标注与这次不同。"
+            "从官网（work.baizhi.cloud 或 /en/）的下载卡片进入下载，不要自己猜带版本号的安装包文件名；2026-12-24 时鸿蒙与麒麟卡片仍没有直接安装包链接。",
+            "上述包标注、字节数和商店字段已于 2026-12-24 重新核对，并可能随新版本变化；向团队批量部署前请再次核对官网与商店页面。"
           ],
           "table": {
-            "caption": "2026-11-26 核对的官网首页客户端控件。安装包未安装。",
+            "caption": "2026-12-24 核对的官网下载标注、HTTP Range 206 安装包大小与 App Store 页面信息。本站未安装其中任何一个安装包。",
             "headers": [
               "入口",
-              "适合什么时候打开",
-              "不要默认"
+              "2026-12-24 核对的安装包大小或链接",
+              "不要默认以为"
             ],
             "rows": [
               [
                 "浏览器演示",
-                "想在浏览器里试一项任务。该控件打开 demo.work.baizhi.cloud。",
-                "它是共享演示，不是你的团队服务器。"
+                "直接打开浏览器演示 https://demo.work.baizhi.cloud/（2026-12-24 实测 HTTP 200），无需安装任何程序。上游 README 把它列为在线演示服务器，并写明使用邮箱验证码登录。",
+                "这是上游运营的公共演示环境，不是你自己的私有服务器；README 给出的演示管理后台账号只适用于演示环境，不要照搬到生产部署。"
               ],
               [
                 "Windows x64 与 Win7 x64",
-                "电脑是 64 位 Windows，或者需要单独的 Windows 7 兼容安装包。",
-                "两个安装包是不同文件。README 只列出 Windows x64。"
+                "Windows x64 卡片下载的 .exe 大小为 341,386,408 字节；Win7 兼容 x64 卡片下载的是另一个大小为 274,891,912 字节的 .exe（两者在 2026-12-24 探测均返回 HTTP 206，Last-Modified 为 2026-12-23 GMT）。",
+                "这是两个大小不同的独立安装文件。README 已不再说“只列 Windows x64”（因为它已不内嵌系统清单）；本站未在 Windows 7 或 Windows 10/11 上实际运行这两个安装器。"
               ],
               [
                 "macOS Apple Silicon 与 Intel",
-                "Mac 是 Apple Silicon 或 Intel。首页分别为两者提供磁盘镜像。",
-                "iPhone 的商店页面不是 Mac 下载。"
+                "官网提供两个独立的 .dmg 磁盘映像：macOS ARM（Apple Silicon）为 369,340,955 字节，macOS Intel（x64）为 380,649,543 字节（2026-12-24 探测均返回 HTTP 206，Last-Modified 为 2026-12-23 GMT）。",
+                "中国区 App Store 条目里的 Mac 兼容说明（macOS 13.5+、Apple M1 及以上）指的是 iPhone 应用在苹果芯片 Mac 上的运行情况，并注明未针对 macOS 验证，不能替代按 Mac 芯片选对原生 .dmg。"
               ],
               [
                 "Linux x64、Linux ARM、UOS、麒麟",
-                "需要 Linux x64、Linux ARM64 或统信 UOS。UOS 使用 x64 AppImage。",
-                "麒麟在本页没有直接文件。鸿蒙不在这一行。"
+                "Linux x64 提供 AppImage（文件名含 x86_64，375,137,721 字节）和 deb（amd64，352,114,664 字节）；Linux ARM64 提供 AppImage（373,012,442 字节）和 deb（arm64，341,796,172 字节）。统信 UOS 卡片链接的是 Linux x64 AppImage。",
+                "银河麒麟卡片的链接地址为空，指向“麒麟应用市场”而非直接下载文件。页面上的 UOS 链接是 x64 包，使用前请先确认你的 UOS 电脑处理器架构。"
               ],
               [
                 "Android 客户端",
-                "准备使用首页上的 Android 控件。",
-                "HTTP 200 和安装包类型不能证明它与桌面客户端功能相同。"
+                "Android 卡片直接链接安装包 MonkeyAI-latest.apk，大小 46,414,083 字节（2026-12-24 探测返回 HTTP 206，Last-Modified 为 Fri, 18 Dec 2026 20:06:18 GMT），即 Android 已有可下载安装包而不再标即将推出。",
+                "APK 的修改时间（12 月 18 日）与桌面安装包（12 月 23 日）不同，返回 HTTP 206 也不代表 Android 具备全部桌面端功能；本站未安装该 APK 验证。"
               ],
               [
                 "中国区 App Store 的 iOS",
-                "iPhone 可以打开中国区页面「百智办公平台」，id 为 6829699295。",
-                "同一天核对的页面写明适用于 iPhone，系统为 iOS 16.6 或更高版本，语言为简体中文和繁体中文，开发者是北京长亭科技有限公司，并在该商店页标为免费。页面还写明未针对 macOS 验证；若在 Mac 上运行，则列出 macOS 13.5 或更高版本以及 Apple 芯片。其他国家或地区的商店没有核对。商店上的免费标注不是团队方案。"
+                "中国区 App Store 页面 id6829699295（HTTP 200）标注版本 26.1219.1、大小 43.9 MB、免费、13+、开发者北京长亭科技有限公司、要求 iOS 16.6+、共 8 种语言、Mac 端为 macOS 13.5+ 且配 M1 及以上芯片；商店描述称手机 App 可远程连接电脑端并接管正在执行的任务（属商店声明，本站未实测）。",
+                "英文首页的美区 App Store 链接在 2026-12-24 跳到了 apps.apple.com/cn/iphone/today 而非详情页；商店同时注明“专为 iPhone 设计。未针对 macOS 验证”。你所在地区的可下载情况取决于 Apple 商店区域。"
               ],
               [
                 "鸿蒙手机与鸿蒙桌面",
-                "需要鸿蒙原生客户端。",
-                "两个控件都已禁用，并标注敬请期待。页面上没有文件。"
+                "2026-12-24 官网首页上的“鸿蒙手机”和“鸿蒙桌面”两张卡片都显示“敬请期待”，且链接地址为空（href 为空字符串）。",
+                "鸿蒙手机和鸿蒙桌面目前都不提供可下载的安装包。与已有下载地址的 Android 和 iOS 不同，这一栏目里没有任何鸿蒙安装包链接可供探测或验证。"
               ],
               [
                 "自建服务器",
-                "团队必须自己管理服务器。首页和 README 都把 1 核 CPU 与 1 GB 内存称为轻量起步，并都给出带 curl -k 的一行安装命令。",
-                "这行内存说明不是容量保证。请使用本站《使用官方安装器在 Linux 上安装 MonkeyAI》，该指南保留 TLS 证书校验，并要求先阅读脚本。"
+                "在 Linux（amd64 或 arm64）服务器上运行官方安装器或 Compose 栈：README 和教程都给出 1 核 / 1 GB 的最低起步配置，并建议或要求至少 15 GB 可用磁盘，后台管理模型与成员路径清晰。",
+                "README 在线命令带 curl -k（跳过 TLS 证书校验），而教程不带 -k。主机最低配置不等于本地模型推理所需规格，也不包含外部模型或接口调用费用。"
               ]
             ]
           }
@@ -197,8 +197,8 @@
         {
           "heading": "把手机应用和远程控制分开",
           "paragraphs": [
-            "「设置 → 设备」可以让另一台已登录的电脑操控一台正在运行的桌面会话。2026-11-10 复核的账号指南说，手机走这条路径时只是访问这台桌面客户端。那句话说的是远程控制开关，不是商店里有没有客户端。",
-            "2026-11-26 核对的中国区 App Store 描述说，iPhone 应用可以连接电脑，并接管电脑上已经在执行的任务。本页没有安装该应用，因此这句话是商店的说明，不是本社区的实测结果。远程桌面会话不能证明手机端具备每一项桌面功能。"
+            "控制正在运行的电脑桌面会话与手机客户端有关联，但不是同一件事。官方“远程控制与独立运行（Runtime）”文档（2026-12-24 核对）写明：在登录同一账号的另一台设备上，对在线主机点「打开设备」即可直接进入远程窗口，无需重新登录，也不用传文件；离线设备会置灰且点不开。远程窗口可以使用普通任务，但页面明确写明「远程窗口暂不支持创建设计任务，普通任务可正常使用」。被控电脑上的桌面应用必须保持运行并联网：按设备设置页说明，关闭窗口会让它继续在系统托盘运行，而退出应用会停止执行服务并断开连接。",
+            "另一方面，中国区 App Store 上“百智办公平台”的描述（2026-12-24 在 id6829699295 页面核对）写明：“手机 App 可远程连接电脑端，并接管电脑端正在执行的任务。”这是商店页面的官方声明，本社区并未实际把一部手机与电脑配对验证过接管流程。在你自己的环境实测之前，请把跨设备任务接管的描述视为上游说明；而在远程指南的设备列表里，仍需在已登录同一账号的客户端中从设备列表打开目标设备。"
           ],
           "bullets": [
             "如果有人要从别处操控这台桌面，请让它保持唤醒。",
@@ -208,7 +208,7 @@
         {
           "heading": "接下来做什么",
           "paragraphs": [
-            "把链接发到聊天之前，先打开官网首页，看你这台系统对应的下载控件。如果标注是敬请期待，就停在这里。如果只想判断产品是否合适，按《先试用免部署 Demo，再决定是否安装》操作，并使用示例文件。如果团队需要自己管理服务器，按《使用官方安装器在 Linux 上安装 MonkeyAI》操作。 如果要估算这台服务器的容量，请读自托管指南：1 核和 1 GB 并不是本机运行语言模型的整机规格，2026-11-26 核对的安装教程还写明不少于 15 GB 可用磁盘。",
+            "在选自建服务器之前，请先核对官方安装教程（2026-12-24 已核对）：当前教程和 README 都以 1 核 / 1 GB 内存为起步配置，并都建议或要求至少 15 GB 可用磁盘。服务器安装与选桌面或手机客户端是两种不同的决策：你还要决定端口、TLS 证书、成员账号和模型 API key。安装器脚本和交互提示请查阅安装指南及其官方来源，不要把桌面端下载页当成服务器部署文档。",
             "本社区站点不运营演示环境、商店页面或发布文件。上传机密资料之前，先问管理员任务内容会发给哪些模型和工具。"
           ],
           "bullets": [
@@ -220,12 +220,12 @@
     },
     "es": {
       "title": "Elige un cliente de MonkeyAI",
-      "description": "Elige la demo en el navegador, un paquete de escritorio, un cliente de teléfono o tu propio servidor según las etiquetas revisadas el 2026-11-26.",
+      "description": "Elige entre demo web, paquete de escritorio, app móvil o servidor propio con etiquetas y tamaños oficiales verificados el 2026-12-24.",
       "sections": [
         {
           "heading": "Elige según la tarea, no según una lista antigua",
           "paragraphs": [
-            "Abre la demo del navegador cuando quieras probar MonkeyAI, llamado 百智办公 en chino, sin instalar nada. Instala un cliente de escritorio cuando el trabajo se quede en un ordenador que controlas. Usa un cliente de teléfono solo donde la sección oficial de descargas lo ofrezca ahora. Aloja el servidor tú mismo cuando el equipo deba administrarlo. La página oficial revisada el 2026-11-26 y el README de GitHub revisado el mismo día no enumeran las mismas plataformas.",
+            "El 2026-12-24 la sección «Download the client» del README oficial ya no incluye su propia tabla de sistemas operativos ni una lista de próximamente: enlaza únicamente a la sección de descargas del sitio oficial (https://work.baizhi.cloud/en/#clients), así que las descargas parten de las tarjetas de descarga oficiales y de la ficha de la tienda, sin una lista del README que las contradiga. La sección de descargas de la portada muestra 13 tarjetas que abarcan la demostración en navegador, Android, iOS en el App Store de China, Windows x64 y una compilación aparte para Windows 7 x64, macOS Apple Silicon e Intel, Linux x64, Linux ARM64, UnionTech UOS y Kylin, además de HarmonyOS para teléfono y escritorio marcados como próximamente. La tabla siguiente recoge las etiquetas, los tamaños de paquete medidos con sondas HTTP Range 206 y los metadatos de la tienda observados el 2026-12-24. Este sitio no instaló esos clientes en sus equipos.",
             "Esta página sirve para decidir cómo abrir el producto. No es una lista de precios, un límite de puestos ni una clasificación frente a otros productos. La página oficial también muestra una tabla de planes gratuito y de pago y una comparación con otros productos. Esas cifras y comparaciones no se copian aquí. Este sitio no las negoció ni las probó, y las condiciones siguen en el sitio oficial."
           ],
           "bullets": [
@@ -234,63 +234,63 @@
           ]
         },
         {
-          "heading": "Qué ofrecía la sección de descargas el 2026-11-26",
+          "heading": "Lo que ofrecía la sección de descargas el 2026-12-24",
           "paragraphs": [
-            "La tabla sigue los controles de cliente de la página oficial, en la sección clients, tal como se guardó el 2026-11-26. Un control con la dirección vacía y la etiqueta 敬请期待 no descarga nada. Linux x64 y Linux ARM son menús etiquetados 选择下载格式, y cada menú enlaza un AppImage y un paquete deb. UnionTech UOS enlaza el AppImage de Linux x64. Kylin no tiene archivo en la página; la etiqueta es el mercado de aplicaciones Kylin.",
-            "El README de chaitin/MonkeyCode en la misma fecha sigue incluyendo solo la demo del navegador, Windows x64, macOS Apple Silicon, macOS Intel y Linux x64. Marca Android, iOS, Linux ARM64 y el escritorio HarmonyOS como próximos, y no menciona la versión para Windows 7, UnionTech UOS, Kylin ni el teléfono HarmonyOS. Cuando las dos páginas no coincidan, usa la sección de descargas que puedas abrir ese día y vuelve a mirarla antes de reenviar un enlace.",
-            "Las solicitudes del 2026-11-26 del paquete Android, el instalador de Windows 7, el deb de Linux x64 y el AppImage y el deb de Linux ARM devolvieron HTTP 200. La respuesta de Android fue un paquete Android de 42.786.493 bytes, con Last-Modified 2026-11-23 06:04:11 GMT. Esos archivos no se instalaron, así que una respuesta correcta no establece lo que hace la aplicación."
+            "Cada tamaño de paquete de la tabla procede de una petición HTTP real con la cabecera Range: bytes=0-0 a la URL de descarga de la tarjeta oficial: los nueve paquetes binarios devolvieron el 2026-12-24 HTTP 206 Partial Content y un total de bytes en Content-Range. El APK de Android informó Last-Modified Fri, 18 Dec 2026 20:06:18 GMT, mientras que los ocho paquetes de escritorio (Windows, Win7, macOS y AppImage y deb de Linux x64 y Linux ARM64) informaron Last-Modified en torno a Wed, 23 Dec 2026 09:05 GMT. Recibir 206 y una longitud en bytes demuestra que el archivo está alojado en esa dirección en el momento de la sonda, no que lo hayamos instalado ni probado sus funciones. Las etiquetas y agrupaciones de la web oficial pueden cambiar entre visitas.",
+            "Hallazgos del App Store y de la página en inglés el 2026-12-24: el enlace del App Store de China https://apps.apple.com/cn/app/id6829699295 devuelve HTTP 200 para 百智办公平台, versión 26.1219.1, tamaño indicado 43,9 MB, precio gratuito, clasificación de edad 13+, desarrollador 北京长亭科技有限公司 e iOS 16.6 o posterior. Sus idiomas figuran como 简体中文和另外7种 (chino simplificado más ruso, japonés, francés, tailandés, chino tradicional, inglés y coreano: ocho idiomas en total, frente a los dos que citaba una revisión antigua). En compatibilidad con Mac indica macOS 13.5 o posterior con chip Apple M1 o superior, junto con la etiqueta de diseñada para iPhone y no verificada para macOS. Por otro lado, el botón de iOS de la portada en inglés https://work.baizhi.cloud/en/ apunta a una URL del App Store de EE. UU. para el mismo id 6829699295, que durante esta revisión redirigió a https://apps.apple.com/cn/iphone/today (la pestaña Today de la tienda de China) en lugar de a la ficha de la app.",
+            "Para servidores propios, el README revisado el 2026-12-24 y el tutorial oficial de instalación dan ambos 1 núcleo de CPU y 1 GB de memoria como mínimo ligero y mencionan al menos 15 GB de disco libre. El comando en línea de una línea del README sigue usando curl -kfsSL (con -k) mientras que el tutorial escribe curl -fsSL sin -k: consulta la guía de instalación para ver esa diferencia. Con alojamiento propio, el administrador configura qué modelos, miembros y conectores usa el equipo, sin que cada miembro tenga que montar su propio servidor."
           ],
           "bullets": [
-            "Envía a la gente a la sección de descargas actual, no a una dirección de instalador copiada.",
-            "Anota la fecha en que miraste. El 2026-11-10 las etiquetas eran distintas."
+            "Parte de las tarjetas oficiales de descarga en work.baizhi.cloud (o en /en/) en lugar de adivinar nombres de archivo con versión; el 2026-12-24 las tarjetas de HarmonyOS y Kylin seguían sin enlace directo a un paquete.",
+            "Estas etiquetas de paquete, tamaños en bytes y campos de la tienda se volvieron a comprobar el 2026-12-24 y pueden cambiar con nuevas compilaciones; revísalos de nuevo antes de distribuirlos al equipo."
           ],
           "table": {
-            "caption": "Controles de cliente de la página oficial revisados el 2026-11-26. Los paquetes no se instalaron.",
+            "caption": "Etiquetas oficiales de descarga, tamaños medidos con HTTP Range 206 y metadatos del App Store consultados el 2026-12-24. Este sitio no instaló ninguno de estos paquetes.",
             "headers": [
               "Entrada",
-              "Ábrela cuando",
-              "No des por hecho"
+              "Tamaño de paquete o enlace verificado el 2026-12-24",
+              "No des por supuesto"
             ],
             "rows": [
               [
                 "Demo web",
-                "Quieres probar una tarea en el navegador. El control abre demo.work.baizhi.cloud.",
-                "Es una demo compartida, no el servidor de tu equipo."
+                "Abre la demostración en navegador en https://demo.work.baizhi.cloud/ (HTTP 200 el 2026-12-24) sin instalar nada. El README oficial la indica como servidor de demostración en línea y dice que el acceso usa un código de verificación por correo electrónico.",
+                "Es una demostración pública gestionada por el equipo oficial, no tu servidor privado; las credenciales de administración de la demo del README sirven solo para esa demo y no deben copiarse a producción."
               ],
               [
                 "Windows x64 y Win7 x64",
-                "El ordenador es Windows de 64 bits o necesita el instalador aparte compatible con Windows 7.",
-                "Los dos instaladores son archivos distintos. El README solo incluye Windows x64."
+                "La tarjeta de Windows x64 descarga un .exe de 341,386,408 bytes y la tarjeta Win7 x64 otro archivo .exe distinto de 274,891,912 bytes (ambos con HTTP 206 el 2026-12-24 y Last-Modified del 2026-12-23 GMT).",
+                "Son dos archivos distintos con tamaños diferentes. El README ya no dice que solo enumere Windows x64 (porque ya no incrusta lista de sistemas); este sitio no ejecutó ninguno de los dos instaladores en Windows 7 ni en Windows 10/11."
               ],
               [
                 "macOS Apple Silicon e Intel",
-                "El Mac usa Apple Silicon o Intel. La página enlaza una imagen de disco para cada uno.",
-                "La ficha de iPhone en la tienda no es una descarga para Mac."
+                "Se ofrecen dos archivos .dmg separados: macOS ARM (Apple Silicon) de 369,340,955 bytes y macOS Intel (x64) de 380,649,543 bytes (HTTP 206 el 2026-12-24, Last-Modified del 2026-12-23 GMT).",
+                "La nota de compatibilidad Mac de la ficha iOS en el App Store de China (macOS 13.5+ en Apple M1+) se refiere a la app de iPhone en Mac con chip Apple y advierte que no está verificada para macOS: no sustituye a elegir el .dmg nativo correcto para tu chip."
               ],
               [
                 "Linux x64, Linux ARM, UOS y Kylin",
-                "Necesitas Linux x64, Linux ARM64 o UnionTech UOS. UOS usa el AppImage x64.",
-                "Kylin no tiene un archivo directo en esta página. HarmonyOS no está en esta fila."
+                "Linux x64 ofrece AppImage (x86_64 en el nombre, 375,137,721 bytes) y deb (amd64, 352,114,664 bytes); Linux ARM64 ofrece AppImage (373,012,442 bytes) y deb (arm64, 341,796,172 bytes). La tarjeta UOS enlaza al AppImage de Linux x64.",
+                "La tarjeta de Kylin tiene href vacío y remite a la tienda de aplicaciones Kylin (麒麟应用市场) en lugar de a una descarga directa. El enlace de UOS en la página es x64, así que comprueba la arquitectura del procesador de tu equipo UOS antes de usarlo."
               ],
               [
                 "Cliente Android",
-                "Vas a usar el control de Android de la página oficial.",
-                "Un HTTP 200 y un tipo de paquete no demuestran las mismas funciones que el cliente de escritorio."
+                "La tarjeta Android enlaza directamente al APK (MonkeyAI-latest.apk) de 46,414,083 bytes (HTTP 206 el 2026-12-24, Last-Modified Fri, 18 Dec 2026 20:06:18 GMT): Android ya tiene paquete descargable en vez de etiqueta de próximamente.",
+                "La fecha del APK (18 de diciembre de 2026) difiere de la de los paquetes de escritorio (23 de diciembre de 2026), y una respuesta HTTP 206 no prueba que Android tenga todas las funciones de escritorio. Este sitio no instaló el APK."
               ],
               [
                 "iOS en el App Store de China",
-                "El iPhone puede abrir la ficha de China 百智办公平台, id 6829699295.",
-                "La ficha revisada el mismo día indica iPhone, iOS 16.6 o posterior, chino simplificado y tradicional, desarrollador 北京长亭科技有限公司 y una etiqueta de gratis en esa página de la tienda. También dice que la app no se verificó para macOS y, si se ejecuta en un Mac, indica macOS 13.5 o posterior con chip de Apple. No se comprobaron las tiendas de otros países. La etiqueta gratis de la tienda no es el plan del equipo."
+                "La página del App Store de China id6829699295 (HTTP 200) indica versión 26.1219.1, 43,9 MB, gratis, 13+, desarrollador 北京长亭科技有限公司, iOS 16.6+, 8 idiomas y Mac macOS 13.5+ con M1+; su texto de tienda afirma que la app del teléfono puede conectarse a un ordenador y retomar sus tareas en curso (declaración de la tienda, no probada aquí).",
+                "El enlace del App Store de EE. UU. de la portada en inglés redirigió a apps.apple.com/cn/iphone/today el 2026-12-24 en vez de a la ficha del producto; la tienda también indica diseñada para iPhone y no verificada para macOS. La disponibilidad depende de tu tienda regional de Apple."
               ],
               [
                 "Teléfono y escritorio HarmonyOS",
-                "Necesitas un cliente nativo de HarmonyOS.",
-                "Los dos controles están desactivados y etiquetados como próximos. No hay archivo en la página."
+                "Las dos tarjetas de HarmonyOS (teléfono y escritorio) en la portada oficial el 2026-12-24 muestran 敬请期待 (próximamente) y tienen el enlace vacío (href es una cadena vacía).",
+                "Ninguna de las dos tarjetas HarmonyOS ofrece hoy un instalador descargable. A diferencia de Android e iOS, en esa sección no hay ningún enlace de paquete HarmonyOS que se pueda sondear o verificar."
               ],
               [
                 "Tu propio servidor",
-                "El equipo debe administrar el servidor. La página oficial y el README llaman a 1 núcleo de CPU y 1 GB de RAM un inicio ligero, y ambos muestran un instalador de una línea que usa curl -k.",
-                "Esa cifra de memoria no es una garantía de capacidad. Usa Instala MonkeyAI en Linux con el instalador oficial, que mantiene la verificación TLS y pide leer el script antes."
+                "Ejecuta el instalador oficial o la pila Compose en un servidor Linux amd64/arm64; el README y el tutorial dan un mínimo de 1 núcleo y 1 GB con al menos 15 GB de disco recomendados o exigidos, y la consola de administración gestiona modelos y miembros.",
+                "El comando en línea del README incluye curl -k (desactiva la verificación del certificado TLS) mientras que el tutorial omite -k. La configuración mínima del host no dimensiona la inferencia de modelos locales ni incluye el coste de modelos o APIs externas."
               ]
             ]
           }
@@ -298,8 +298,8 @@
         {
           "heading": "Separa las apps de teléfono del control remoto",
           "paragraphs": [
-            "Ajustes y luego Dispositivo pueden permitir que otro ordenador con la sesión iniciada maneje una sesión de escritorio que ya se está ejecutando. Una guía de cuentas revisada el 2026-11-10 decía que un teléfono que usa esa vía solo alcanza el cliente de escritorio. Esa frase habla del ajuste de control remoto, no de si existe una ficha en la tienda.",
-            "La descripción del App Store de China revisada el 2026-11-26 dice que la app de iPhone puede conectarse al ordenador y tomar una tarea que ya se esté ejecutando allí. Esta página no instaló la app, así que esa frase es la afirmación de la tienda, no un resultado de esta comunidad. Una sesión de escritorio remoto no demuestra que todas las funciones de escritorio existan en el teléfono."
+            "Controlar a distancia una sesión de escritorio en ejecución y una app móvil están relacionados, pero no son lo mismo. La guía oficial «远程控制与独立运行（Runtime）» (control remoto y runtime independiente, consultada el 2026-12-24) indica: en otro dispositivo con la misma cuenta iniciada pulsas Abrir dispositivo (打开设备) junto a un host en línea y entras directamente en una ventana remota sin volver a iniciar sesión ni transferir archivos; los equipos desconectados aparecen en gris y no se pueden abrir. Las ventanas remotas sirven para tareas ordinarias, pero la página dice expresamente que de momento no admiten crear tareas de diseño (las tareas normales funcionan con normalidad). La aplicación de escritorio del equipo host debe seguir ejecutándose y con red: según la página de ajustes de dispositivo, cerrar la ventana la deja en la bandeja del sistema, mientras que salir de la aplicación detiene el servicio de ejecución y desconecta.",
+            "Por separado, la descripción del App Store de China para 百智办公平台 (consultada el 2026-12-24 en id6829699295) afirma que la app del teléfono puede conectarse de forma remota al cliente de ordenador y hacerse cargo de las tareas que este está ejecutando (手机 App 可远程连接电脑端，并接管电脑端正在执行的任务). Es una afirmación de la propia ficha de la tienda: esta comunidad no ha emparejado un teléfono con un ordenador ni verificado ese flujo. Hasta probarlo en tu propio entorno, trata las descripciones de traspaso de tareas entre dispositivos como documentación oficial; en la lista de dispositivos de la guía remota sigues abriendo equipos desde clientes conectados con la misma cuenta."
           ],
           "bullets": [
             "Deja el escritorio despierto si alguien va a manejar esa sesión desde otro sitio.",
@@ -309,7 +309,7 @@
         {
           "heading": "Qué hacer después",
           "paragraphs": [
-            "Abre la página oficial y lee el control de descarga de tu sistema antes de copiar un enlace en un chat. Si la etiqueta dice que llega pronto, detente. Si solo necesitas juzgar el producto, sigue Prueba la demo alojada antes de instalar nada y usa archivos de ejemplo. Si necesitas un servidor que controle el equipo, sigue Instala MonkeyAI en Linux con el instalador oficial. Si vas a dimensionar ese servidor, lee la guía de alojamiento propio: la línea de 1 núcleo y 1 GB no es el tamaño de una máquina que ejecuta un modelo local, y el tutorial de instalación revisado el 2026-11-26 también pide 15 GB de disco libre.",
+            "Antes de elegir un servidor propio, vuelve a consultar el tutorial oficial de instalación (revisado el 2026-12-24): tanto el tutorial como el README actual toman 1 núcleo y 1 GB de RAM como punto de partida y recomiendan o exigen al menos 15 GB de disco libre. Instalar en servidor es una decisión distinta de elegir un cliente de escritorio o de teléfono: también eliges puertos, certificados TLS, cuentas de miembros y claves API de modelos. Para el script del instalador y las preguntas interactivas consulta la guía de instalación y sus fuentes, en lugar de tomar la página de descargas de escritorio como documentación del servidor.",
             "Este sitio de la comunidad no opera la demo, la ficha de la tienda ni los archivos de publicación. Pregunta al administrador qué modelos y herramientas reciben el contenido de la tarea antes de subir algo confidencial."
           ],
           "bullets": [
@@ -721,15 +721,15 @@
     "slug": "account-and-device-settings",
     "category": "Start here",
     "docGroup": "start",
-    "reviewed": "2026-11-26",
+    "reviewed": "2026-12-24",
     "readMinutes": 6,
     "sourceUrls": [
       "https://work.docs.baizhi.cloud/node/01a15cb5-daf3-7259-a20c-401453d2667b",
       "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d",
       "https://work.docs.baizhi.cloud/node/01a16771-ca0b-7c85-b168-649eb1fea408",
-      "https://github.com/chaitin/MonkeyCode/pull/1505",
+      "https://github.com/chaitin/MonkeyAI/pull/1505",
       "https://work.baizhi.cloud/#clients",
-      "https://github.com/chaitin/MonkeyCode/blob/main/README.md",
+      "https://github.com/chaitin/MonkeyAI/blob/main/README.md",
       "https://apps.apple.com/cn/app/id6829699295"
     ],
     "en": {
@@ -750,8 +750,8 @@
         {
           "heading": "Remote device access is not a mobile client",
           "paragraphs": [
-            "Settings, then Device, offers Allow other devices to access remotely. The v20261029 changelog adds an Add device guide for connecting another computer on the same account. With it on, another computer signed in to the same account can drive the desktop session that is already running here. Turning this on lets another computer drive the desktop session. It is not the same thing as installing a phone app. The official homepage checked on 2026-11-26 links an Android package and a China App Store listing named 百智办公平台, while the README checked the same day still marks Android and iOS as coming soon. An account guide reviewed on 2026-11-10 said a phone that connects through this setting only reaches the desktop client. The v20261103 changelog adds a server-side mobile pairing API with QR codes, pairing-code confirmation, and PKCE. The China App Store description checked on 2026-11-26 says the iPhone app can connect to the computer and take over a task already running there. This page did not install that app, so the store sentence is the store's claim, not a result from this community. The upstream fix merged on 2026-11-10 adds resources:manage to the fixed pairing scope. Login credentials already issued do not gain that permission automatically, so pair again by scanning the code. The same changelog also says changing the password revokes pairing authorizations that have not yet been redeemed. The v20261029 changelog also says an installed and authorized Linux server can be connected by device ID, then opened in the workspace after it comes online.",
-            "That means the computer must stay running and online for remote access to work. Closing the window is not quitting: the application keeps running in the tray and the service stays up. Quitting the application stops the local execution service and disconnects the other devices. The remote-control guide reviewed on 2026-11-10 also says the remote window can continue ordinary tasks but cannot create design tasks, and an offline device remains listed but cannot be opened. The v20261030 changelog also fixes a case where a remotely created task required a manual sidebar refresh on the controlled computer. The v20261029 changelog adds device renaming. The v20261030 changelog says signing out shows “Signing out…”, returns to the login page when finished, and can be retried if it fails. The same release also fixes delayed task title, running-state, and ordering updates across devices, plus a running marker disappearing while a background sub-agent is still working. It also fixes private-server certificate verification blocking login, model calls, connector use, or adding a device, and an install command failing after the installer file was renamed. The v20261029 changelog also fixes remote connections that did not recover after a brief service interruption, and terminals or files that could not be opened after an upgrade. The v20261029 changelog says online devices can be opened directly, while offline devices or devices without remote access show handling guidance. The v20261027 changelog also fixes remote devices that could not be reached after login during a network problem; if that happened before the upgrade, sign in again once afterward.",
+            "On 2026-12-24, device remote access under Settings, Device (allow other devices to access this device) corresponds to letting other devices signed in to the same account access this currently running desktop session; per the same settings page, closing the window keeps it in the system tray, while quitting the app stops the execution service and disconnects it. Client availability has changed since November: the current README's Download the client section only links to the official download section (https://work.baizhi.cloud/en/#clients) and no longer marks Android or iOS as coming soon. The official homepage today offers an Android APK and links the China App Store listing for 百智办公平台 (id6829699295, HTTP 200: version 26.1219.1, 43.9 MB, free, iOS 16.6 or later, 8 languages, Mac macOS 13.5+ with Apple M1+ labeled designed for iPhone and not verified for macOS). The English homepage iOS button pointing to the US App Store id redirected to apps.apple.com/cn/iphone/today during this check. The store description says the phone app can connect remotely to the computer and take over running tasks — a store claim not tested by this site. Earlier version-labeled history remains unchanged: the upstream fix merged on 2026-11-10 adds resources:manage to the fixed mobile pairing scope, so previously issued login credentials do not gain that permission automatically and you must pair again by scanning the code.",
+            "The official guide now titled Remote control and standalone runtime (远程控制与独立运行（Runtime）), checked on 2026-12-24, says that from another device signed in to the same account you open an online host via 打开设备 (Open device) and enter the remote window directly without signing in again or transferring files. Offline hosts appear greyed out and cannot be opened. Remote windows support ordinary tasks, while the page explicitly states that creating design tasks is not supported in a remote window yet (普通任务可正常使用). The same page also documents standalone Runtime on Linux: you do not have to install the desktop client on a Linux server; under Settings, Device, 独立运行 (standalone run) choose Linux x64 or Linux ARM64 by architecture and copy the install command (or download the installer) to run on that target machine. If a normal user runs the installer via sudo, tasks run with that normal user's permissions, whereas installing directly as root makes tasks run as root — the page recommends using a normal user with only the permissions tasks actually need. After confirming device authorization in the browser as prompted, the runtime starts and stays in the foreground (keep the terminal connected). Once the device shows online in the list, choose Open device; if authorization is restricted, ask an admin to check System settings, Security, Client restrictions, Independent Runtime.",
             "The v20261112 changelog adds a Remote connection entry in the sidebar that shows the current device, and the account menu can switch to another device; use it to confirm which computer will run a task before starting."
           ],
           "bullets": [
@@ -790,8 +790,8 @@
         {
           "heading": "远程设备访问不等于手机客户端",
           "paragraphs": [
-            "进入「设置 → 设备」，可以设置是否允许其他设备远程访问。v20261029 更新日志新增「添加设备」引导，方便接入同一账号下的其他电脑。开启后，同一账号下的另一台电脑可以远程控制这台已经在运行的桌面会话。打开这个开关可以让另一台电脑操控正在运行的桌面会话，这和安装手机应用不是一回事。2026-11-26 核对的官网首页链到 Android 安装包和中国区 App Store 上名为百智办公平台的页面，而同一天核对的 README 仍把 Android 和 iOS 标为敬请期待。2026-11-10 复核的账号指南说，手机通过这个设置连上时只是访问这台桌面客户端。v20261103 更新日志新增了手机扫码配对登录的服务端接口，支持二维码、配对码确认和 PKCE 校验。2026-11-26 核对的中国区 App Store 描述说，iPhone 应用可以连接电脑并接管已经在电脑上执行的任务。本页没有安装该应用，因此商店里的这句话是商店的说明，不是本社区的实测结果。2026-11-10 合并的上游修复为扫码配对的固定权限增加 resources:manage；已经签发的登录凭据不会自动获得该权限，需要重新扫码配对。同一更新日志还说明，修改密码时会同步撤销尚未兑换的配对授权。v20261029 更新日志还说明，可通过设备 ID 连接已安装并授权的 Linux 服务器，等待上线后再打开工作台。",
-            "因此这台电脑必须保持运行并联网，远程访问才可用。只关窗口不算退出：应用会缩到托盘继续运行，服务不会中断；真正退出应用才会停止本机的执行服务，其他设备也会断开。2026-11-10 复核的远程控制指南还说明，远程窗口可以继续普通任务，但暂不支持创建设计任务；离线设备会出现在列表中，却不能打开。v20261030 更新日志还修复了远程新建任务后被控电脑侧栏需手动刷新才显示的问题；v20261029 更新日志支持给设备重命名；v20261030 更新日志说明退出登录时会显示「正在退出登录…」，完成后返回登录页，失败可重试。v20261030 更新日志还修复了多端任务标题、运行状态和排序更新不及时，以及后台子代理仍在执行时运行标记消失的问题；部分私有化服务器因证书验证导致登录、模型调用、连接器使用或添加设备失败，以及安装文件改名保存后安装命令无法使用的问题。v20261029 更新日志还修复了远程服务短暂异常后无法自动恢复连接，以及升级后终端不可用或文件无法打开的问题。v20261029 更新日志说明，在线设备可直接打开，离线或未开启远程访问时可查看处理提示。v20261027 更新日志还修复了网络异常时登录后无法连接远程设备的问题；如果升级前遇到过，升级后请重新登录一次。",
+            "2026-12-24 核对时，“设置 → 设备”里的远程访问开关（允许其他设备远程访问）对应的是让登录同一账号的其他设备访问这台正在运行的桌面会话；按同一设置页说明，关闭窗口会让它继续在系统托盘运行，退出应用则会停止执行服务并断开连接。客户端下载状态与 11 月相比已有变化：当前 README 的“Download the client”部分只链接官网下载区（https://work.baizhi.cloud/en/#clients），不再把 Android 或 iOS 标为即将推出。官网首页现提供 Android APK，并链接中国区 App Store 的“百智办公平台”（id6829699295，实测 HTTP 200：版本 26.1219.1、43.9 MB、免费、要求 iOS 16.6 或更高版本、共 8 种语言；Mac 兼容性为 macOS 13.5+ 且需 Apple M1 及以上芯片，标注“专为 iPhone 设计。未针对 macOS 验证”）。英文首页 iOS 按钮指向的美区 App Store 链接在本次核对时跳到了 apps.apple.com/cn/iphone/today。商店描述称手机 App 可远程连接电脑端并接管正在执行的任务——这属于商店声明，本站未实测。 较早版本的历史记录保持不变：上游于 2026-11-10 合并的修复在固定手机配对范围中加入 resources:manage，因此此前签发的登录凭据不会自动获得该权限，需要重新扫码配对。",
+            "官方现名为“远程控制与独立运行（Runtime）”的文档（2026-12-24 核对）说明：在登录同一账号的另一台设备上，对在线主机点「打开设备」即可直接进入远程窗口，不用重新登录，也不用传文件；离线主机显示为灰色且无法打开。远程窗口支持普通任务，但页面明确说明远程窗口暂不支持创建设计任务（普通任务可正常使用）。同一页面还介绍了 Linux 独立运行（独立 Runtime）：不必在 Linux 服务器上安装桌面客户端，在「设置 → 设备 → 独立运行」里按架构选择 Linux x64 或 Linux ARM64，复制安装命令（或下载安装文件）到目标机器终端执行。如果是普通用户通过 sudo 安装，任务会以该普通用户的权限运行；直接以 root 安装则任务以 root 运行——官方建议使用只具备任务所需权限的普通用户。按提示在浏览器确认设备授权后运行时会启动并保持前台运行（请保持终端连接）。设备列表里显示在线后点「打开设备」即可；若提示授权受限，联系管理员在「系统设置 → 安全 → 客户端限制 → 独立 Runtime」检查。",
             "v20261112 更新日志在侧栏新增「远程连接」，直接显示当前设备，并可从账号菜单切换设备；开始任务前可先用它确认任务会在哪台电脑上执行。"
           ],
           "bullets": [
@@ -830,8 +830,8 @@
         {
           "heading": "El acceso remoto no es un cliente móvil",
           "paragraphs": [
-            "Ajustes y luego Dispositivo ofrece Permitir el acceso remoto desde otros dispositivos. El registro v20261029 añade una guía de Añadir dispositivo para conectar otro equipo con la misma cuenta. Con la opción activa, otro equipo con la misma cuenta puede manejar la sesión de escritorio que ya se ejecuta aquí. Activar esta opción permite que otro ordenador maneje la sesión de escritorio. No es lo mismo que instalar una app de teléfono. La página oficial comprobada el 2026-11-26 enlaza un paquete Android y una ficha del App Store de China llamada 百智办公平台, mientras que el README comprobado el mismo día sigue marcando Android e iOS como próximos. Una guía de cuentas revisada el 2026-11-10 decía que un teléfono que se conecta por este ajuste solo alcanza el cliente de escritorio. El registro de cambios v20261103 añade una API de servidor para el emparejamiento móvil con códigos QR, confirmación del código y PKCE. La descripción del App Store de China comprobada el 2026-11-26 dice que la app de iPhone puede conectarse al ordenador y tomar una tarea que ya se esté ejecutando allí. Esta página no instaló esa app, así que la frase de la tienda es la afirmación de la tienda, no un resultado de esta comunidad. La corrección de upstream fusionada el 2026-11-10 añade resources:manage al alcance fijo del emparejamiento. Las credenciales de inicio ya emitidas no reciben ese permiso automáticamente, así que hay que volver a emparejar escaneando el código. El mismo registro también indica que cambiar la contraseña revoca las autorizaciones de emparejamiento que aún no se han canjeado. El registro v20261029 también indica que un servidor Linux instalado y autorizado puede conectarse por ID de dispositivo y abrirse en el espacio de trabajo cuando esté en línea.",
-            "Por eso el equipo debe seguir encendido y en línea para que el acceso remoto funcione. Cerrar la ventana no es salir: la aplicación sigue en la bandeja y el servicio se mantiene. Salir de la aplicación detiene el servicio de ejecución local y desconecta los demás dispositivos. La guía de control remoto revisada el 10-11-2026 también indica que la ventana remota puede continuar tareas normales, pero no crear tareas de diseño, y que un dispositivo sin conexión sigue en la lista pero no se puede abrir. El registro de cambios v20261030 también corrige un caso en el que una tarea creada de forma remota exigía actualizar manualmente la barra lateral del equipo controlado. El registro v20261029 añade el cambio de nombre de dispositivos. El registro v20261030 indica que al cerrar sesión aparece «Cerrando sesión…», vuelve a la página de acceso al terminar y se puede reintentar si falla. La misma versión también corrige retrasos al actualizar el título, el estado y el orden de las tareas entre dispositivos, y que desaparezca la marca de ejecución mientras un subagente sigue trabajando. Además corrige fallos de acceso, llamadas al modelo, conectores o alta de dispositivos por verificación de certificados en servidores privados, y que el comando de instalación deje de funcionar tras renombrar el archivo del instalador. El registro v20261029 también corrige conexiones remotas que no se recuperaban tras una interrupción breve del servicio, y terminales o archivos que no se podían abrir después de una actualización. El registro v20261029 indica que los dispositivos en línea se pueden abrir directamente, y los desconectados o sin acceso remoto muestran una indicación. El registro v20261027 también corrige dispositivos remotos que no se podían conectar tras iniciar sesión cuando había un problema de red; si ocurrió antes de actualizar, vuelve a iniciar sesión una vez.",
+            "A fecha 2026-12-24, el acceso remoto en Ajustes, Dispositivo (permitir que otros dispositivos accedan a este dispositivo) corresponde a que otros equipos con la misma cuenta iniciada accedan a esta sesión de escritorio en ejecución; según la misma página de ajustes, cerrar la ventana la mantiene en la bandeja del sistema, mientras que salir de la aplicación detiene el servicio de ejecución y desconecta. La disponibilidad de clientes ha cambiado desde noviembre: la sección «Download the client» del README actual solo enlaza la sección de descargas oficial (https://work.baizhi.cloud/en/#clients) y ya no marca Android ni iOS como próximamente. La portada oficial ofrece hoy un APK de Android y enlaza la ficha de 百智办公平台 en el App Store de China (id6829699295, HTTP 200: versión 26.1219.1, 43,9 MB, gratis, iOS 16.6 o posterior, 8 idiomas; compatibilidad Mac macOS 13.5+ con Apple M1 o superior, indicando diseñada para iPhone y no verificada para macOS). El botón iOS de la portada en inglés hacia el App Store de EE. UU. redirigió en esta revisión a apps.apple.com/cn/iphone/today. La descripción de la tienda dice que la app del teléfono puede conectarse en remoto al ordenador y retomar tareas en ejecución, una declaración de la tienda que este sitio no ha probado. Un dato histórico con versión fija no cambia: la corrección fusionada en upstream el 2026-11-10 añade resources:manage al alcance fijado del emparejamiento móvil, por lo que las credenciales de inicio de sesión ya emitidas no obtienen ese permiso automáticamente y hay que volver a emparejar escaneando el código.",
+            "La guía oficial, ahora titulada Control remoto y ejecución independiente (远程控制与独立运行（Runtime）), revisada el 2026-12-24, explica que desde otro dispositivo con la misma cuenta iniciada abres un equipo en línea con 打开设备 (Abrir dispositivo) y entras directamente en la ventana remota sin volver a iniciar sesión ni transferir archivos. Los equipos desconectados aparecen en gris y no se pueden abrir. Las ventanas remotas admiten tareas ordinarias, mientras la página dice expresamente que de momento no permite crear tareas de diseño en la ventana remota (las tareas normales funcionan con normalidad). La misma página documenta también el runtime independiente en Linux: no hace falta instalar el cliente de escritorio en un servidor Linux; en Ajustes, Dispositivo, 独立运行 (ejecución independiente) elige Linux x64 o Linux ARM64 según la arquitectura y copia el comando de instalación (o descarga el instalador) para ejecutarlo en ese equipo. Si un usuario normal instala mediante sudo, las tareas se ejecutan con los permisos de ese usuario normal, mientras que si se instala directamente como root las tareas corren como root; la página recomienda usar un usuario normal solo con los permisos que las tareas realmente necesitan. Tras confirmar la autorización del dispositivo en el navegador según las indicaciones, el runtime se inicia y queda en primer plano (mantén conectado el terminal). Cuando el dispositivo aparece en línea en la lista, pulsa Abrir dispositivo; si la autorización está restringida, pide al administrador que revise Configuración del sistema, Seguridad, Restricciones de cliente, Independent Runtime.",
             "El registro v20261112 añade en la barra lateral una entrada «Conexión remota» que muestra el dispositivo actual, y el menú de la cuenta permite cambiar de dispositivo; úsala para confirmar en qué equipo se ejecutará una tarea antes de empezar."
           ],
           "bullets": [

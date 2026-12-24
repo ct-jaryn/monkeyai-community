@@ -6,7 +6,7 @@
     "officialUrl": "https://qwen.ai/",
     "apiDocsUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
     "access": "hybrid",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-24",
     "relatedTools": [
       "ollama",
       "hugging-face"
@@ -33,7 +33,7 @@
         "A family name does not guarantee that every release accepts images, audio, or tools.",
         "Local deployment needs compatible inference software and sufficient hardware; check the actual checkpoint license."
       ],
-      "accessNote": "Hosted access is documented in Alibaba Cloud Model Studio; downloadable releases have their own model cards, runtime requirements, and licenses. Qwen Studio and API access are separate products. The recommended-model page checked on 2026-11-10 labels qwen3.8-max for complex reasoning and coding, qwen3.7-plus for balanced performance, speed, and cost, and qwen3.8-flash for fast, lower-cost use. Model names can change, so confirm the current documentation before use.",
+      "accessNote": "Hosted access is documented in Alibaba Cloud Model Studio; downloadable releases have their own model cards, runtime requirements, and licenses. Qwen Studio and API access are separate products. The recommended-model page checked on 2026-12-24 places qwen4-max as the recommendation for complex reasoning and coding (replacing qwen3.8-max), qwen3.7-plus for balanced performance, speed and cost, and qwen3.8-flash for fast, lower-cost use. Visual understanding options listed there include qwen4-max, qwen3.7-plus, qwen3.8-omni-flash and kimi-k3.1-pro, while third-party hosted listings include deepseek-v4-pro-0813, deepseek-v4.1-flash-1214 and glm-5.4. Model names can change, so confirm the current documentation before use.",
       "selectionTip": "Choose Qwen when multilingual work or a hosted-versus-self-managed comparison matters, then test the specific release on your real task."
     },
     "zh": {
@@ -52,7 +52,7 @@
         "同属 Qwen 不代表所有版本都支持图像、音频或工具调用。",
         "本地运行需要兼容的推理软件和足够硬件，许可证应以具体检查点为准。"
       ],
-      "accessNote": "托管服务入口见阿里云 Model Studio。可下载版本各有模型卡、运行要求和许可证；Qwen Studio 与 API 访问是不同产品。2026-11-10 核查的推荐页把 qwen3.8-max 标为复杂推理和编程，qwen3.7-plus 标为平衡性能、速度和成本，qwen3.8-flash 标为快速且成本较低；型号可能变化，使用前以当前文档为准。",
+      "accessNote": "托管访问见阿里云百炼（Model Studio）文档；可下载版本各有自己的模型卡、运行要求与许可。Qwen Studio 与 API 访问是相互独立的产品。2026-12-24 核对推荐模型页时，复杂推理与编程推荐已改为 qwen4-max（取代此前的 qwen3.8-max），均衡性能、速度与成本推荐 qwen3.7-plus，快速低成本场景推荐 qwen3.8-flash。该页列出的视觉理解选项包括 qwen4-max、qwen3.7-plus、qwen3.8-omni-flash 与 kimi-k3.1-pro，第三方托管模型列表包含 deepseek-v4-pro-0813、deepseek-v4.1-flash-1214 与 glm-5.4。模型名称可能变化，使用前请核对当前文档。",
       "selectionTip": "如果你重视多语言任务，或希望比较托管与自主部署，Qwen 值得纳入候选，但应测试具体版本。"
     },
     "es": {
@@ -71,7 +71,7 @@
         "No todas las versiones aceptan imágenes, audio o herramientas.",
         "La ejecución local requiere software compatible y hardware suficiente; comprueba la licencia del modelo concreto."
       ],
-      "accessNote": "Model Studio documenta el acceso alojado. Cada versión descargable tiene su ficha, requisitos y licencia. Qwen Studio y el acceso por API son productos distintos. La página de modelos recomendados revisada el 2026-11-10 marca qwen3.8-max para razonamiento complejo y programación, qwen3.7-plus para equilibrar rendimiento, velocidad y coste, y qwen3.8-flash para un uso rápido y de menor coste. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlos.",
+      "accessNote": "El acceso alojado se documenta en Alibaba Cloud Model Studio; las versiones descargables tienen sus propias fichas de modelo, requisitos de ejecución y licencias. Qwen Studio y el acceso por API son productos separados. La página de modelos recomendados consultada el 2026-12-24 sitúa a qwen4-max como recomendación para razonamiento complejo y programación (sustituyendo a qwen3.8-max), a qwen3.7-plus para equilibrio entre rendimiento, velocidad y coste, y a qwen3.8-flash para uso rápido y más económico. Entre las opciones de comprensión visual figuran qwen4-max, qwen3.7-plus, qwen3.8-omni-flash y kimi-k3.1-pro, y entre los modelos alojados de terceros deepseek-v4-pro-0813, deepseek-v4.1-flash-1214 y glm-5.4. Los nombres de modelo pueden cambiar; confirma la documentación vigente antes de usarlos.",
       "selectionTip": "Incluye Qwen si te importa el trabajo multilingüe o comparar API y alojamiento propio; evalúa la versión elegida con tus tareas."
     }
   },
@@ -160,21 +160,26 @@
     "officialUrl": "https://mistral.ai/",
     "apiDocsUrl": "https://docs.mistral.ai/models",
     "access": "hybrid",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-24",
     "relatedTools": [
       "hugging-face"
     ],
     "sourceUrls": [
       "https://docs.mistral.ai/models",
       "https://docs.mistral.ai/inference/conversations/chat-completion",
-      "https://docs.mistral.ai/inference/deployment/local-deployment"
+      "https://docs.mistral.ai/inference/deployment/local-deployment",
+      "https://mistral.ai/products/vibe/",
+      "https://docs.mistral.ai/getting-started/quickstarts/vibe-work",
+      "https://docs.mistral.ai/models/mistral-large-4-0",
+      "https://docs.mistral.ai/models/mistral-5-nano",
+      "https://docs.mistral.ai/models/mistral-5-flash"
     ],
     "en": {
       "tagline": "Choose between a hosted platform and self-deployable releases",
       "seoTitle": "Hosted platform and self-deployable releases",
       "description": "Explore Mistral AI’s language-model range for assistants, coding, extraction, and deployment choices, with model-specific capabilities and licenses.",
       "overview": [
-        "Mistral AI offers a range of language models and related services rather than one interchangeable model. Its catalog includes hosted commercial offerings and open-weight releases, with general-purpose, coding, and multimodal options. The chat-completions documentation reviewed again on 2026-11-10 describes tasks such as classification, extraction, summarization, question answering, and code generation. Le Chat is the user-facing assistant, while API integration is a separate way to build your own application. A feature in the assistant should not be assumed to exist in every model or deployment endpoint.",
+        "Mistral AI offers a range of language models and related services rather than one interchangeable model. Its catalog includes hosted commercial offerings and open-weight releases, with general-purpose, coding, and multimodal options. The chat-completions documentation checked on 2026-12-24 describes tasks such as classification, extraction, summarization, question answering, and code generation. Mistral Vibe (formerly Le Chat) is the current user-facing assistant brand, spanning Vibe Work on web and desktop and Vibe Code in CLI, web, Slack, desktop and VS Code, while API integration is a separate way to build your own application. A feature in the assistant should not be assumed to exist in every model or deployment endpoint.",
         "Mistral is useful to evaluate when you want a documented path from a managed API experiment to a self-deployment decision. The official deployment guide discusses supported inference engines, but you must still match the exact model, license, hardware, and runtime version. Separate language-model selection from specialized OCR or audio services in the catalog. For a first comparison, use one representative document task or coding change, check the output, and record latency and operating effort yourself. This profile describes the available paths; it does not assert a universal performance ranking."
       ],
       "strengths": [
@@ -186,14 +191,14 @@
         "The catalog mixes model types and services; text, vision, OCR, and audio support are not interchangeable.",
         "Open-weight availability and licenses vary by model; check requirements before self-hosting."
       ],
-      "accessNote": "Use the official model catalog for hosted access and the deployment guide for self-managed releases. Le Chat, API usage, and downloadable weights have distinct access conditions. The model overview checked on 2026-11-10 features Mistral Large 4 and describes it as an open-weight, general-purpose multimodal model. Model names can change, so confirm the current documentation before use.",
+      "accessNote": "Use the official model catalog for hosted access and the deployment guide for self-managed releases. Mistral Vibe, API usage, and downloadable weights have distinct access conditions. On the model pages checked on 2026-12-24, Mistral Large 4 is generally available (model ID mistral-large-4-0, alias mistral-large, version v 26.10): an open-weight multimodal instruct-and-reasoning MoE under the Mistral Ecosystem Open Weight License with 1050B total / 52B active parameters, support for 160+ languages, a 1M-token context window and prices of USD 0.7 per million input, USD 0.07 cached input and USD 2.1 output tokens. Mistral 5 Nano (mistral-5-nano, 95B total / 6.7B active parameters, pre-trained in the NVIDIA Nemotron Coalition with Mistral post-training, aimed at high-volume low-latency workloads) and Mistral 5 Flash (mistral-5-flash, 422B total / 24B active parameters, aimed at agents and coding) are listed in Public Preview since 2026-12-17, both with 1M context and 256K maximum output. Model names and preview status can change, so confirm the current documentation before use.",
       "selectionTip": "Shortlist Mistral when deployment flexibility matters, then choose the exact model and evaluate a concrete workflow rather than the vendor name alone."
     },
     "zh": {
       "tagline": "在托管平台与可自主部署版本之间选择",
       "description": "了解 Mistral AI 模型系列在助手、编程、信息提取和部署选择中的用途，并核对各型号的能力与许可证。",
       "overview": [
-        "Mistral AI 提供多个语言模型和相关服务，而不是一个可以覆盖所有用途的统一模型。其目录包含托管商业服务与开放权重版本，也有通用、编程和多模态方向。2026-11-10 再次核对的聊天补全文档列出分类、信息提取、摘要、问答和代码生成等应用。Le Chat 是面向用户的助手，API 则是自行构建应用的另一条路径；聊天助手中出现的某项功能，不应直接推断为每个模型或部署端点都具备的能力。",
+        "Mistral AI 提供的是一系列语言模型与相关服务，而不是单一可互换的模型。其目录同时包含有托管商业产品与开放权重版本，涵盖通用、编程与多模态方向。2026-12-24 核对的聊天补全文档介绍了分类、提取、摘要、问答和代码生成等任务。面向用户的助手品牌现名为 Mistral Vibe（原 Le Chat），产品形态涵盖网页与桌面端的 Vibe Work，以及 CLI、网页、Slack、桌面端和 VS Code 的 Vibe Code；通过 API 集成则是自行构建应用的另一种方式。助手端的一项功能不应被默认推定在所有模型或部署端点上都存在。",
         "如果希望从托管 API 原型进一步评估自主部署，Mistral 提供了可查阅的官方路径。部署指南介绍推理引擎，但仍需逐项匹配模型、许可证、硬件和软件版本。还要区分语言模型与目录中的专用 OCR、音频服务。第一次比较可以选择一项代表性的文档任务或代码修改，人工检查成果，并自行记录响应时间和运维投入。本介绍说明的是可选择的使用方式，并不意味着所有任务中存在同一个最优型号或性能排名。"
       ],
       "strengths": [
@@ -205,7 +210,7 @@
         "目录包含不同模型和服务，文本、视觉、OCR 与音频能力不能互相代替。",
         "是否提供权重及其许可证因型号而异，自部署前需确认运行要求。"
       ],
-      "accessNote": "托管访问见官方模型目录，自主管理版本见部署指南。Le Chat、API 和可下载权重分别有不同的访问条件。2026-11-10 核查的模型概览把 Mistral Large 4 标为精选模型，并说明它是开放权重的通用多模态模型；型号可能变化，使用前以当前文档为准。",
+      "accessNote": "托管访问请查阅官方模型目录，自行部署版本请参考部署指南。Mistral Vibe、API 调用与可下载权重具有不同的访问条件。2026-12-24 核对的模型页面显示，Mistral Large 4 已正式可用（模型 ID mistral-large-4-0，别名 mistral-large，版本 v 26.10）：采用 Mistral Ecosystem Open Weight License 的开放权重多模态指令与推理 MoE，总参数 1050B、激活参数 52B，支持 160 多种语言，上下文窗口 100 万 token，价格为每百万 token 输入 0.7 美元、缓存输入 0.07 美元、输出 2.1 美元。Mistral 5 Nano（mistral-5-nano，总参数 95B、激活参数 6.7B，与 NVIDIA Nemotron Coalition 联合预训练并由 Mistral 后训练，面向大批量、低延迟成本敏感场景）与 Mistral 5 Flash（mistral-5-flash，总参数 422B、激活参数 24B，面向智能体与编程场景）自 2026-12-17 起列为 Public Preview，均为 100 万上下文与 256K 最大输出。模型名称与预览状态可能变化，使用前请核对当前文档。",
       "selectionTip": "重视部署灵活性时，可以把 Mistral 列为候选；再围绕具体工作流测试具体型号。"
     },
     "es": {
@@ -213,7 +218,7 @@
       "seoTitle": "Plataforma alojada y versiones autogestionadas",
       "description": "Explora los modelos de Mistral AI para asistentes, código y extracción, con opciones de despliegue y condiciones propias de cada modelo.",
       "overview": [
-        "Mistral AI ofrece varios modelos de lenguaje y servicios relacionados, no un único modelo intercambiable. Su catálogo combina servicios comerciales alojados y versiones con pesos abiertos, con opciones generales, de programación y multimodales. La documentación de chat revisada de nuevo el 2026-11-10 describe clasificación, extracción, resumen, preguntas y respuestas y generación de código. Le Chat es el asistente para usuarios; la API permite crear una aplicación propia. Una función del asistente no demuestra que esté disponible en todos los modelos ni en cada forma de despliegue.",
+        "Mistral AI ofrece una gama de modelos de lenguaje y servicios relacionados, no un único modelo intercambiable. Su catálogo incluye ofertas comerciales alojadas y versiones de pesos abiertos, con opciones generales, de programación y multimodales. La documentación de chat-completions consultada el 2026-12-24 describe tareas como clasificación, extracción, resumen, preguntas y respuestas y generación de código. Mistral Vibe (antes Le Chat) es la marca actual del asistente para el usuario, con Vibe Work en web y escritorio y Vibe Code en CLI, web, Slack, escritorio y VS Code; integrar por API es una vía distinta para construir tu propia aplicación. No debe darse por hecho que una función del asistente existe en todos los modelos o endpoints de despliegue.",
         "Mistral merece una evaluación cuando buscas una ruta documentada entre un prototipo con API y una posible instalación propia. La guía oficial explica motores de inferencia, pero aún debes comprobar modelo, licencia, hardware y versión del software. Distingue los modelos de lenguaje de los servicios especializados de OCR o audio del catálogo. Empieza con una tarea documental o un cambio de código representativo, revisa la entrega y mide por tu cuenta la latencia y el esfuerzo operativo. Este perfil describe alternativas, sin afirmar una clasificación universal de rendimiento."
       ],
       "strengths": [
@@ -225,7 +230,7 @@
         "El catálogo combina modelos y servicios; texto, visión, OCR y audio no son equivalentes.",
         "Los pesos y las licencias dependen del modelo; verifica los requisitos antes de alojarlo."
       ],
-      "accessNote": "Consulta el catálogo para acceso alojado y la guía de despliegue para versiones propias. Le Chat, la API y los pesos descargables tienen condiciones diferentes. La descripción de modelos revisada el 2026-11-10 destaca Mistral Large 4 y lo describe como un modelo multimodal de propósito general con pesos abiertos. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlo.",
+      "accessNote": "Usa el catálogo oficial de modelos para el acceso alojado y la guía de despliegue para versiones autogestionadas. Mistral Vibe, el uso de la API y los pesos descargables tienen condiciones de acceso distintas. En las páginas de modelos consultadas el 2026-12-24, Mistral Large 4 está disponible de forma general (ID mistral-large-4-0, alias mistral-large, versión v 26.10): un MoE multimodal de pesos abiertos para instrucción y razonamiento bajo la Mistral Ecosystem Open Weight License, con 1050B de parámetros totales y 52B activos, más de 160 idiomas, contexto de 1 M de tokens y precios de 0,7 USD por millón de tokens de entrada, 0,07 USD de entrada en caché y 2,1 USD de salida. Mistral 5 Nano (mistral-5-nano, 95B totales / 6,7B activos, preentrenado en la NVIDIA Nemotron Coalition con posentrenamiento de Mistral y orientado a gran volumen y baja latencia) y Mistral 5 Flash (mistral-5-flash, 422B totales / 24B activos, orientado a agentes y programación) aparecen en Public Preview desde el 2026-12-17, ambos con 1 M de contexto y 256K de salida máxima. Los nombres y el estado de vista previa pueden cambiar; confirma la documentación vigente antes de usarlos.",
       "selectionTip": "Incluye Mistral si valoras la flexibilidad de despliegue y evalúa un modelo concreto con un flujo de trabajo real."
     }
   },
@@ -236,12 +241,13 @@
     "officialUrl": "https://grok.com/",
     "apiDocsUrl": "https://docs.x.ai/developers/models",
     "access": "hosted",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-24",
     "relatedTools": [],
     "sourceUrls": [
       "https://docs.x.ai/developers/models",
       "https://docs.x.ai/developers/tools/web-search",
-      "https://github.com/xai-org/grok-1"
+      "https://github.com/xai-org/grok-1",
+      "https://docs.x.ai/developers/pricing"
     ],
     "en": {
       "tagline": "Hosted reasoning and tool workflows with explicit search controls",
@@ -257,10 +263,10 @@
         "Use structured outputs and function tools where the model supports them"
       ],
       "limitations": [
-        "Real-time information requires the relevant search tools; model knowledge alone is not live data. The model page checked on 2026-11-10 lists Grok 4.7 for general tasks such as code and states a May 2026 knowledge cutoff. Model names and dates can change, so confirm the current page before use.",
+        "Real-time information requires the relevant search tools; model knowledge alone is not live data. The model page checked on 2026-12-24 lists Grok 4.7 for general tasks such as code, states a May 2026 knowledge cutoff and gives a 500k-token context window. Model names and dates can change, so confirm the current page before use.",
         "The Grok-1 open release does not establish download rights or equivalent capabilities for current API models."
       ],
-      "accessNote": "Use Grok’s app for the consumer experience or the developer console and API documentation for integrations. This profile classifies the current developer path as hosted; historical open releases are separate.",
+      "accessNote": "Use Grok's app for the consumer experience or the developer console and API documentation for integrations. This profile classifies the current developer path as hosted; historical open releases are separate. Checked on 2026-12-24, the developer docs (linked at docs.x.ai, which redirects to docs.grok.com when opened in a browser) map code and chat to Grok 4.7, images to Image 2.0, video to Video 1.5 and voice to Grok Voice, with grok-4.7 offering a 500k-token context window. For grok-4.7, token prices per million tokens are USD 2.00 input, USD 0.50 cached input and USD 6.00 output for prompts under 200k tokens, and USD 4.00 / USD 1.00 / USD 12.00 for prompts of 200k tokens or more. Model IDs and prices can change, so confirm the current pricing page before use.",
       "selectionTip": "Consider Grok for a hosted tool-assisted experiment, and record the model, search settings, sources, and review criteria alongside the prompt."
     },
     "zh": {
@@ -276,10 +282,10 @@
         "在支持的型号上使用结构化输出和函数工具"
       ],
       "limitations": [
-        "实时信息需要对应搜索工具，模型已有知识本身并不是实时数据。2026-11-10 核查的模型文档把 Grok 4.7 列为代码等通用任务的当前型号，并写明其知识截止日期为 2026 年 5 月；型号和日期可能变化，使用前以当前文档为准。",
+        "实时信息需要启用相应的搜索工具，仅凭模型知识不等于实时数据。2026-12-24 核对的模型页将 Grok 4.7 列用于编程等通用任务，标注知识截止时间为 2026 年 5 月，并给出 50 万 token 的上下文窗口。模型名称与日期可能变化，使用前请核对当前页面。",
         "Grok-1 开放发布不等于当前 API 型号也可下载或具备相同能力。"
       ],
-      "accessNote": "消费者体验请访问 Grok 应用，集成开发请使用开发者控制台和 API 文档。本介绍将当前开发者路径归为托管服务，历史开放发布另行区分。",
+      "accessNote": "面向普通用户可使用 Grok 应用，集成开发请使用开发者控制台与 API 文档；本条目将当前开发者路径归类为托管服务，历史开放权重版本单独看待。2026-12-24 核对时，开发者文档（链接写作 docs.x.ai，在浏览器中打开会跳转至 docs.grok.com）将编程与对话对应到 Grok 4.7、图像对应 Image 2.0、视频对应 Video 1.5、语音对应 Grok Voice，grok-4.7 上下文窗口为 50 万 token。grok-4.7 每百万 token 价格在提示词少于 20 万 token 时为输入 2.00 美元、缓存输入 0.50 美元、输出 6.00 美元；提示词达到 20 万 token 及以上时为 4.00 / 1.00 / 12.00 美元。模型 ID 与价格可能变化，使用前请核对当前价格页。",
       "selectionTip": "希望尝试托管工具工作流时可考虑 Grok，并将模型、搜索设置、资料来源和验收标准与提示词一并记录。"
     },
     "es": {
@@ -296,10 +302,10 @@
         "Usar salidas estructuradas y funciones en modelos compatibles"
       ],
       "limitations": [
-        "La información en tiempo real necesita herramientas de búsqueda; el conocimiento del modelo no es información en directo. La página de modelos revisada el 2026-11-10 indica Grok 4.7 para tareas generales como código y un límite de conocimiento de mayo de 2026. Los nombres y fechas pueden cambiar, así que confirma la página vigente antes de usarlo.",
+        "La información en tiempo real requiere las herramientas de búsqueda adecuadas; el conocimiento del modelo por sí solo no son datos en vivo. La página de modelos consultada el 2026-12-24 enumera Grok 4.7 para tareas generales como código, indica un corte de conocimiento en mayo de 2026 y da una ventana de contexto de 500k tokens. Los nombres y las fechas pueden cambiar, así que confirma la página vigente antes de usarlo.",
         "La publicación abierta de Grok-1 no demuestra derechos de descarga ni capacidades equivalentes de las API actuales."
       ],
-      "accessNote": "La aplicación ofrece la experiencia de usuario; la consola y documentación de API sirven para integrar. Aquí la ruta actual se clasifica como alojada y se distingue de publicaciones históricas.",
+      "accessNote": "Usa la app Grok para la experiencia de usuario y la consola de desarrollador junto con la documentación de la API para integraciones. Este perfil clasifica la vía actual de desarrollador como alojada; las versiones abiertas históricas son independientes. Según la revisión del 2026-12-24, la documentación para desarrolladores (enlazada como docs.x.ai, que redirige a docs.grok.com al abrirla en el navegador) asigna código y chat a Grok 4.7, imágenes a Image 2.0, video a Video 1.5 y voz a Grok Voice, con una ventana de contexto de grok-4.7 de 500k tokens. Para grok-4.7, el precio por millón de tokens es de 2,00 USD de entrada, 0,50 USD de entrada en caché y 6,00 USD de salida para indicaciones de menos de 200k tokens, y de 4,00 / 1,00 / 12,00 USD para indicaciones de 200k tokens o más. Los IDs y precios pueden cambiar; confirma la página de precios vigente antes de usarlo.",
       "selectionTip": "Evalúa Grok en una prueba alojada con herramientas y registra modelo, búsquedas, fuentes y criterios de revisión junto a la instrucción."
     }
   },
@@ -310,7 +316,7 @@
     "officialUrl": "https://www.kimi.com/",
     "apiDocsUrl": "https://platform.kimi.ai/docs/get-your-api-key",
     "access": "hybrid",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-24",
     "relatedTools": [
       "hugging-face"
     ],
@@ -318,7 +324,9 @@
       "https://platform.kimi.ai/docs/get-your-api-key",
       "https://platform.kimi.ai/docs/guide/use-kimi-api-to-complete-tool-calls",
       "https://github.com/MoonshotAI/Kimi-K3",
-      "https://github.com/MoonshotAI/Kimi-K3/blob/main/LICENSE"
+      "https://github.com/MoonshotAI/Kimi-K3/blob/main/LICENSE",
+      "https://platform.kimi.ai/docs/models",
+      "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
     ],
     "en": {
       "tagline": "Models for coding, analysis, and tool-driven tasks",
@@ -336,7 +344,7 @@
         "API formats, input types, and tool support depend on the selected model and runtime.",
         "A downloadable release has its own license and hardware requirements; the Kimi app does not grant equivalent API access."
       ],
-      "accessNote": "Use the Kimi application for its built-in experience, the developer platform for API access, and official model repositories for particular downloadable releases. These routes have distinct requirements. The quick start checked on 2026-11-10 recommends starting with Kimi K3.1 Pro and choosing the high-speed variant when faster output is needed. Model names can change, so confirm the current documentation before use.",
+      "accessNote": "Use the Kimi application for its built-in experience, the developer platform for API access, and official model repositories for particular downloadable releases. These routes have distinct requirements. The model list and quickstart checked on 2026-12-24 still recommend starting with Kimi K3.1 Pro (kimi-k3.1-pro, native vision and 1M context, with reasoning_effort low/high/max defaulting to max across Chat Completions, Responses and Messages APIs) and its high-speed variant (about 2–3x faster output), alongside the open-weight kimi-k3 (2.8 trillion parameters, 1M context). The page notes that kimi-k2.7-code, kimi-k2.7-code-highspeed and kimi-k2.6 are closed to accounts registered after 2026-11-01 (accounts registered before then keep access) and are expected to be deprecated in late December 2026, while kimi-k2.5 and some older models are marked Deprecated. New Kimi K3.2 Flash (kimi-k3.2-flash) is a 1M-context model with native image and video input positioned to complement rather than replace K3.1 Pro for high-volume parallel sub-agent work, priced uniformly across 1M at USD 0.30 input, USD 1.20 output and USD 0.006 cached input per million tokens — but it is not yet available on the Kimi API Platform and requires contacting sales for access. Model names and availability can change, so confirm the current documentation before use.",
       "selectionTip": "Consider Kimi for coding or multi-step tool experiments and verify tool execution and output quality before expanding the scope."
     },
     "zh": {
@@ -355,7 +363,7 @@
         "调用格式、输入类型和工具支持取决于具体型号与运行环境。",
         "可下载版本有自己的许可证与硬件要求，应用账户不等于相同的 API 访问权限。"
       ],
-      "accessNote": "内置产品体验使用 Kimi 应用，API 访问使用开发者平台，指定可下载版本查看官方模型仓库；这些路径各有要求。2026-11-10 核查的快速入门建议从 Kimi K3.1 Pro 开始，需要更快输出时选择高速版；型号可能变化，使用前以当前文档为准。",
+      "accessNote": "Kimi 应用用于内置产品体验，开发者平台用于 API 接入，官方模型仓库对应特定可下载权重版本，三者的准入条件各不相同。2026-12-24 核对的模型列表与快速上手页仍推荐从 Kimi K3.1 Pro（kimi-k3.1-pro，原生视觉、100 万上下文，reasoning_effort 提供 low/high/max 且默认 max，支持 Chat Completions、Responses 与 Messages API）及其高速版（输出速度约快 2–3 倍）起步，另有开放权重的 kimi-k3（2.8 万亿参数、100 万上下文）。该页注明 kimi-k2.7-code、kimi-k2.7-code-highspeed 与 kimi-k2.6 已不再向 2026-11-01 之后注册的账号开放（此前注册的账号可继续使用），预计于 2026 年 12 月下旬弃用；kimi-k2.5 与部分旧型号标为 Deprecated。新发布的 Kimi K3.2 Flash（kimi-k3.2-flash）支持 100 万上下文与原生图像、视频输入，定位是补充而非替代 K3.1 Pro（面向大批量执行与并行子智能体），全 100 万上下文统一按量计费为每百万 token 输入 0.30 美元、输出 1.20 美元、缓存输入 0.006 美元——但它尚未在 Kimi API Platform 开放，需要联系销售开通。模型名称与可用状态可能变化，使用前请核对当前文档。",
       "selectionTip": "编程或多步骤工具实验可将 Kimi 列为候选，扩大任务范围前先验证工具执行和成果质量。"
     },
     "es": {
@@ -375,7 +383,7 @@
         "Los formatos de API, entradas y herramientas dependen del modelo y del entorno.",
         "Cada versión descargable tiene licencia y requisitos propios; la aplicación no concede un acceso equivalente a la API."
       ],
-      "accessNote": "Usa la aplicación para su experiencia integrada, la plataforma para API y los repositorios oficiales para versiones descargables concretas. Sus requisitos son distintos. La guía rápida revisada el 2026-11-10 recomienda empezar con Kimi K3.1 Pro y elegir la variante de alta velocidad cuando se necesite una salida más rápida. Los nombres pueden cambiar, así que confirma la documentación vigente antes de usarlo.",
+      "accessNote": "Usa la aplicación Kimi para su experiencia integrada, la plataforma de desarrolladores para el acceso por API y los repositorios oficiales para descargas concretas de pesos; cada vía tiene requisitos distintos. La lista de modelos y la guía rápida consultadas el 2026-12-24 siguen recomendando empezar con Kimi K3.1 Pro (kimi-k3.1-pro, visión nativa y contexto de 1 M, con reasoning_effort low/high/max y max por defecto en las APIs Chat Completions, Responses y Messages) y su variante de alta velocidad (salida unas 2–3 veces más rápida), junto al kimi-k3 de pesos abiertos (2,8 billones de parámetros, 1 M de contexto). La página indica que kimi-k2.7-code, kimi-k2.7-code-highspeed y kimi-k2.6 ya no están abiertos a cuentas registradas después del 2026-11-01 (las registradas antes conservan acceso) y se espera su deprecación a finales de diciembre de 2026, mientras que kimi-k2.5 y algunos modelos antiguos aparecen como Deprecated. El nuevo Kimi K3.2 Flash (kimi-k3.2-flash) ofrece contexto de 1 M y entrada nativa de imagen y video, complementando en lugar de reemplazar a K3.1 Pro para lotes grandes y subagentes en paralelo, con precio único en todo el contexto de 1 M de 0,30 USD de entrada, 1,20 USD de salida y 0,006 USD de entrada en caché por millón de tokens; sin embargo, todavía no está disponible en Kimi API Platform y exige contactar con ventas para obtener acceso. Los nombres y la disponibilidad pueden cambiar; confirma la documentación vigente antes de usarlos.",
       "selectionTip": "Incluye Kimi en pruebas de código o procesos con herramientas y comprueba ejecución y calidad antes de ampliar su alcance."
     }
   },
@@ -386,7 +394,7 @@
     "officialUrl": "https://z.ai/",
     "apiDocsUrl": "https://docs.z.ai/guides/overview/quick-start",
     "access": "hybrid",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-24",
     "relatedTools": [
       "hugging-face"
     ],
@@ -394,7 +402,8 @@
       "https://docs.z.ai/guides/overview/quick-start",
       "https://docs.z.ai/guides/llm/glm-5",
       "https://github.com/zai-org/GLM-5",
-      "https://github.com/zai-org/GLM-5/blob/main/LICENSE"
+      "https://github.com/zai-org/GLM-5/blob/main/LICENSE",
+      "https://docs.z.ai/guides/llm/glm-5.4"
     ],
     "en": {
       "tagline": "A model family oriented toward reasoning, coding, and agents",
@@ -413,7 +422,7 @@
         "Thinking controls, visual input, and endpoint support are model-specific.",
         "Standard API and coding-plan access differ; verify the exact release’s license and requirements for self-deployment."
       ],
-      "accessNote": "Z.ai documents hosted API and coding integration paths. Selected GLM releases also publish weights; the license and serving requirements must be checked for the exact artifact. On 2026-11-10, z.ai redirected to the chat.z.ai chat entry; API instructions remain on docs.z.ai. The quick start checked on 2026-11-10 labels GLM-5.3 as the latest flagship and GLM-5.3-Flash as a multimodal coding model. Model names and prices can change, so confirm the current documentation before use.",
+      "accessNote": "Z.ai documents hosted API and coding integration paths. Selected GLM releases also publish weights; the license and serving requirements must be checked for the exact artifact. The model pages checked on 2026-12-24 place GLM-5.4 (glm-5.4) as the flagship: the first model on a Loop Transformer architecture that reuses GLM-5's 28 base layers across two iterations without adding parameter count (Z.ai says it can match 2T–3T parameter models on intelligence while reducing 1M-context deployment cost through KV-cache and sparse-attention optimizations), described for Generalized Coding with Video, Image, Text and File input and Text output, a 1M-token context window and 128K maximum output. The guide recommends temperature 1, top_p 0.95 and reasoning_effort max (thinking.type supports enabled only, with clear_thinking: false advised), and makes it available to all GLM Coding Plan users at 1.5x the quota of GLM-5.3; GLM-5.3-Flash remains listed as a visual-coding model. Model names and quotas can change, so confirm the current documentation before use.",
       "selectionTip": "Consider GLM for a controlled reasoning or coding evaluation and keep the endpoint, model ID, tools, and tests in the evaluation record."
     },
     "zh": {
@@ -432,7 +441,7 @@
         "思考设置、视觉输入和端点支持取决于具体型号。",
         "标准 API 与编程套餐权限不同，自部署需核对实际版本的许可证和运行要求。"
       ],
-      "accessNote": "Z.ai 文档介绍托管 API 和编程集成路径，部分 GLM 版本也发布权重；具体文件的许可证与推理要求应逐一核实。2026-11-10 核查时，z.ai 会跳转到 chat.z.ai 聊天入口；API 说明仍以 docs.z.ai 为准。2026-11-10 核查的快速入门把 GLM-5.3 标为最新旗舰，并把 GLM-5.3-Flash 标为多模态编程型号；型号和价格可能变化，使用前以当前文档为准。",
+      "accessNote": "Z.ai 提供托管 API 与编程套餐集成两条路径；部分 GLM 版本也开放权重，具体许可与部署要求须按对应版本核对。2026-12-24 核对的模型页将 GLM-5.4（glm-5.4）列为旗舰：它是首个采用 Loop Transformer 架构的模型，跨两轮迭代复用 GLM-5 的 28 层基座而不增加参数量（官方称智能可对标 2T–3T 参数模型，并通过 KV cache 与稀疏注意力优化降低 100 万上下文部署成本），面向 Generalized Coding，输入支持 Video、Image、Text、File，输出为 Text，上下文窗口 100 万 token、最大输出 128K。指南推荐参数为 temperature 1、top_p 0.95、reasoning_effort max（thinking.type 仅支持 enabled，建议设 clear_thinking: false），并面向全部 GLM Coding Plan 用户开放（配额为 GLM-5.3 的 1.5 倍）；GLM-5.3-Flash 仍列为视觉编程向型号。模型名称与配额可能变化，使用前请核对当前文档。",
       "selectionTip": "可以用 GLM 开展受控的推理或编程评估，并记录端点、模型 ID、启用工具与测试结果。"
     },
     "es": {
@@ -452,7 +461,7 @@
         "El razonamiento, la visión y los endpoints compatibles dependen del modelo.",
         "La API estándar y el plan de programación tienen accesos diferentes; verifica licencia y requisitos del archivo descargado."
       ],
-      "accessNote": "Z.ai documenta rutas de API alojada e integración de código. Algunas versiones publican pesos; revisa la licencia y los requisitos del archivo concreto. El 2026-11-10, z.ai redirigía a la entrada de chat chat.z.ai; las instrucciones de API siguen en docs.z.ai. La guía rápida revisada el 2026-11-10 marca GLM-5.3 como el modelo insignia más reciente y GLM-5.3-Flash como modelo de programación multimodal. Los nombres y precios pueden cambiar, así que confirma la documentación vigente antes de usarlos.",
+      "accessNote": "Z.ai documenta tanto la API alojada como las vías de integración en planes de programación; algunas versiones de GLM también publican pesos, por lo que la licencia y los requisitos de servicio deben comprobarse para cada artefacto concreto. Las páginas de modelos consultadas el 2026-12-24 sitúan a GLM-5.4 (glm-5.4) como insignia: el primer modelo con arquitectura Loop Transformer, que reutiliza las 28 capas base de GLM-5 a lo largo de dos iteraciones sin añadir parámetros (Z.ai afirma que su inteligencia puede rivalizar con modelos de 2T–3T y que reduce el coste de despliegue a 1 M mediante optimizaciones de caché KV y atención dispersa). Está orientado a Generalized Coding, con entrada de Video, Image, Text y File y salida Text, contexto de 1 M de tokens y salida máxima de 128K. La guía recomienda temperature 1, top_p 0.95 y reasoning_effort max (thinking.type solo admite enabled, aconsejando clear_thinking: false), y está abierto a todos los usuarios de GLM Coding Plan con 1,5 veces la cuota de GLM-5.3; GLM-5.3-Flash sigue listado como modelo orientado a programación visual. Los nombres y cuotas pueden cambiar; confirma la documentación vigente antes de usarlos.",
       "selectionTip": "Evalúa GLM en una tarea controlada de razonamiento o código y registra endpoint, modelo, herramientas y pruebas."
     }
   }

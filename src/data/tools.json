@@ -225,39 +225,39 @@
     "mark": "Ol",
     "color": "#79746d",
     "sourceUrl": "https://ollama.com/",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-24",
     "en": {
-      "tagline": "A practical entry into running open models",
-      "seoDescription": "Explore Ollama for running supported open models locally. Choose a model for your hardware and check the data flow of connected tools.",
-      "description": "Ollama provides tools for working with open models, including running supported models locally. It is useful when exploring a model-backed prototype or learning how inference fits into an application. Choose a model that matches your hardware and task, then evaluate it on your own examples. Local operation still requires careful configuration of any connected services or external tools.",
+      "tagline": "Open models, local or in the cloud",
+      "seoDescription": "Explore Ollama for local and cloud open models, Ollama for Coding and Security agents, and verified Pay as you go, Pro, Max, Team and Enterprise plans.",
+      "description": "Ollama, reviewed on its official pages on 2026-12-24, helps you build with open models locally or in the cloud. Alongside local model running, the site now highlights coding and security agent workflows, personal assistants and office document tasks, with separate pay-as-you-go cloud usage and subscription plans.",
       "useCases": [
-        "Try an open model locally",
-        "Explore an AI application prototype",
-        "Compare outputs on your own examples"
+        "Run open models locally for private assistant and document tasks",
+        "Use coding or security workflows such as PR review and bug triage",
+        "Compare local execution with Ollama cloud plans on your own examples"
       ],
-      "caveat": "Hardware requirements and model licenses vary. Cloud models and external connections have separate data boundaries."
+      "caveat": "Hardware needs and model licenses vary by model, and cloud models or connected external tools have different data boundaries from local-only runs. Pricing page checked the same day lists Pay as you go at USD 0 subscription fee (cloud models billed per token, local models without subscription, 3 concurrent requests, no service fee), Pro at USD 20 monthly or USD 16.67 monthly billed USD 200 yearly (USD 60 monthly usage credits, larger pro models), Max at USD 100 monthly (USD 300 monthly credits, early model access, 10 concurrent requests), Team at USD 500 monthly (unlimited users, USD 1,000 shared monthly credits, priority support, with shared projects, skills and instructions still marked coming soon), and custom Enterprise (access controls, per-user or API-key budgets, SSO, reserved capacity, dedicated Slack). Official site use cases also name summarizing PDFs and reports, reviewing contracts and financial records, extracting CRM or invoice fields, and security tasks like vulnerability remediation, penetration testing and phishing triage; this is a source review, not a benchmark."
     },
     "zh": {
-      "tagline": "从运行开放模型开始探索",
-      "seoDescription": "了解 Ollama 如何在本地运行受支持的开放模型；选择适合硬件的模型，并检查外部工具的数据流。",
-      "description": "Ollama 提供使用开放模型的工具，包括在本地运行受支持模型。适合学习模型推理如何接入应用，或探索基于模型的原型。先根据硬件和任务选择模型，再使用自己的样例评估结果。即使采用本地运行，也应逐项检查所连接的外部服务与工具的数据边界。",
+      "tagline": "本地与云端运行开放模型",
+      "seoDescription": "了解 Ollama 的本地与云端开放模型运行方式、面向编程与安全场景的 Agent 用途，以及核对过的按量付费、Pro、Max、Team 与 Enterprise 套餐。",
+      "description": "2026-12-24 核对官网时，Ollama 的定位是在本地或云端使用开放模型进行构建。除本地运行模型外，官网现重点展示编程与安全智能体、个人助手及办公文档处理场景，并提供云端按量付费与订阅套餐。",
       "useCases": [
-        "在本地尝试开放模型",
-        "探索 AI 应用原型",
-        "用自己的样例比较输出"
+        "在本地运行开放模型处理私密助理与文档任务",
+        "用于代码或安全流程，例如 PR 审查与缺陷分诊",
+        "用自己的样例比较本地执行与 Ollama 云套餐"
       ],
-      "caveat": "硬件要求与模型许可各不相同，云模型及外部连接具有独立的数据边界。"
+      "caveat": "硬件要求与模型许可因模型而异，云模型或外部连接工具的数据边界也不同于纯本地运行。同日核对的价格页列出：Pay as you go 月费为 0 美元（云模型按 token 计费、本地模型无需订阅、3 个并发请求、无服务费）；Pro 每月 20 美元或按年付每月 16.67 美元（年付合计 200 美元，含每月 60 美元用量额度及更大 pro 模型）；Max 每月 100 美元（每月 300 美元额度、优先体验新模型、10 个并发请求）；Team 每月 500 美元（不限人数、每月 1,000 美元共享额度、优先支持，共享项目、技能与说明仍标注 coming soon 即将推出）；Enterprise 为定制报价（访问控制、按用户或 API key 预算、SSO、预留容量与专属 Slack 支持）。官网场景还提到总结 PDF 与报告、审阅合同与财务记录、提取 CRM 或发票字段，以及漏洞修复、渗透测试和钓鱼告警分类等安全任务；以上是来源审阅，不是实测跑分。"
     },
     "es": {
-      "tagline": "Un acceso práctico a los modelos abiertos",
-      "seoDescription": "Descubre Ollama para ejecutar modelos abiertos compatibles en local. Elige según tu equipo y revisa los servicios conectados.",
-      "description": "Ollama ofrece herramientas para trabajar con modelos abiertos, incluida la ejecución local de modelos compatibles. Resulta útil para explorar prototipos o aprender cómo integrar la inferencia en una aplicación. Elige un modelo adecuado para tu equipo y tarea, y evalúalo con ejemplos propios. La ejecución local también exige revisar los servicios conectados y las herramientas externas.",
+      "tagline": "Modelos abiertos en local o en la nube",
+      "seoDescription": "Descubre Ollama para modelos abiertos en local y nube, flujos de programación y seguridad, y los planes Pay as you go, Pro, Max, Team y Enterprise verificados.",
+      "description": "Ollama, revisado en su web oficial el 2026-12-24, permite crear con modelos abiertos en local o en la nube. Además de la ejecución local, la web destaca flujos de programación y seguridad, asistentes personales y tareas de documentos, con uso en la nube por consumo y planes de suscripción.",
       "useCases": [
-        "Probar un modelo abierto en local",
-        "Explorar un prototipo de aplicación",
-        "Comparar resultados con ejemplos propios"
+        "Ejecutar modelos abiertos en local para tareas personales y documentales",
+        "Usar flujos de programación o seguridad como revisión de PR y triaje de errores",
+        "Comparar ejecución local con planes de nube de Ollama en ejemplos propios"
       ],
-      "caveat": "Los requisitos de hardware y las licencias varían. Los modelos en la nube y conexiones externas tienen límites de datos distintos."
+      "caveat": "Los requisitos de hardware y las licencias varían según el modelo, y los modelos en la nube o las herramientas externas conectadas tienen límites de datos distintos de la ejecución puramente local. La página de precios consultada ese día indica Pay as you go a 0 USD de suscripción (modelos en la nube por token, modelos locales sin suscripción, 3 peticiones concurrentes y sin tasa de servicio), Pro a 20 USD al mes o 16,67 USD al mes facturados 200 USD al año (60 USD mensuales en créditos de uso y modelos pro mayores), Max a 100 USD al mes (300 USD mensuales en créditos, acceso anticipado a modelos y 10 peticiones concurrentes), Team a 500 USD al mes (usuarios ilimitados, 1.000 USD mensuales compartidos y soporte prioritario, con proyectos, habilidades e instrucciones compartidos aún como coming soon) y Enterprise a precio personalizado (controles de acceso, presupuestos por usuario o clave API, SSO, capacidad reservada y Slack dedicado). Los casos de uso citan también resumir PDF e informes, revisar contratos y registros financieros, extraer campos de CRM o facturas, y tareas de seguridad como remediación de vulnerabilidades, pruebas de penetración y clasificación de phishing; es una revisión de fuentes, no una prueba comparativa."
     },
     "license": {
       "name": "MIT",
@@ -272,12 +272,12 @@
     "mark": "LA",
     "color": "#2f6f73",
     "sourceUrl": "https://localai.io/",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-24",
     "en": {
       "tagline": "Run different AI workloads through one local runtime",
       "seoTitle": "Run AI workloads on your own machine",
       "seoDescription": "Explore LocalAI, an MIT-licensed runtime for local text, vision, voice, and image workloads. Check hardware, models, and data flow.",
-      "description": "LocalAI is an open-source runtime for running language, vision, voice, image, and other model workloads on hardware you control. Its official site describes an OpenAI-compatible API, with additional compatible interfaces, so an existing client can point at a local endpoint. Start with one supported model and a small repeatable request. Local execution changes where inference runs, but downloaded models, connected tools, and any enabled remote features still need their own review.",
+      "description": "LocalAI is an MIT-licensed open-source runtime for running language, vision, voice, image, and other model workloads on hardware you control. Its official site describes an OpenAI-compatible API, with additional compatible interfaces, so an existing client can point at a local endpoint. Start with one supported model and a small repeatable request. Local execution changes where inference runs, but downloaded models, connected tools, and any enabled remote features still need their own review.",
       "useCases": [
         "Run a supported model on your own hardware",
         "Point an existing API client at a local endpoint",
@@ -289,7 +289,7 @@
       "tagline": "用一个本地运行时承载多种 AI 工作",
       "seoTitle": "在自己的机器上运行 AI 工作",
       "seoDescription": "了解采用 MIT 许可的 LocalAI：在本地运行文本、视觉、语音和图像等工作负载，并核对硬件、模型与数据流。",
-      "description": "LocalAI 是开源运行时，可在你控制的硬件上运行语言、视觉、语音、图像等模型工作负载。官网介绍它提供兼容 OpenAI 的 API，并支持其他兼容接口，因此现有客户端可以改指向本地端点。建议先选择一个受支持的模型和一项可重复的小请求。本地执行改变的是推理位置；下载的模型、连接的工具以及启用的远程功能，仍需分别检查许可和数据边界。",
+      "description": "LocalAI 是采用 MIT 许可的开源运行时，可在你控制的硬件上运行语言、视觉、语音、图像等模型工作负载。官网介绍它提供兼容 OpenAI 的 API，并支持其他兼容接口，因此现有客户端可以改指向本地端点。建议先选择一个受支持的模型和一项可重复的小请求。本地执行改变的是推理位置；下载的模型、连接的工具以及启用的远程功能，仍需分别检查许可和数据边界。",
       "useCases": [
         "在自有硬件上运行受支持的模型",
         "把现有 API 客户端指向本地端点",
@@ -301,7 +301,7 @@
       "tagline": "Ejecuta distintas cargas de IA en un entorno local",
       "seoTitle": "Ejecuta cargas de IA en tu equipo",
       "seoDescription": "Descubre LocalAI, un entorno con licencia MIT para texto, visión, voz e imágenes en local. Revisa hardware, modelos y datos.",
-      "description": "LocalAI es un entorno de ejecución de código abierto para modelos de lenguaje, visión, voz, imagen y otras cargas en hardware que controlas. Su sitio oficial describe una API compatible con OpenAI y otras interfaces compatibles, de modo que un cliente existente puede apuntar a un endpoint local. Empieza con un modelo compatible y una petición pequeña y repetible. La ejecución local cambia dónde ocurre la inferencia, pero los modelos descargados, las herramientas conectadas y las funciones remotas activadas requieren su propia revisión.",
+      "description": "LocalAI es un entorno de ejecución de código abierto bajo licencia MIT para modelos de lenguaje, visión, voz, imagen y otras cargas en hardware que controlas. Su sitio oficial describe una API compatible con OpenAI y otras interfaces compatibles, de modo que un cliente existente puede apuntar a un endpoint local. Empieza con un modelo compatible y una petición pequeña y repetible. La ejecución local cambia dónde ocurre la inferencia, pero los modelos descargados, las herramientas conectadas y las funciones remotas activadas requieren su propia revisión.",
       "useCases": [
         "Ejecutar un modelo compatible en tu hardware",
         "Apuntar un cliente API a un endpoint local",
@@ -370,12 +370,12 @@
     "mark": "Fi",
     "color": "#c76667",
     "sourceUrl": "https://firefly.adobe.com/",
-    "reviewed": "2026-11-11",
+    "reviewed": "2026-12-24",
     "en": {
       "tagline": "Generate images, video, audio, and more",
       "seoTitle": "Explore generative ideas visually",
       "seoDescription": "Explore Adobe Firefly for generating images, video, audio, and more with multiple AI models. Confirm the current terms before publishing.",
-      "description": "Adobe Firefly is a generative media app. Its official app page, reviewed again on 2026-11-11, says it can generate images, video, audio, and more with more than 30 AI models in one place. Use it to explore a project's visual direction, build a mood board, or try variations before committing to production. Inspect generated assets and confirm the current terms before publishing. The page also lists text-to-vector and generative recolor features; which models belong to Adobe or to partners is not stated there.",
+      "description": "Adobe Firefly is a generative media app. Its official app page, reviewed again on 2026-12-24, displays the line “Generate images, video, audio and more with 30+ AI models, all in one place.” Use it to explore a project's visual direction, build a mood board, or try variations before committing to production. Inspect generated assets and confirm the current terms before publishing. Unlike an earlier check on 2026-11-11, today's visible static page text did not show the text-to-vector or generative recolor lines, so this profile no longer repeats them as verified on this page; which models belong to Adobe or to partners is also not stated in that hero line.",
       "useCases": [
         "Explore a visual direction",
         "Generate and refine images, video, or audio",
@@ -386,7 +386,7 @@
     "zh": {
       "tagline": "生成图像、视频、音频等内容",
       "seoDescription": "了解 Adobe Firefly：用多种 AI 模型生成图像、视频、音频等内容；发布前确认当前使用条款。",
-      "description": "Adobe Firefly 是生成式媒体应用。2026-11-11 再次复查的官方应用页称，它可以在同一处使用 30 多种 AI 模型生成图像、视频、音频等内容。可以用它探索项目的视觉方向、整理情绪板，或在正式制作前尝试不同方案。使用生成素材前，应检查异常细节并确认当前条款。该页面同时列出了文字转矢量（Text to Vector）与生成式重上色（Generative Recolor）功能；但哪些模型属于 Adobe、哪些来自合作方，页面并未说明。",
+      "description": "Adobe Firefly 是生成式媒体应用。2026-12-24 再次复查的官方应用页展示文案为“Generate images, video, audio and more with 30+ AI models, all in one place.”（在同一处用 30 多种 AI 模型生成图像、视频、音频等内容）。可以用它探索项目的视觉方向、整理情绪板，或在正式制作前尝试不同方案。使用生成素材前，应检查细节并确认当前使用条款。与 2026-11-11 的上次核对相比，今日静态可见正文未再出现文字转矢量或生成式重上色两句原文，因此本条不再把这两项作为本页已核实内容陈述；这一主标语也未说明哪些模型来自 Adobe、哪些来自合作伙伴。",
       "useCases": [
         "探索视觉方向",
         "生成并调整图像、视频或音频",
@@ -398,7 +398,7 @@
       "tagline": "Genera imágenes, vídeo, audio y más",
       "seoTitle": "Explora ideas generativas visuales",
       "seoDescription": "Descubre Adobe Firefly para generar imágenes, vídeo, audio y más con varios modelos de IA. Confirma las condiciones antes de publicar.",
-      "description": "Adobe Firefly es una aplicación de medios generativos. Su página oficial, revisada de nuevo el 2026-11-11, indica que puede generar imágenes, vídeo, audio y más con más de 30 modelos de IA en un mismo lugar. Úsala para explorar una dirección visual, preparar un tablero de inspiración o probar variantes antes de producir la pieza. Revisa los detalles y confirma las condiciones vigentes antes de publicar. La página también menciona funciones de texto a vector y recolor generativo; no indica qué modelos son de Adobe y cuáles de socios.",
+      "description": "Adobe Firefly es una aplicación de medios generativos. Su página oficial, revisada de nuevo el 2026-12-24, muestra el texto «Generate images, video, audio and more with 30+ AI models, all in one place.» (generar imágenes, vídeo, audio y más con más de 30 modelos de IA en un mismo lugar). Úsala para explorar una dirección visual, preparar un tablero de inspiración o probar variantes antes de producir la pieza. Revisa los resultados y confirma las condiciones vigentes antes de publicar. A diferencia de la revisión del 2026-11-11, el texto estático visible de hoy no mostraba las frases de texto a vector ni de recolor generativo, por lo que este perfil ya no las repite como verificadas en esta página; esa frase principal tampoco indica qué modelos son de Adobe y cuáles de socios.",
       "useCases": [
         "Explorar una dirección visual",
         "Generar y ajustar imagen, vídeo o audio",
@@ -508,12 +508,12 @@
     "mark": "N",
     "color": "#506ea5",
     "sourceUrl": "https://support.google.com/notebooklm/?hl=en",
-    "reviewed": "2026-11-13",
+    "reviewed": "2026-12-24",
     "en": {
       "tagline": "Ask focused questions of a set of sources",
       "seoTitle": "Focused Q&A on your own sources",
       "seoDescription": "Explore Gemini Notebook, formerly NotebookLM, for asking questions about selected sources. Check cited passages in context.",
-      "description": "Google’s source-based notebook tool, reached through the former NotebookLM entry point, helps organize and question selected material. Add supported documents or links, choose relevant sources, and ask about a specific topic. This is useful for studying a small reading collection or comparing documents. Check the cited passages in context before carrying a summary or conclusion into your own work.",
+      "description": "Google’s source-based notebook tool, reached through the former NotebookLM entry point, helps organize and question selected material. Add supported documents or links, choose relevant sources, and ask about a specific topic. This is useful for studying a small reading collection or comparing documents. Check the cited passages in context before carrying a summary or conclusion into your own work. The official help-center page checked on 2026-12-24 carries the page title “Gemini Notebook Help” and uses Gemini Notebook as the product name.",
       "useCases": [
         "Study a collection of documents",
         "Ask questions about selected sources",
@@ -524,7 +524,7 @@
     "zh": {
       "tagline": "围绕一组资料提出具体问题",
       "seoDescription": "了解 Google Gemini Notebook（原 NotebookLM）：围绕选定资料提问，并在使用摘要前核对引用的上下文。",
-      "description": "Google 的资料型笔记工具可通过原 NotebookLM 入口访问，用于组织资料并围绕选定内容提问。加入受支持的文档或链接，选择相关来源，再针对具体主题询问。它适合学习一组阅读材料或比较多份文档。把摘要与结论用于自己的工作前，应回到引用段落检查完整上下文。",
+      "description": "Google 的资料型笔记工具可通过原 NotebookLM 入口访问，用于组织资料并围绕选定内容提问。加入受支持的文档或链接，选择相关来源，再针对具体主题询问。它适合学习一组阅读材料或比较多份文档。把摘要与结论用于自己的工作前，应回到引用段落检查完整上下文。 2026-12-24 核对的官方帮助中心页面标题已为“Gemini Notebook Help”，正文使用 Gemini Notebook 作为产品名称。",
       "useCases": [
         "学习一组文档",
         "针对选定资料提问",
@@ -536,7 +536,7 @@
       "tagline": "Haz preguntas concretas sobre una colección de fuentes",
       "seoTitle": "Pregunta a tus propias fuentes",
       "seoDescription": "Descubre Gemini Notebook, antes NotebookLM, para preguntar sobre fuentes seleccionadas. Revisa las citas en su contexto.",
-      "description": "La herramienta de cuadernos de Google, accesible desde la antigua entrada de NotebookLM, permite organizar y consultar material seleccionado. Añade documentos o enlaces compatibles, elige las fuentes relevantes y pregunta por un tema específico. Sirve para estudiar una colección de lecturas o comparar documentos. Revisa los pasajes citados en su contexto antes de incorporar una conclusión a tu trabajo.",
+      "description": "La herramienta de cuadernos de Google, accesible desde la antigua entrada de NotebookLM, permite organizar y consultar material seleccionado. Añade documentos o enlaces compatibles, elige las fuentes relevantes y pregunta por un tema específico. Sirve para estudiar una colección de lecturas o comparar documentos. Revisa los pasajes citados en su contexto antes de incorporar una conclusión a tu trabajo. La página de ayuda oficial consultada el 2026-12-24 lleva el título «Gemini Notebook Help» y usa Gemini Notebook como nombre del producto.",
       "useCases": [
         "Estudiar una colección de documentos",
         "Consultar fuentes seleccionadas",
@@ -598,39 +598,39 @@
     "mark": "Or",
     "color": "#5b57d6",
     "sourceUrl": "https://github.com/Orkas-AI/Orkas",
-    "reviewed": "2026-11-10",
+    "reviewed": "2026-12-24",
     "en": {
-      "tagline": "Coordinate local AI work into reviewable deliverables",
-      "seoDescription": "Explore Orkas, an open-source local-first desktop workspace where a Commander coordinates specialist agents and returns work for review.",
-      "description": "Orkas is an open-source, local-first desktop workspace reviewed on 2026-11-10. Its README says a Commander can coordinate specialist agents and return videos, web pages, reports, and presentations for review. Official downloads are listed for macOS and Windows. The core app is described as free, while built-in model credits, selected managed models, and optional services can have separate costs. Project files stay local by default, but requests still go to the model service you choose. This is a source review, not a hands-on test.",
+      "tagline": "Local multi-agent desktop workspace",
+      "seoDescription": "Explore Orkas, an MIT-licensed local-first desktop app where a Commander splits goals into to-dos and coordinates 16 built-in specialist agents.",
+      "description": "Orkas is an MIT-licensed, local-first multi-agent desktop app for macOS and Windows, checked on its GitHub README on 2026-12-24. A Commander agent breaks a goal into to-dos and coordinates built-in or external agents to produce reviewable documents, slides, media, websites and code, with project files kept on your device by default.",
       "useCases": [
-        "Draft a report from project materials",
-        "Prepare slides or a web page for review",
-        "Coordinate specialist agents in one project"
+        "Break a goal into to-dos and coordinate specialist agents",
+        "Produce reviewable media, research, slide deck, website or Office files",
+        "Run recurring or auto-advanced project work on your own desktop"
       ],
-      "caveat": "Check current credits, provider costs, platform builds, and permissions. Do not treat generated deliverables as verified."
+      "caveat": "Built-in credits and model providers can have separate costs, and prompts and files sent to a chosen model provider leave your machine. Multi-person shared threads are described for packaged builds, and generated deliverables still require human review. Capabilities above are quoted from the README, not tested by this site. The README lists a marketplace of 30-plus agents or agents you describe yourself, Projects (goal, rules, memory and files), Auto-advance to the next to-do, scheduled automations (hourly, daily, weekly or monthly) and multi-person collaboration in a shared task thread in packaged builds. It can also coordinate external agents such as Claude Code, Codex, OpenCode, OpenClaw and Hermes-Agent. Named deliverables include VideoStudio, VoiceStudio and ImageStudio media, DeepResearcher, SeoGeoAgent and StockAnalyser research, ContentWriter and PptMaker decks, UIDesigner and ProductDeveloper web and code, and OfficeWorker Word, Excel, PowerPoint and PDF files. Packaged builds are free to download with starter credits for built-in Orkas models (no API key needed to start) or bring-your-own keys for providers such as Claude, OpenAI, Gemini, DeepSeek, Kimi, GLM, Qwen, MiniMax and Doubao plus local OpenAI-compatible endpoints."
     },
     "zh": {
-      "tagline": "把本地 AI 协作整理成可复核成果",
-      "seoDescription": "了解 Orkas：一款开源、本地优先的桌面工作区，由指挥官协调专业 Agent，并把成果交给你复核。",
-      "description": "Orkas 是 2026-11-10 复核的开源、本地优先桌面工作区。README 说明，指挥官可以协调专业 Agent，并把视频、网页、报告和演示文稿交给你复核。官方下载列出 macOS 和 Windows。核心应用说明为免费，但内置模型积分、所选托管模型和可选服务可能另有费用。项目文件默认留在本机，但请求仍会发往你选择的模型服务。这是来源复核，不是亲手实测。",
+      "tagline": "本地多智能体协作桌面应用",
+      "seoDescription": "了解 Orkas：采用 MIT 许可的本地优先桌面应用，由指挥官把目标拆成待办事项并协调 16 个内置专业 Agent。",
+      "description": "Orkas 是一款采用 MIT 许可、本地优先的多智能体桌面应用，支持 macOS 和 Windows（2026-12-24 核对 GitHub README）。由 Commander 主控智能体把目标拆解为待办事项并协调内置或外部智能体，产出可审阅的文档、演示文稿、音视频、网页与代码，项目文件默认保存在本机。",
       "useCases": [
-        "根据项目资料起草报告",
-        "准备待复核的幻灯片或网页",
-        "在一个项目里协调专业 Agent"
+        "把目标拆成待办并协调多个专业 Agent",
+        "产出待复核的音视频媒体、研究、幻灯片、网站或 Office 文档",
+        "在本地桌面运行自动推进或定时重复的项目任务"
       ],
-      "caveat": "请核对当前积分、服务商费用、平台版本和权限。不要把生成成果视为已验证结果。"
+      "caveat": "内置积分与第三方模型服务可能分别计费；发送给你所选模型服务商的提示词与文件会离开本机。多人共享线程按 README 描述适用于打包版，生成成果仍需人工复核。上述能力摘自 README，本站未实测。 README 还列出拥有 30 多个智能体或自定义智能体的市场、Projects（目标、规则、记忆与文件）、自动推进到下一项待办（Auto-advance）、按小时/天/周/月调度的自动化任务，以及打包版中的多人共享任务线程；还可以协调 Claude Code、Codex、OpenCode、OpenClaw 和 Hermes-Agent 等外部智能体。点名的产出工具包括视频/配音/图像（VideoStudio、VoiceStudio、ImageStudio）、研究与 SEO/股票分析（DeepResearcher、SeoGeoAgent、StockAnalyser）、文章与演示（ContentWriter、PptMaker）、网站界面与代码（UIDesigner、ProductDeveloper）以及 Word/Excel/PowerPoint/PDF 办公文档（OfficeWorker）。打包版免费下载并附内置 Orkas 模型体验积分（起步无需 API key），也可自备 Claude、OpenAI、Gemini、DeepSeek、Kimi、GLM、Qwen、MiniMax、豆包或本地 OpenAI 兼容接口的密钥。"
     },
     "es": {
-      "tagline": "Coordina trabajo local de IA en entregas revisables",
-      "seoDescription": "Conoce Orkas, un espacio de escritorio local y de código abierto donde un Commander coordina agentes especialistas y devuelve el trabajo para revisión.",
-      "description": "Orkas es un espacio de escritorio local y de código abierto revisado el 2026-11-10. Su README indica que un Commander puede coordinar agentes especialistas y devolver videos, páginas web, informes y presentaciones para revisión. Las descargas oficiales aparecen para macOS y Windows. La aplicación principal se describe como gratuita, pero los créditos del modelo integrado, los modelos gestionados elegidos y los servicios opcionales pueden tener costos aparte. Los archivos del proyecto permanecen locales de forma predeterminada, aunque las solicitudes van al servicio de modelo elegido. Esta es una revisión de fuentes, no una prueba práctica.",
+      "tagline": "App local y multiagente de escritorio",
+      "seoDescription": "Descubre Orkas, app de escritorio MIT y local-first donde un Commander divide los objetivos en tareas y coordina 16 agentes especialistas integrados.",
+      "description": "Orkas es una app de escritorio local-first y multiagente con licencia MIT para macOS y Windows, revisada en su README de GitHub el 2026-12-24. Un agente Commander descompone un objetivo en tareas y coordina agentes integrados o externos para producir documentos, presentaciones, medios, sitios web y código revisables, manteniendo los archivos del proyecto en el dispositivo por defecto.",
       "useCases": [
-        "Redactar un informe con materiales del proyecto",
-        "Preparar diapositivas o una página web para revisión",
-        "Coordinar agentes especialistas en un proyecto"
+        "Dividir un objetivo en tareas y coordinar agentes especialistas",
+        "Producir archivos revisables de vídeo/audio/imagen, investigación, presentaciones, web o Office",
+        "Ejecutar en tu escritorio trabajos auto-avanzados o programados"
       ],
-      "caveat": "Comprueba créditos, costos del proveedor, versiones y permisos. No trates los resultados generados como verificados."
+      "caveat": "Los créditos integrados y los proveedores de modelos pueden tener costes separados, y las peticiones y archivos enviados al proveedor elegido salen de tu máquina. Los hilos compartidos entre varias personas se describen para versiones empaquetadas, y los entregables generados requieren revisión humana. Las capacidades citadas proceden del README, no de pruebas propias. El README enumera un mercado con más de 30 agentes o agentes que describes tú mismo, Projects (objetivo, reglas, memoria y archivos), Auto-advance a la siguiente tarea, automatizaciones programadas (cada hora, día, semana o mes) y colaboración multipersona en un hilo compartido en las compilaciones empaquetadas. También puede coordinar agentes externos como Claude Code, Codex, OpenCode, OpenClaw y Hermes-Agent. Las herramientas citadas incluyen vídeo, voz e imagen (VideoStudio, VoiceStudio, ImageStudio), investigación, SEO y bolsa (DeepResearcher, SeoGeoAgent, StockAnalyser), artículos y diapositivas (ContentWriter, PptMaker), web, UI y código (UIDesigner, ProductDeveloper) y archivos Word, Excel, PowerPoint y PDF (OfficeWorker). La app empaquetada se descarga gratis con créditos iniciales para los modelos Orkas integrados (sin clave API para empezar) o con claves propias de proveedores como Claude, OpenAI, Gemini, DeepSeek, Kimi, GLM, Qwen, MiniMax o Doubao y endpoints locales compatibles con OpenAI."
     },
     "license": {
       "name": "MIT",

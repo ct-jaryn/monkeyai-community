@@ -205,9 +205,9 @@
       "https://work.docs.baizhi.cloud/node/01a1535f-664a-78a5-a317-3e4a5a4c6cb7",
       "https://work.docs.baizhi.cloud/node/01a1535d-e514-7636-9590-97f1c85d1f19",
       "https://work.docs.baizhi.cloud/node/01a15360-fa4c-72b0-9a71-21b6e407f552",
-      "https://github.com/chaitin/MonkeyCode/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/admin/src/pages/models-page.tsx",
+      "https://github.com/chaitin/MonkeyAI/blob/0d525d063d54efe2788c2b7e4c29980d0b82c17e/monkeyai/admin/src/pages/models-page.tsx",
       "https://work.docs.baizhi.cloud/node/01a1443f-50c0-7147-9b6e-a90e7ebea26d",
-      "https://github.com/chaitin/MonkeyCode/pull/1507"
+      "https://github.com/chaitin/MonkeyAI/pull/1507"
     ],
     "en": {
       "title": "Configure and distribute a team model",
@@ -604,7 +604,7 @@
     "slug": "use-a-knowledge-base",
     "category": "Connect & extend",
     "docGroup": "models",
-    "reviewed": "2026-11-26",
+    "reviewed": "2026-12-24",
     "readMinutes": 7,
     "relatedSlugs": [
       "configure-team-model",
@@ -623,7 +623,7 @@
         {
           "heading": "Decide whether you need a new base",
           "paragraphs": [
-            "Put material you will look up again into a knowledge base, run learning, then select that base in a conversation. A personal base, a system base an administrator authorized, and a base someone shared with you are different sources. The official page checked on 2026-11-26 says a useful setup has three parts: a base you can open, at least one document that learned successfully, and a new conversation where that base is enabled and the assistant can retrieve the learned material.",
+            "Put material you will look up again into a knowledge base, run learning, then select that base in a conversation. A personal base, a system base an administrator authorized, and a base someone shared with you are different sources. The official page checked on 2026-12-24 lists three conditions to check first: a base you can open, at least one document that learned successfully, and a new conversation where that base is enabled and the assistant can retrieve the learned material.",
             "Do not create another copy when a team base or a shared base already holds the material. This page is for a member using the client. Creating a system base, importing a resource pack, and configuring the embedding model are administrator work, and those steps stay on the team-model guide. This community did not create a base or run a retrieval test. The official page also does not say a knowledge base replaces a file a single task must edit; if the task needs that file, still provide it."
           ],
           "bullets": [
@@ -631,7 +631,7 @@
             "Skip a new base when an existing one already contains the documents."
           ],
           "table": {
-            "caption": "Where a knowledge base can come from, on the page checked on 2026-11-26. This site did not sign in.",
+            "caption": "Where a knowledge base can come from, on the page checked on 2026-12-24. This site did not sign in.",
             "headers": [
               "Source",
               "Open it when",
@@ -660,7 +660,7 @@
           "heading": "Create a personal base and learn the documents",
           "paragraphs": [
             "Create a personal base when you need to keep personal or small-group material. The form asks for a name and can also take a description, tags, and an icon. The icon can be uploaded, previewed, and cleared. After the server supports knowledge bases, the client lists the bases you may open under Settings, and a separate window can show the tree, search, and reading.",
-            "Inside the base, organize folders and write or import Markdown and TXT documents. You can edit a document in place, drag items in the tree, and move or delete in a batch. The page checked on 2026-11-26 names those two formats and does not list PDF or Office files, so do not assume those import the same way.",
+            "Inside the base, organize folders and write or import Markdown and TXT documents. You can edit a document in place, drag items in the tree, and move or delete in a batch. The page checked on 2026-12-24 names those two formats and does not list PDF or Office files, so do not assume those import the same way. Distinguish this from the administrator team-resources page (in sourceUrls below): system knowledge bases let admins add text or upload files whose text is extracted and learned through an embedding model, and also support importing a knowledge-base resource package, which creates a separate system knowledge base on each upload that is visible only to admins until authorized. Do not assume an ordinary member's personal knowledge-base upload dialog supports the same packages or formats merely because admin-level system bases do.",
             "After you add or change content, run learning. Changed content needs learning again. The page says search uses vector retrieval and full-text retrieval together. If the status says learning failed, ask an administrator to confirm a working embedding model and a successful connectivity test, then learn again."
           ],
           "bullets": [
@@ -700,7 +700,7 @@
         {
           "heading": "先判断要不要新建",
           "paragraphs": [
-            "把以后还要查阅的资料放进知识库，完成学习，再在对话里选用。个人知识库、管理员授权的系统知识库，以及他人分享给你的知识库，是不同来源。2026-11-26 核对的官方页面写明，可用的设置要同时满足三件事：你能打开至少一个知识库，其中至少有一份文档学习成功，并且在新对话里启用后，助理能检索到已学习的内容。",
+            "把以后还要查阅的资料放进知识库，完成学习，再在对话里选用。个人知识库、管理员授权的系统知识库，以及他人分享给你的知识库，是不同来源。2026-12-24 核对的官方页面写明，可用的设置要同时满足三件事：你能打开至少一个知识库，其中至少有一份文档学习成功，并且在新对话里启用后，助理能检索到已学习的内容。",
             "团队知识库或他人分享的知识库里已经有这些资料时，不要再复制一份。本页写给使用客户端的成员。创建系统知识库、导入资源包和配置嵌入模型是管理员的工作，步骤留在团队模型指南里。本社区没有创建知识库，也没有做过检索测试。官方页面也没有说知识库可以代替某个任务必须编辑的文件；任务需要那份文件时，仍然要自己提供。"
           ],
           "bullets": [
@@ -708,7 +708,7 @@
             "已有资料就不要再建一份。"
           ],
           "table": {
-            "caption": "三种来源。2026-11-26 核对，本站未登录。",
+            "caption": "三种来源。2026-12-24 核对，本站未登录。",
             "headers": [
               "来源",
               "什么时候用",
@@ -737,7 +737,7 @@
           "heading": "创建并完成学习",
           "paragraphs": [
             "需要保存个人或小组常用资料时，再创建个人知识库。创建时填写名称，并可按需补充说明、标签和图标。图标可以上传、预览和清除。服务端支持知识库后，客户端在「设置」里列出你有权打开的知识库，独立窗口可以查看目录、搜索和阅读文档。",
-            "在知识库里整理文件夹，编写或导入 Markdown 与 TXT 文档。文档可以在正文里直接编辑，目录可以拖拽整理，也可以批量移动和删除。2026-11-26 核对的页面点名的是这两种格式，没有列出 PDF 或 Office 文件，所以不要默认那些文件也能同样导入。",
+            "在知识库里整理文件夹，编写或导入 Markdown 与 TXT 文档。文档可以在正文里直接编辑，目录可以拖拽整理，也可以批量移动和删除。2026-12-24 核对的页面点名的是这两种格式，没有列出 PDF 或 Office 文件，所以不要默认那些文件也能同样导入。 注意把它与管理员团队资源页（见下方来源链接中的团队资源配置页）区分开：系统知识库页面写明可输入文本或上传文件，由系统提取文本后用向量模型学习，并支持导入“知识库资源包”（每次新上传创建一个独立的系统知识库，默认仅管理员可见，需授权后才开放）。不要因为管理员系统库支持资源包导入，就默认普通成员的个人知识库上传框也支持同样的资源包或格式。",
             "添加或更新内容后要执行学习。内容有改动时要重新学习。该页说明查找使用向量检索和全文检索。状态显示学习失败时，请管理员确认已有可用的嵌入模型并且连通性测试成功，然后再学习一次。"
           ],
           "bullets": [
@@ -777,7 +777,7 @@
         {
           "heading": "Decide si hace falta una base nueva",
           "paragraphs": [
-            "Pon en una base de conocimiento el material que volverás a consultar, ejecuta el aprendizaje y luego selecciona esa base en una conversación. Una base personal, una base del sistema que autorizó un administrador y una base que alguien compartió contigo son orígenes distintos. La página oficial revisada el 2026-11-26 dice que una configuración útil tiene tres partes: una base que puedes abrir, al menos un documento que aprendió con éxito y una conversación nueva en la que esa base está activada y el asistente puede recuperar el material aprendido.",
+            "Pon en una base de conocimiento el material que volverás a consultar, ejecuta el aprendizaje y luego selecciona esa base en una conversación. Una base personal, una base del sistema que autorizó un administrador y una base que alguien compartió contigo son orígenes distintos. La página oficial revisada el 2026-12-24 dice que una configuración útil tiene tres partes: una base que puedes abrir, al menos un documento que aprendió con éxito y una conversación nueva en la que esa base está activada y el asistente puede recuperar el material aprendido.",
             "No crees otra copia cuando una base del equipo o una base compartida ya contiene el material. Esta página es para quien usa el cliente. Crear una base del sistema, importar un paquete de recursos y configurar el modelo de incrustación es trabajo de un administrador, y esos pasos siguen en la guía del modelo de equipo. Esta comunidad no creó una base ni ejecutó una prueba de recuperación. La página oficial tampoco dice que una base de conocimiento sustituya un archivo que una tarea concreta debe editar; si la tarea necesita ese archivo, hay que aportarlo."
           ],
           "bullets": [
@@ -785,7 +785,7 @@
             "No crees una base nueva si otra ya contiene esos documentos."
           ],
           "table": {
-            "caption": "De dónde puede venir una base de conocimiento, según la página revisada el 2026-11-26. Este sitio no inició sesión.",
+            "caption": "De dónde puede venir una base de conocimiento, según la página revisada el 2026-12-24. Este sitio no inició sesión.",
             "headers": [
               "Origen",
               "Ábrela cuando",
@@ -814,7 +814,7 @@
           "heading": "Crea una base personal y aprende los documentos",
           "paragraphs": [
             "Crea una base personal cuando necesites guardar material personal o de un grupo pequeño. El formulario pide un nombre y también puede llevar una descripción, etiquetas y un icono. El icono se puede cargar, previsualizar y borrar. Cuando el servidor admite bases de conocimiento, el cliente lista en Ajustes las que puedes abrir, y una ventana aparte puede mostrar el árbol, la búsqueda y la lectura.",
-            "Dentro de la base, organiza carpetas y escribe o importa documentos Markdown y TXT. Puedes editar un documento en su lugar, arrastrar elementos en el árbol y mover o borrar por lotes. La página revisada el 2026-11-26 nombra esos dos formatos y no lista archivos PDF ni de Office, así que no des por hecho que se importan igual.",
+            "Dentro de la base, organiza carpetas y escribe o importa documentos Markdown y TXT. Puedes editar un documento en su lugar, arrastrar elementos en el árbol y mover o borrar por lotes. La página revisada el 2026-12-24 nombra esos dos formatos y no lista archivos PDF ni de Office, así que no des por hecho que se importan igual. Distingue esto de la página de recursos del equipo para administradores (en los enlaces fuente): las bases de conocimiento del sistema permiten introducir texto o subir archivos cuyo texto se extrae y aprende mediante un modelo de vectores, y también admiten importar un paquete de recursos de base de conocimiento, que crea una base del sistema independiente en cada subida y es visible solo para administradores hasta que se autoriza. No des por supuesto que el cuadro de subida personal de un miembro normal admite los mismos paquetes o formatos solo porque las bases del sistema sí lo hacen.",
             "Después de añadir o cambiar contenido, ejecuta el aprendizaje. El contenido modificado hay que aprenderlo de nuevo. La página dice que la búsqueda usa recuperación vectorial y de texto completo a la vez. Si el estado dice que el aprendizaje falló, pide a un administrador que confirme un modelo de incrustación operativo y una prueba de conectividad correcta, y luego aprende otra vez."
           ],
           "bullets": [
